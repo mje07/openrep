@@ -1,0 +1,37 @@
+[
+	{
+		"id": "qxe5-free",
+		"type": "find-move",
+		"moves": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qa5 4. Bc4 Nf6 5. Nf3 Bg4 6. h3 Bh5 7. g4 Bg6 8. Ne5",
+		"prompt": "White's knight jumped to e5. Look along the fifth rank!",
+		"solution": "Qxe5+",
+		"marks": "[%cal Ga5e5]",
+		"explanation": "8...Qxe5+ wins a whole knight with check. Always check what your queen on a5 can see."
+	},
+	{
+		"id": "escape-capture",
+		"type": "find-move",
+		"moves": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qa5 4. d4 Nf6 5. Nf3 c6 6. Bd2 Bg4 7. Nd5",
+		"prompt": "The knight jump uncovers an attack on our queen. Escape with a capture!",
+		"solution": "Qxd5",
+		"wrong": {
+			"cxd5": "Then 8.Bxa5 wins our queen. The queen has to move with a capture.",
+			"Qd8": "Safe, but you missed a free knight!"
+		},
+		"marks": "[%cal Ga5d5,Rd2a5]",
+		"explanation": "7...Qxd5 takes the knight and steps out of the bishop's line at the same time. We are a piece up."
+	},
+	{
+		"id": "bdg-accept",
+		"type": "find-move",
+		"moves": "1. e4 d5 2. d4 dxe4 3. Nc3 Nf6 4. f3",
+		"prompt": "White offers a second pawn. What do you play?",
+		"solution": "exf3",
+		"accept": [
+			"e5",
+			"Bf5"
+		],
+		"marks": "[%csl Gf3]",
+		"explanation": "4...exf3 is the simplest: take and develop. White gets some activity for the pawn, but Black is objectively better."
+	}
+]

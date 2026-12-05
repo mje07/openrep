@@ -1,0 +1,52 @@
+[
+	{
+		"id": "qa5",
+		"type": "find-move",
+		"moves": "1. e4 d5 2. exd5 Qxd5 3. Nc3",
+		"prompt": "The knight hits our queen. Where is its best home?",
+		"solution": "Qa5",
+		"accept": [
+			"Qd6",
+			"Qd8"
+		],
+		"marks": "[%cal Gd5a5]",
+		"explanation": "3...Qa5 is the classic square: the queen is safe, pins the c3-knight against e1 and eyes the a5–e1 diagonal. ...Qd6 and ...Qd8 are fine too."
+	},
+	{
+		"id": "never-skip-c6",
+		"type": "choice",
+		"moves": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qa5 4. d4 Nf6 5. Nf3 c6",
+		"prompt": "Why is ...c6 so important in this line?",
+		"marks": "[%csl Gc7,Gd8,Gb5,Gd5]",
+		"options": [
+			{
+				"text": "It gives the queen retreat squares and covers b5 and d5.",
+				"correct": true,
+				"why": "Yes. Without it, Bd2 plus Nb5 or Nd5 can trap or harass the queen."
+			},
+			{
+				"text": "It prepares ...c5 next move.",
+				"correct": false,
+				"why": "We don't plan ...c5 here. It's about the queen's safety."
+			},
+			{
+				"text": "It stops White from castling.",
+				"correct": false,
+				"why": "White can still castle. Think about our queen."
+			}
+		],
+		"explanation": "...c6 is the safety net of the Scandinavian: c7 and d8 become escape squares and the b5 and d5 squares are covered."
+	},
+	{
+		"id": "bf5-out",
+		"type": "find-move",
+		"moves": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qa5 4. d4 Nf6 5. Nf3 c6 6. Bc4",
+		"prompt": "Develop the light-squared bishop actively before ...e6.",
+		"solution": "Bf5",
+		"accept": [
+			"Bg4"
+		],
+		"marks": "[%cal Gc8f5]",
+		"explanation": "6...Bf5 gets the bishop outside the pawn chain before ...e6. ...Bg4 is also playable."
+	}
+]

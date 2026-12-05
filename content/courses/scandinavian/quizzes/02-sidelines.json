@@ -1,0 +1,20 @@
+[
+	{
+		"id": "d4-pressure",
+		"type": "find-move",
+		"moves": "1. e4 d5 2. exd5 Qxd5 3. d4 Nf6 4. Nf3 Bg4 5. Be2",
+		"prompt": "White didn't kick our queen. Add another attacker on d4!",
+		"solution": "Nc6",
+		"marks": "[%cal Gc6d4]",
+		"explanation": "5...Nc6 piles up on d4 with the queen and the pinned knight on f3. Castling long next adds the rook."
+	},
+	{
+		"id": "b4-take",
+		"type": "find-move",
+		"moves": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qa5 4. b4",
+		"prompt": "White offers a pawn to deflect our queen. Accept or decline?",
+		"solution": "Qxb4",
+		"marks": "[%csl Gb4]",
+		"explanation": "4...Qxb4 grabs the pawn. After 5.Rb1 Qd6 our queen is safe and we are simply a pawn up."
+	}
+]

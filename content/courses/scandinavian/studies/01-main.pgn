@@ -1,0 +1,4 @@
+[Title "The Scandinavian setup"]
+
+{The Scandinavian decides the game on move one. Instead of waiting, we challenge e4 at once. The queen comes out early, but with the right setup it's perfectly safe.}
+1. e4 d5 {Hit e4 immediately.} 2. exd5 Qxd5 {Our queen recaptures and sits proudly in the centre.} 3. Nc3 {White gains time by attacking the queen. [%pause "Find the queen's best retreat square."]} Qa5 {From a5 the queen is safe, pins the c3-knight and watches the whole fifth rank. [%cal Ga5e5,Ga5c3]} 4. d4 Nf6 5. Nf3 c6 {The most important move of the opening: c7 and d8 become escape squares, and b5 and d5 are covered. Never skip it! [%csl Gc7,Gd8]} 6. Bc4 {White develops actively. [%pause "Develop the light-squared bishop before ...e6 locks it in."]} Bf5 {Outside the pawn chain, just like in the Caro-Kann.} 7. Bd2 e6 8. Qe2 Bb4 {Pin the c3-knight again. Our pieces are active and our structure is rock solid. [%cal Gb4c3]}

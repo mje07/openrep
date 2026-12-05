@@ -1,0 +1,9 @@
+[Title "Watch the fifth rank"]
+
+{The queen on a5 is not just hiding. It watches the whole fifth rank and the diagonal to e1. Club players forget this all the time.}
+1. e4 d5 2. exd5 Qxd5 3. Nc3 Qa5 4. Bc4 Nf6 5. Nf3 Bg4 6. h3 Bh5 7. g4 Bg6 {White has chased our bishop with pawns.} 8. Ne5 {White's knight attacks the g6-bishop and eyes f7. [%pause "Look along the fifth rank. What can our queen do?"]} Qxe5+ {A free piece, with check! [%cal Ga5e5]} 9. Kf1 Nc6 {White has lost a knight and the right to castle.}
+
+[Title "Escape with a capture"]
+
+{Here White tries a discovered attack on our queen. The defence is a neat little trick.}
+1. e4 d5 2. exd5 Qxd5 3. Nc3 Qa5 4. d4 Nf6 5. Nf3 c6 6. Bd2 Bg4 7. Nd5 {The knight jumps forward, and the d2-bishop now attacks our queen. [%cal Rd2a5] [%pause "Our queen is attacked. Find the move that saves it and wins material."]} Qxd5 {The queen takes the knight and steps off the bishop's diagonal at the same time. We are a piece up. [%cal Ga5d5]}

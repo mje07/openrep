@@ -19,8 +19,8 @@
 		{ "title": "Lichess opening explorer (masters database)", "url": "https://lichess.org/analysis#explorer", "license": "CC0 data" }
 	],
 	"chapters": [
-		{ "file": "01-main.pgn", "title": "Main line: 3...Qa5", "summary": "Queen to a5, then ...Nf6, ...c6, ...Bf5 and ...e6: the Scandinavian fortress." },
-		{ "file": "02-sidelines.pgn", "title": "White's sidelines", "summary": "2.e5, 2.Nc3, 3.d4 and 3.Nf3: what to do when White avoids the main line." },
-		{ "file": "03-traps.pgn", "title": "Traps and pitfalls", "summary": "Patterns that win games, and the queen traps to avoid." }
+		{ "file": "01-main.pgn", "quizzes": "quizzes/01-main.json", "study": "studies/01-main.pgn", "title": "Main line: 3...Qa5", "summary": "Queen to a5, then ...Nf6, ...c6, ...Bf5 and ...e6: the Scandinavian fortress." },
+		{ "file": "02-sidelines.pgn", "quizzes": "quizzes/02-sidelines.json", "study": "studies/02-sidelines.pgn", "title": "White's sidelines", "summary": "2.e5, 2.Nc3, 3.d4 and 3.Nf3: what to do when White avoids the main line." },
+		{ "file": "03-traps.pgn", "quizzes": "quizzes/03-traps.json", "study": "studies/03-traps.pgn", "title": "Traps and pitfalls", "summary": "Patterns that win games, and the queen traps to avoid." }
 	]
 }

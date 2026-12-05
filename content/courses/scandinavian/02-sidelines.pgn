@@ -15,3 +15,17 @@
 [Summary "White develops the king's knight first. Pin with ...Bg4."]
 
 1. e4 d5 2. exd5 Qxd5 3. Nf3 {White doesn't hit our queen yet.} Bg4 {Pin the knight while we can.} 4. Be2 Nc6 {Fast development. We'll castle queenside.} 5. d4 O-O-O {Long castle! Our rook on d8 puts immediate pressure on d4. [%cal Gd8d4]} 6. c3 e5 {Strike in the centre. Black's pieces are very active.}
+
+[Title "3.d4 without Nc3"]
+[Id "d4-first"]
+[Summary "White skips Nc3, so our queen can stay in the centre. Develop fast and castle long."]
+[Kind "alternative"]
+
+1. e4 d5 2. exd5 Qxd5 3. d4 {White doesn't kick the queen, so it can stay on its strong central square.} Nf6 {Develop with an eye on e4 and d5.} 4. Nf3 Bg4 {Pin the knight and put pressure on d4. [%cal Gg4f3,Gd5d4]} 5. Be2 Nc6 {Another attacker on d4. White has to be careful. [%cal Gc6d4]} 6. O-O O-O-O {Castle queenside: our rook lands on d8, adding a fourth attacker to d4. Black has a very active setup. [%cal Gd8d4]}
+
+[Title "The 4.b4 gambit"]
+[Id "b4-gambit"]
+[Summary "White throws in b4 to deflect our queen. Grab the pawn, retreat to d6 and develop."]
+[Kind "alternative"]
+
+1. e4 d5 2. exd5 Qxd5 3. Nc3 Qa5 4. b4 {A gambit: White offers a pawn to gain time against our queen.} Qxb4 {Take it. A pawn is a pawn.} 5. Rb1 {The rook hits our queen with tempo.} Qd6 {Retreat to a safe central square.} 6. Nf3 Nf6 {Develop. White has some activity, but we have the extra pawn.} 7. d4 c6 {Solid: cover b5 and d5, and give the queen more room.} 8. Bd3 g6 {Fianchetto the bishop. It will be safe on g7 and help guard our king. [%cal Gf8g7]} 9. O-O Bg7 {Develop.} 10. Re1 O-O {Castle. We are a healthy pawn up and White's compensation is running out.}

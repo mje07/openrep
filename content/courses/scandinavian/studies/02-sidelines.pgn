@@ -1,0 +1,4 @@
+[Title "When White doesn't play Nc3"]
+
+{If White skips Nc3, our queen never gets kicked. That means we can use it, together with the rest of our army, to attack White's centre.}
+1. e4 d5 2. exd5 Qxd5 3. d4 Nf6 4. Nf3 Bg4 {Pin the knight that defends d4. [%cal Gg4f3]} 5. Be2 {White unpins next move. [%pause "Add another attacker on d4."]} Nc6 {Queen, knight and pinned f3-knight: d4 is under real pressure.} 6. O-O O-O-O {Castle long and the rook joins the attack on d4 too. This is a dream setup for Black. [%cal Gd8d4,Gc6d4,Gd5d4]}
