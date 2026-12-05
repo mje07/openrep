@@ -20,7 +20,8 @@
 	],
 	"chapters": [
 		{ "file": "01-giuoco-piano.pgn", "quizzes": "quizzes/01-giuoco-piano.json", "study": "studies/01-giuoco-piano.pgn", "title": "Giuoco Piano: the slow squeeze", "summary": "Black copies your bishop move with 3...Bc5. You build the classic c3 + d3 centre and manoeuvre your knight to g3." },
-		{ "file": "02-two-knights.pgn", "quizzes": "quizzes/02-two-knights.json", "title": "Two Knights Defence", "summary": "3...Nf6 counter-attacks e4. You strike back with Ng5 and learn the famous Fried Liver Attack." },
-		{ "file": "03-sidelines-traps.pgn", "quizzes": "quizzes/03-sidelines-traps.json", "title": "Sidelines and traps", "summary": "Hungarian Defence, the Blackburne Shilling Gambit and other club favourites, and how to punish them." }
+		{ "file": "02-two-knights.pgn", "quizzes": "quizzes/02-two-knights.json", "study": "studies/02-two-knights.pgn", "title": "Two Knights Defence", "summary": "3...Nf6 counter-attacks e4. You strike back with Ng5, learn the Fried Liver and Lolli attacks, and handle Black's gambits." },
+		{ "file": "03-other-defences.pgn", "quizzes": "quizzes/03-other-defences.json", "study": "studies/03-other-defences.pgn", "title": "Other defences", "summary": "The Hungarian and the Semi-Italian: passive setups that you punish with a quick d4 or Ng5." },
+		{ "file": "04-traps.pgn", "quizzes": "quizzes/04-traps.json", "study": "studies/04-traps.pgn", "title": "Traps and opponent mistakes", "summary": "The Blackburne Shilling, Legal's Mate, the ...h5 sacrifice and other club favourites, and exactly how to punish them." }
 	]
 }

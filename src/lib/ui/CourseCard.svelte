@@ -13,7 +13,7 @@
 	<div class="body">
 		<div class="meta">
 			<span class="chip side-{course.side}">{course.side === 'white' ? 'White' : 'Black'}</span>
-			<span class="chip">{course.level}</span>
+			<span class="chip">Elo {course.elo[0]}–{course.elo[1]}</span>
 			<span class="chip">{course.eco}</span>
 		</div>
 		<h3>{course.title}</h3>
@@ -24,7 +24,7 @@
 				<span class="count">{stats.learned}/{stats.total}</span>
 				{#if stats.due > 0}<span class="chip warn">{stats.due} due</span>{/if}
 			{:else}
-				<span class="muted small">{course.chapterCount} chapters · {course.variationCount} lines</span>
+				<span class="muted small">{course.variationCount} lines{course.quizCount ? ` · ${course.quizCount} quizzes` : ''}{course.studyMinutes ? ` · ${course.studyMinutes} min study` : ''}</span>
 			{/if}
 		</div>
 	</div>

@@ -1,0 +1,19 @@
+[Title "Hungarian Defence: 3...Be7"]
+[Id "hungarian"]
+[Summary "A passive reply. Take the centre with d4."]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Be7 {The Hungarian: solid but passive. Black wants to avoid all the sharp lines.} 4. d4 {Grab the centre while Black is being shy. [%cal Gd2d4]} d6 {Black holds e5.} 5. d5 {Gain space and kick the knight. Black's pieces get cramped. [%cal Gd5c6]} Nb8 6. Bd3 {The bishop steps back to protect e4 and keep our centre strong.} Nf6 7. c4 {Clamp down on the queenside. Our space advantage gives us an easy game.} O-O 8. h3 {Stop ...Bg4 and ...Ng4. Then we castle and expand.}
+
+[Title "Semi-Italian: 3...d6"]
+[Id "semi-italian"]
+[Summary "Black supports e5 with a pawn. Open the centre with d4 and enjoy the space."]
+[Kind "alternative"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 d6 {Solid but passive: the f8-bishop is now stuck behind the d6-pawn.} 4. d4 {Strike while Black is cramped. [%cal Gd2d4]} exd4 {Black gives up the centre.} 5. Nxd4 {Recapture with the knight, which lands on a great central square.} Nf6 6. Nxc6 {Trade the knights to give Black doubled, isolated-looking c-pawns. [%cal Gd4c6]} bxc6 7. Nc3 {Develop and keep an eye on e4.} Be7 8. O-O {Castle.} O-O 9. b3 {Prepare Bb2, aiming the bishop at Black's king along the long diagonal. Our structure is healthier and our pieces are freer. [%cal Gc1b2,Gb2g7]}
+
+[Title "Semi-Italian: punish ...Nf6 with Ng5"]
+[Id "semi-italian-ng5"]
+[Summary "After 3...d6 4.c3 Nf6 the f7-pawn is weak again. Jump in with Ng5!"]
+[Kind "alternative"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 d6 4. c3 {Quiet, preparing d4.} Nf6 {Natural, but with the f8-bishop still blocked in, f7 is very weak.} 5. Ng5 {Attack f7 twice! Black can't defend it with ...Be7 in time. [%cal Gg5f7,Gc4f7] [%csl Rf7]} d5 {Black blocks the bishop, just like in the Two Knights.} 6. exd5 {Take the pawn. Black has to recapture, and the knight will land on a vulnerable square.} Nxd5 7. d4 {Open the centre first, Lolli-style.} Be7 8. Nxf7 {Now the sacrifice: the king is dragged out. [%cal Gg5f7]} Kxf7 9. Qf3+ {Check, hitting the d5-knight.} Ke6 10. O-O {Castle and bring the rook to e1 next. Black's king in the middle of the board will not survive long. [%cal Gf1e1]}

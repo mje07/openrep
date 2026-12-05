@@ -62,7 +62,7 @@
 		if (mode === 'drill' && !finished) return null;
 		if (ply === 0) return variation.intro?.text ? { move: null, text: variation.intro.text } : null;
 		const m = moves[ply - 1];
-		return { move: `${moveNumber(variation.startFen, ply - 1)} ${m.san}`, text: m.comment ?? '' };
+		return { move: `${moveNumber(variation.startFen, ply - 1)} ${m.san}${m.mistake ? '?' : ''}`, text: m.comment ?? '', mistake: !!m.mistake && m.color !== side };
 	});
 
 	const arrows: Arrow[] = $derived.by(() => {
@@ -382,6 +382,7 @@
 					<a class="practice-link" href={href(`/practice?fen=${encodeURIComponent(moves[moves.length - 1].fen)}&color=${side}`)}>
 						🤖 Play this position vs Stockfish
 					</a>
+					<a class="practice-link" href={href(`/spar?course=${course.slug}`)}>🥊 Spar a bot that plays this course</a>
 				</div>
 			{:else}
 				{#if mode === 'drill'}
@@ -396,8 +397,9 @@
 					<div class="explain" aria-live="polite">
 						{#if explanation}
 							{#key ply}
-								<div class="bubble">
+								<div class="bubble" class:blunder={explanation.mistake}>
 									{#if explanation.move}<span class="move-tag">{explanation.move}</span>{/if}
+									{#if explanation.mistake}<span class="blunder-tag">Opponent mistake: punish it!</span>{/if}
 									<p>{explanation.text || 'Keep going: play the next move.'}</p>
 								</div>
 							{/key}
@@ -575,6 +577,19 @@
 		font-weight: 800;
 		color: var(--course-accent, var(--accent));
 		margin-bottom: 4px;
+	}
+	.bubble.blunder {
+		box-shadow: inset 4px 0 0 var(--danger);
+	}
+	.blunder-tag {
+		display: inline-block;
+		margin-left: 8px;
+		padding: 1px 8px;
+		border-radius: 99px;
+		background: var(--danger-soft);
+		color: var(--danger);
+		font-size: 0.75rem;
+		font-weight: 800;
 	}
 	.your-move {
 		font-size: 0.92rem;

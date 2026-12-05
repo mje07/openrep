@@ -16,3 +16,31 @@
 [Summary "Against 4...Qe7, go for the big centre with d4."]
 
 1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Qe7 {Black protects e5 a second time ahead of our d4 push, an old Giuoco Piano idea.} 5. d4 {Since Black is ready to keep a pawn on e5, we can play the big centre ourselves. Strike now! [%cal Gd2d4]} Bb6 {Black keeps the bishop on the diagonal, pressuring d4.} 6. O-O {Castle before opening the position.} d6 7. h3 {Stop ...Bg4, which would pin our knight and increase the pressure on d4. [%csl Rg4]} Nf6 8. Re1 {Guard e4 so our centre stays intact.} O-O 9. Na3 {The knight heads for c2 to support d4 again. It sounds odd but it's a known regrouping. [%cal Ga3c2,Gc2d4]} h6 10. Nc2 {Now d4 is rock solid and we can think about b4, a4 or Bd3 next.}
+
+[Title "Black plays an early ...d6"]
+[Id "piano-d6"]
+[Summary "4...d6 gives up the fight for d4. Build the big centre with d4 at once."]
+[Kind "alternative"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 d6 {Solid, but it doesn't put any pressure on e4, so we can afford something more ambitious than d3.} 5. d4 {Black hasn't hit e4 with ...Nf6, so strike in the centre right away. [%cal Gd2d4]} exd4 6. cxd4 {Two central pawns side by side: the classical dream centre. [%csl Gd4,Ge4]} Bb6 {Black keeps the bishop on the diagonal so it keeps eyeing d4.} 7. Nc3 {Develop and protect e4. No check on b4 is possible any more.} Nf6 8. h3 {Keep Black's light-squared bishop out of g4, where it would pin the knight that guards d4. [%csl Rg4]} O-O 9. O-O {Castle. Our centre gives us more space, so Black has to find a plan while we just keep improving.}
+
+[Title "Black plays ...a5"]
+[Id "piano-a5"]
+[Summary "Black grabs queenside space with ...a5. Keep calm, then switch to d4."]
+[Kind "alternative"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d3 {The same quiet setup as always.} O-O 6. O-O {Castle first.} d6 7. Re1 {Rook to e1, defending e4 and freeing f1 for the knight.} a5 {Black grabs space and stops b4 ideas. The bishop now has a6 as a retreat too.} 8. h3 {Keep the pieces off g4 before anything else.} h6 9. Nbd2 {Start the knight tour toward f1 and g3.} Be6 {Black offers to trade off our bishop.} 10. Bb5 {Sidestep the trade and pin the c6-knight. Now e5 is short of a defender. [%cal Gb5c6]} Ne7 {Black unpins.} 11. d4 {With the knight gone from c6, nothing holds Black's centre together. Time to open the game. [%cal Gd3d4]}
+
+[Title "Black plays ...Bb6 early"]
+[Id "piano-bb6"]
+[Summary "Black tucks the bishop away on b6. Push a4 and gain space."]
+[Kind "alternative"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d3 d6 6. O-O Bb6 {Black retreats before we even play d4 or b4.} 7. a4 {Threaten a5, trapping the bishop on b6! Black must react. [%cal Ga4a5]} a6 {Now the bishop can drop back to a7.} 8. Re1 {Our usual rook move: guard e4 and clear f1.} O-O 9. h3 {Stop ...Bg4 and ...Ng4.} h6 10. Nbd2 {The knight starts its journey to f1 and g3, and we reach the ideal Italian setup.}
+
+[Title "Black pins with ...Bg4"]
+[Id "piano-bg4"]
+[Summary "Black pins the f3-knight. Ask the question with h3, then reroute."]
+[Kind "alternative"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d3 d6 6. O-O Bg4 {The pin is annoying: our knight can't move without losing the queen's protection.} 7. h3 {Ask the question! The bishop has to decide right now.} Bh5 {Black keeps the pin.} 8. Nbd2 {Bring another defender to f3, so the pin hurts less. [%cal Gd2f3]} O-O 9. Bb3 {Tuck the bishop safely away from ...Na5 or ...d5 tricks. It still aims at f7. [%cal Gb3f7]} a6 10. Re1 {The rook joins e4. Next comes Nf1 and Ng3, which also kicks the h5-bishop. [%cal Gd2f1,Gf1g3]}

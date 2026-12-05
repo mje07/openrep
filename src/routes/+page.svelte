@@ -1,6 +1,8 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { courses, courseSummary } from '#lib/content';
+	import { courses, courseSummary, loadCourse } from '#lib/content';
+	import { nextStep, STEP_VERB } from '#lib/progress/flow';
+	import type { Course, CourseSummary } from '#lib/types';
 	import { href } from '#lib/paths';
 	import { progress, dueLines, dueQuizzes, streak, courseStats, today, learnedLines } from '#lib/progress/store.svelte';
 	import { settings } from '#lib/settings.svelte';
@@ -17,8 +19,16 @@
 	const s = $derived(mounted ? streak() : 0);
 	const todayXp = $derived(mounted ? (progress.days[today()] ?? 0) : 0);
 	const lvl = $derived(levelInfo(mounted ? progress.xp : 0));
-	const started = $derived(mounted ? courses.filter((c) => courseStats(c.slug).learned > 0) : []);
-	const fresh = $derived(mounted ? learnedLines().length === 0 : true);
+	const repertoire = $derived(mounted ? (settings.profile?.repertoire ?? []).map((s) => courseSummary(s)).filter((c) => !!c) : []);
+	const started = $derived(mounted ? courses.filter((c) => courseStats(c.slug).learned > 0 && !repertoire.includes(c)) : []);
+	const fresh = $derived(mounted ? !settings.profile && learnedLines().length === 0 && Object.keys(progress.studies).length === 0 : true);
+
+	// full course data for the repertoire, to work out each course's next step
+	let loaded: Record<string, Course> = $state({});
+	$effect(() => {
+		for (const c of repertoire) if (!loaded[c.slug]) loadCourse(c.slug).then((full) => full && (loaded[c.slug] = full));
+	});
+	const roleOf = (c: CourseSummary) => (c.side === 'white' ? 'As White' : c.against === 'd4' ? 'Against 1.d4' : 'Against 1.e4');
 	const last = $derived(mounted && progress.last ? { ...progress.last, course: courseSummary(progress.last.course) } : null);
 
 	// Week activity strip
@@ -48,18 +58,20 @@
 				<span class="chip accent">Free & open source</span>
 				<h1>Learn chess openings the way they stick.</h1>
 				<p class="lead">
-					Bite-sized lessons explain every move. Then drill the lines from memory, and spaced repetition brings each one back
-					right before you'd forget it.
+					Narrated studies show you the ideas. Every move is explained, quizzes check you understood, and drills plus spaced
+					repetition make it stick. Then spar against a bot that plays your lines.
 				</p>
 				<div class="cta">
-					<a class="btn primary lg" href={href('/courses/italian')}>Start with the Italian <Icon name="play" size={18} /></a>
+					<a class="btn primary lg" href={href('/welcome')}>Build my repertoire <Icon name="play" size={18} /></a>
 					<a class="btn lg" href={href('/courses')}>Browse courses</a>
 				</div>
 				<ul class="features">
-					<li><span>📖</span> Learn: explained move by move</li>
-					<li><span>🧠</span> Drill: play from memory</li>
-					<li><span>🔁</span> Review: spaced repetition</li>
-					<li><span>🤖</span> Practice vs Stockfish</li>
+					<li><span>🎬</span> Studies: narrated walkthroughs</li>
+					<li><span>📖</span> Learn: every move explained</li>
+					<li><span>🧩</span> Quizzes: find the move</li>
+					<li><span>🧠</span> Drills + spaced repetition</li>
+					<li><span>🥊</span> Spar a bot that knows your lines</li>
+					<li><span>✅</span> Every line checked by Stockfish</li>
 				</ul>
 			</div>
 			<div class="hero-board">
@@ -117,6 +129,46 @@
 			</div>
 		</section>
 
+		{#if repertoire.length}
+			<section class="section">
+				<div class="section-head">
+					<h2>My repertoire</h2>
+					<a class="link" href={href('/welcome')}>Edit →</a>
+				</div>
+				<div class="rep">
+					{#each repertoire as c (c.slug)}
+						{@const st = courseStats(c.slug)}
+						{@const nx = loaded[c.slug] ? (progress.xp, nextStep(loaded[c.slug])) : undefined}
+						<article class="rep-card card" style="--c:{c.accent}">
+							<a class="rep-top" href={href(`/courses/${c.slug}`)}>
+								<div class="rep-board"><MiniBoard fen={c.previewFen} orientation={c.side} /></div>
+								<div class="rep-info">
+									<span class="chip">{roleOf(c)}</span>
+									<h3>{c.title}</h3>
+									<div class="xpbar"><div style="width:{st.pct * 100}%"></div></div>
+									<p class="small muted">{st.learned}/{st.total} lines{st.due ? ` · ${st.due} due` : ''}</p>
+								</div>
+							</a>
+							<div class="rep-actions">
+								{#if nx}
+									<a class="btn primary grow" href={nx.step.href}><Icon name="play" size={16} /> {STEP_VERB[nx.step.kind]}</a>
+								{:else if loaded[c.slug]}
+									<span class="chip accent grow">Course complete 🎉</span>
+								{/if}
+								<a class="btn icon" href={href(`/spar?course=${c.slug}`)} aria-label="Spar {c.title}" title="Spar"><Icon name="swords" size={18} /></a>
+							</div>
+						</article>
+					{/each}
+				</div>
+			</section>
+		{:else if !fresh}
+			<a class="card nudge" href={href('/welcome')}>
+				<span class="nudge-ico"><Icon name="sparkle" size={22} /></span>
+				<span><strong>Build your repertoire.</strong> Answer three questions and get a complete set of openings for White and Black.</span>
+				<Icon name="back" size={18} />
+			</a>
+		{/if}
+
 		{#if last?.course}
 			<a class="card continue" href={href(`/courses/${last.course.slug}/${last.variation}/${last.mode}`)} style="--c:{last.course.accent}">
 				<div class="cont-board"><MiniBoard fen={last.course.previewFen} orientation={last.course.side} /></div>
@@ -145,7 +197,7 @@
 			<a class="link" href={href('/courses')}>See all →</a>
 		</div>
 		<div class="grid">
-			{#each courses.filter((c) => !started.includes(c)).slice(0, fresh ? 8 : 4) as c (c.slug)}<CourseCard course={c} />{/each}
+			{#each courses.filter((c) => !started.includes(c) && !repertoire.includes(c)).slice(0, fresh ? 8 : 4) as c (c.slug)}<CourseCard course={c} />{/each}
 		</div>
 	</section>
 </div>
@@ -339,5 +391,75 @@
 		display: grid;
 		gap: 18px;
 		grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr));
+	}
+	.rep {
+		display: grid;
+		gap: 14px;
+		grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+	}
+	.rep-card {
+		display: grid;
+		gap: 12px;
+		padding: 14px;
+		border-top: 4px solid var(--c);
+	}
+	.rep-top {
+		display: flex;
+		gap: 14px;
+		align-items: center;
+		color: inherit;
+	}
+	.rep-board {
+		width: 108px;
+		flex: none;
+	}
+	.rep-info {
+		display: grid;
+		gap: 6px;
+		justify-items: start;
+		min-width: 0;
+		flex: 1;
+	}
+	.rep-info h3 {
+		font-size: 1.1rem;
+	}
+	.rep-info .xpbar {
+		height: 8px;
+	}
+	.rep-info .xpbar div {
+		background: var(--c);
+	}
+	.rep-actions {
+		display: flex;
+		gap: 8px;
+		align-items: center;
+	}
+	.rep-actions .grow {
+		flex: 1;
+		justify-content: center;
+	}
+	.nudge {
+		display: flex;
+		align-items: center;
+		gap: 14px;
+		padding: 16px 18px;
+		margin-top: 18px;
+		color: inherit;
+		border: 1.5px dashed color-mix(in srgb, var(--accent) 50%, var(--border));
+	}
+	.nudge :global(svg:last-child) {
+		transform: rotate(180deg);
+		flex: none;
+		color: var(--muted);
+	}
+	.nudge-ico {
+		display: grid;
+		place-items: center;
+		width: 44px;
+		height: 44px;
+		border-radius: 12px;
+		background: var(--accent-soft);
+		color: var(--accent-strong);
+		flex: none;
 	}
 </style>

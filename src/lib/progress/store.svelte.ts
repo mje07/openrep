@@ -95,7 +95,10 @@ export const today = (d = new Date()) => `${d.getFullYear()}-${String(d.getMonth
 
 function line(ref: LineRef): LineProgress {
 	const k = lineKey(ref.course, ref.variation);
-	return (progress.lines[k] ??= { drills: 0, perfect: 0, mistakes: {} });
+	// Re-read after assigning: `??=` returns the plain object, not the reactive proxy that is stored,
+	// and writes to the plain object can be hidden by values the UI has already read through the proxy.
+	progress.lines[k] ??= { drills: 0, perfect: 0, mistakes: {} };
+	return progress.lines[k];
 }
 
 export function getLine(ref: LineRef): LineProgress | undefined {
@@ -191,7 +194,8 @@ export function getQuiz(r: QuizRef): QuizProgress | undefined {
 
 export async function completeQuiz(ref: QuizRef, r: { mistakes: number; revealed: boolean; ms: number }) {
 	const k = quizKey(ref);
-	const q = (progress.quizzes[k] ??= { attempts: 0, clean: 0 });
+	progress.quizzes[k] ??= { attempts: 0, clean: 0 };
+	const q = progress.quizzes[k]; // the reactive proxy (see line())
 	const { card, grade, wasDue } = await reviewCard(q.card, gradeQuiz(r));
 	q.card = card;
 	q.attempts++;

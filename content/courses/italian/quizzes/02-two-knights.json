@@ -5,7 +5,9 @@
 		"moves": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6",
 		"prompt": "Black ignored f7 and hit e4. Attack f7 a second time!",
 		"solution": "Ng5",
-		"wrong": { "Nxe5": "Grabbing e5 lets Black take back on e4 (or play ...Nxe5) and we have achieved nothing." },
+		"wrong": {
+			"Nxe5": "Grabbing e5 lets Black take back on e4 (or play ...Nxe5) and we have achieved nothing."
+		},
 		"marks": "[%cal Gg5f7,Gc4f7] [%csl Rf7]",
 		"explanation": "4.Ng5 brings a second attacker to f7 (knight and bishop). Black has to defend right away, usually with 4...d5."
 	},
@@ -28,7 +30,9 @@
 		"moves": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. Ng5 d5 5. exd5 Nxd5",
 		"prompt": "Black recaptured with the knight. Strike!",
 		"solution": "Nxf7",
-		"accept": ["d4"],
+		"accept": [
+			"d4"
+		],
 		"marks": "[%cal Gg5f7] [%csl Rf7,Re8]",
 		"explanation": "6.Nxf7! is the Fried Liver: after 6...Kxf7 7.Qf3+ the king must come forward to defend the d5-knight. 6.d4 (the Lolli Attack) is just as strong, so it counts too."
 	},
@@ -38,8 +42,60 @@
 		"moves": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. Ng5 Bc5",
 		"prompt": "The Traxler! Black ignores f7 completely. What's the safe, strong reply?",
 		"solution": "Bxf7+",
-		"accept": ["Nxf7"],
+		"accept": [
+			"Nxf7"
+		],
 		"marks": "[%cal Gc4f7]",
 		"explanation": "5.Bxf7+ grabs a pawn with check and keeps things under control. 5.Nxf7 is objectively strong too, but it leads to wild lines where one slip loses. Both are accepted."
+	},
+	{
+		"id": "ulvestad-retreat",
+		"type": "find-move",
+		"moves": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. Ng5 d5 5. exd5 b5",
+		"prompt": "Black kicks the bishop with a pawn. Where is it safest?",
+		"solution": "Bf1",
+		"wrong": {
+			"Bxb5": "Greedy: after 6...Qxd5 Black hits b5 and g2 and gets a great position.",
+			"dxc6": "Then 6...bxc4 wins the bishop for the pawn."
+		},
+		"marks": "[%cal Gc4f1]",
+		"explanation": "6.Bf1! looks strange but avoids every tactic. The bishop is safe, and our d5-pawn still attacks the c6-knight."
+	},
+	{
+		"id": "lolli-punish",
+		"type": "find-move",
+		"moves": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. Ng5 d5 5. exd5 Nxd5 6. d4 exd4 7. O-O Be7 8. Nxf7 Kxf7 9. Qf3+ Ke6",
+		"prompt": "Black's king stepped forward to e6. Pile on the pinned knight!",
+		"solution": "Nc3",
+		"accept": [
+			"Re1+"
+		],
+		"marks": "[%cal Gc3d5,Gf1e1] [%csl Re6]",
+		"explanation": "10.Nc3! attacks d5 a third time. If 10...dxc3, then Re1+ and the king is hunted down in the middle of the board."
+	},
+	{
+		"id": "why-nxd5-bad",
+		"type": "choice",
+		"moves": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. Ng5 d5 5. exd5 Nxd5",
+		"prompt": "Why is 5...Nxd5 considered a mistake?",
+		"marks": "[%csl Rf7,Rd5]",
+		"options": [
+			{
+				"text": "f7 is still weak, and the d5-knight becomes a target after Nxf7 and Qf3+.",
+				"correct": true,
+				"why": "Right. That is exactly the Fried Liver (6.Nxf7) and Lolli (6.d4) idea."
+			},
+			{
+				"text": "It loses the knight to an immediate pawn fork.",
+				"correct": false,
+				"why": "There is no pawn fork here. The problem is f7 and the pin after Qf3+."
+			},
+			{
+				"text": "It blocks Black's queen from defending.",
+				"correct": false,
+				"why": "The queen can still defend. The real issue is how exposed the king gets."
+			}
+		],
+		"explanation": "5...Nxd5 lets White sacrifice on f7 and drag the king forward, where the d5-knight is pinned and attacked again and again. 5...Na5 is the main line for a reason."
 	}
 ]

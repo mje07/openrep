@@ -1,0 +1,52 @@
+[
+	{
+		"id": "hungarian-space",
+		"type": "find-move",
+		"moves": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Be7",
+		"prompt": "Black chose the passive Hungarian Defence. Grab the centre!",
+		"solution": "d4",
+		"accept": [
+			"O-O",
+			"Nc3"
+		],
+		"marks": "[%cal Gd2d4]",
+		"explanation": "4.d4 takes the centre while Black is being shy. Quiet developing moves like 4.O-O or 4.Nc3 are fine too."
+	},
+	{
+		"id": "semi-ng5",
+		"type": "find-move",
+		"moves": "1. e4 e5 2. Nf3 Nc6 3. Bc4 d6 4. c3 Nf6",
+		"prompt": "Black's f8-bishop is still blocked in. Hit the weak spot!",
+		"solution": "Ng5",
+		"accept": [
+			"d4"
+		],
+		"marks": "[%cal Gg5f7,Gc4f7] [%csl Rf7]",
+		"explanation": "5.Ng5 attacks f7 twice, and Black can't defend it with ...Be7 in time. 5.d4 is a sound alternative."
+	},
+	{
+		"id": "hungarian-drawback",
+		"type": "choice",
+		"moves": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Be7",
+		"prompt": "Black played the Hungarian Defence. What is its main drawback?",
+		"marks": "[%csl Ye7]",
+		"options": [
+			{
+				"text": "It's passive: the bishop does little on e7 and White gets the centre for free.",
+				"correct": true,
+				"why": "Yes. That is why 4.d4 (and later d5) is so effective."
+			},
+			{
+				"text": "It hangs the e5-pawn immediately.",
+				"correct": false,
+				"why": "e5 is still defended by the c6-knight."
+			},
+			{
+				"text": "It allows an immediate checkmate on f7.",
+				"correct": false,
+				"why": "There is no mate. The problem is long-term: space and activity."
+			}
+		],
+		"explanation": "The Hungarian is solid but gives White an easy space advantage. Grab the centre with d4, gain more space with d5, and enjoy the freer position."
+	}
+]

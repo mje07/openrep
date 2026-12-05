@@ -1,0 +1,17 @@
+[Title "Legal's Mate"]
+
+{This is one of the oldest traps in chess, named after a French player from the 1700s. It shows what happens when a pin is broken at exactly the right moment.}
+1. e4 e5 2. Nf3 d6 3. Bc4 Bg4 {Black pins our knight to the queen.} 4. Nc3 {We develop calmly.} g6? {A slow move. Black should be developing a knight or bishop instead. [%pause "Black is playing slowly. Find the shocking sacrifice that breaks the pin!"]} 5. Nxe5 {The knight jumps out of the pin and gives away our queen! [%cal Gf3e5]} Bxd1?? {Black takes the queen, and walks into mate.} 6. Bxf7+ {Check, and the king has only one square. [%cal Gc4f7]} Ke7 7. Nd5# {Checkmate! The bishop and two knights cover every escape square. Remember the pattern: it appears in many openings. [%csl Re7]}
+
+[Title "How the Blackburne Shilling trap works"]
+[Kind "model"]
+[Caption "What happens if White grabs the pawn"]
+
+{The Blackburne Shilling Gambit is a cheap trick, but it wins a lot of games online. Let's see what happens if White falls for it, so you never do.}
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Nd4 {The knight jumps forward and leaves e5 hanging. It looks like a free pawn.} 4. Nxe5 {White takes the bait.} Qg5 {Now Black hits the knight on e5 and the g2-pawn at the same time.} 5. Nxf7 {White gets greedy and forks the queen and rook.} Qxg2 {The queen crashes in.} 6. Rf1 Qxe4+ 7. Be2 Nf3# {Smothered mate! White's own pieces box in the king. Now let's see the right way to play.}
+
+[Title "Punishing the Blackburne Shilling"]
+[FEN "r1bqkbnr/pppp1ppp/8/4p3/2BnP3/5N2/PPPP1PPP/RNBQK2R w KQkq - 4 4"]
+
+{Back to the position after 3...Nd4. Don't take e5. Instead, trade off the annoying knight.}
+4. Nxd4 {Simple and strong. [%cal Gf3d4]} exd4 5. O-O {Castle and develop. Black's pawn on d4 is more of a weakness than a strength.} Bc5 {Natural, but the bishop on c5 has no defender. [%csl Rc5] [%pause "The c5-bishop is loose. Find the tactic that wins material."]} 6. Bxf7+ {Drag the king out first.} Kxf7 7. Qh5+ {Check, and the queen also hits the bishop on c5. A fork! [%cal Gh5c5]} g6 8. Qxc5 {We win the bishop back and keep the extra f7-pawn.}

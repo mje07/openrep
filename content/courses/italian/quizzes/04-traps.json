@@ -5,7 +5,9 @@
 		"moves": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Nd4",
 		"prompt": "Black's knight jumped to d4 and left e5 hanging. What do you play?",
 		"solution": "Nxd4",
-		"accept": ["O-O"],
+		"accept": [
+			"O-O"
+		],
 		"wrong": {
 			"Nxe5": "That's the trap! After 4...Qg5 Black hits e5 and g2 at the same time, and 5.Nxf7 Qxg2 6.Rf1 Qxe4+ 7.Be2 Nf3# is mate."
 		},
@@ -31,13 +33,21 @@
 		"explanation": "Legal's Mate: Bxf7+ forces the king to e7, and Nd5 is checkmate. The bishop, two knights and the e5-knight cover every escape square."
 	},
 	{
-		"id": "hungarian-space",
+		"id": "take-the-bishop",
 		"type": "find-move",
-		"moves": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Be7",
-		"prompt": "Black chose the passive Hungarian Defence. Grab the centre!",
-		"solution": "d4",
-		"accept": ["O-O", "Nc3"],
-		"marks": "[%cal Gd2d4]",
-		"explanation": "4.d4 takes the centre while Black is being shy. Quiet developing moves like 4.O-O or 4.Nc3 are fine too."
+		"moves": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d3 d6 6. O-O Bg4 7. h3 h5",
+		"prompt": "Black left the bishop on g4 en prise and pushed ...h5. Accept?",
+		"solution": "hxg4",
+		"marks": "[%csl Rg4]",
+		"explanation": "8.hxg4! takes a whole piece. After 8...hxg4 9.Ng5 the knight steps out of the way and Black's attack runs out of steam."
+	},
+	{
+		"id": "h6-fork",
+		"type": "punish",
+		"moves": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. Ng5 h6",
+		"prompt": "Black kicked the knight instead of defending f7. Punish it!",
+		"solution": "5. Nxf7 Qe7 6. Nxh8",
+		"marks": "[%cal Gf7h8,Gf7d8]",
+		"explanation": "5.Nxf7 forks the queen and the h8-rook. After the queen moves, 6.Nxh8 wins a full rook."
 	}
 ]

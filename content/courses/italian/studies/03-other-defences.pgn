@@ -1,0 +1,10 @@
+[Title "Punishing passivity"]
+
+{Not every opponent wants a sharp fight. Some choose quiet setups like the Hungarian, with the bishop on e7, or the Semi-Italian, with a pawn on d6. The recipe against both is the same: take the space they give you.}
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Be7 {The Hungarian Defence. Safe, but the bishop on e7 does very little. [%pause "Black is being passive. How do we grab the centre?"]} 4. d4 {Strike in the centre while Black is being shy. [%cal Gd2d4]} d6 {Black holds on to e5.} 5. d5 {Gain more space and kick the knight. Black's pieces start bumping into each other. [%cal Gd5c6]} Nb8 6. Bd3 {The bishop drops back to protect e4. Next we play c4 and h3, castle, and enjoy a big space advantage.}
+
+[Title "The same trick against ...d6"]
+[FEN "r1bqkb1r/ppp2ppp/2np1n2/4p3/2B1P3/2P2N2/PP1P1PPP/RNBQK2R w KQkq - 1 5"]
+
+{Here Black played 3...d6 and 4...Nf6. The pawn on d6 blocks Black's own f8-bishop, so f7 is just as weak as in the Two Knights. [%csl Rf7] [%pause "Black's bishop can't come to e7 in time. Which move hits f7?"]}
+5. Ng5 {Attack f7 twice, with the knight and the bishop. [%cal Gg5f7,Gc4f7]} d5 {Black blocks the bishop, just like in the Two Knights.} 6. exd5 Nxd5 7. d4 {Open the centre first, so our pieces can join the attack. Next comes Nxf7, Qf3+ and a king hunt.}

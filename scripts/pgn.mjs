@@ -20,6 +20,10 @@ export function splitGames(text) {
 			cur = [];
 			inMoves = false;
 		}
+		// a second [Title] before any moves means the previous game lost its move text
+		if (t.startsWith('[Title ') && !inMoves && cur.some((l) => l.trim().startsWith('[Title '))) {
+			throw new Error(`Game ${cur.find((l) => l.trim().startsWith('[Title '))?.trim()} has no moves`);
+		}
 		if (t && !t.startsWith('[') && !t.startsWith('%')) inMoves = true;
 		cur.push(line);
 	}

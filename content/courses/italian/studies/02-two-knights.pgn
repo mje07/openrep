@@ -1,0 +1,10 @@
+[Title "Hitting f7 twice"]
+
+{The Two Knights Defence is Black's most aggressive answer to the Italian. Instead of copying our bishop, Black counter-attacks e4. Let's see how we exploit the one square Black has left behind.}
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 {Black ignores f7 and hits our e4-pawn. [%cal Rf6e4] [%pause "Black left f7 short of defenders. Which move attacks it a second time?"]} 4. Ng5 {The knight joins the bishop, and f7 is attacked twice. Black must deal with it right now. [%cal Gg5f7,Gc4f7] [%csl Rf7]} d5 {The best defence: block the bishop's diagonal.} 5. exd5 {We take, and now Black has to decide how to recapture.} Na5 {The main line. Instead of taking back, Black hits our bishop.} 6. Bb5+ {Out of the attack with check.} c6 7. dxc6 bxc6 {Black has given up a pawn for quick development.} 8. Be2 {The bishop retreats to safety.} h6 9. Nf3 e4 {Black gains space and kicks our knight again.} 10. Ne5 {The knight jumps into the hole on e5, a fantastic outpost. We are a pawn up. Black has some activity in return, but our position is solid. [%csl Ge5]}
+
+[Title "When Black takes back on d5"]
+[FEN "r1bqkb1r/ppp2ppp/2n5/3np1N1/2B5/8/PPPP1PPP/RNBQK2R w KQkq - 0 6"]
+
+{Now the critical moment. Black recaptured with the knight on d5, which looks natural but leaves f7 weak and the knight loose in the centre. [%csl Rf7,Rd5] [%pause "Find the most famous sacrifice in the Italian Game."]}
+6. Nxf7 {The Fried Liver Attack! We give up a whole knight to drag Black's king into the open. [%cal Gg5f7]} Kxf7 7. Qf3+ {Check, and the d5-knight is attacked twice, by the queen and the bishop. [%cal Gf3d5,Gc4d5]} Ke6 {The king steps forward to protect its knight. It's legal, and it's terrifying.} 8. Nc3 {A third attacker on the pinned knight. Black's king is stuck in the middle of the board, and our attack plays itself: castle, then d4 and Re1 to open every line. [%cal Gc3d5]}

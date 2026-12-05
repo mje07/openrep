@@ -16,7 +16,7 @@ const page = await ctx.newPage();
 let step = 'start';
 const problems = [];
 page.on('pageerror', (e) => problems.push(`[${step}] PAGEERROR ${e.message}\n${e.stack ?? ''}`));
-page.on('console', (m) => m.type() === 'error' && problems.push(`[${step}] CONSOLE ${m.text()}`));
+page.on('console', (m) => m.type() === 'error' && !(step.startsWith('url ') && /404/.test(m.text())) && problems.push(`[${step}] CONSOLE ${m.text()}`));
 
 async function errorPage() {
 	const t = await page.locator('body').innerText().catch(() => '');

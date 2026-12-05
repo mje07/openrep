@@ -21,7 +21,7 @@ await page.evaluate((ids) => {
 }, flat.map((v) => `${slug}/${v.id}`));
 await page.goto(`${base}/review?mode=shuffle&course=${slug}`, { waitUntil: 'networkidle' });
 await page.waitForTimeout(500);
-if (!(await page.locator('cg-board').count())) await page.locator('.mode').last().click();
+if (!(await page.locator('cg-board').count())) await page.getByRole('button', { name: /Drill Shuffle/ }).click();
 async function sq(s) {
 	const box = await page.locator('cg-board').first().boundingBox();
 	const w = box.width / 8;
@@ -39,12 +39,15 @@ try {
 			if (v.moves[i].color !== side) continue;
 			await page.waitForFunction((k) => document.querySelectorAll('.moves .san:not(.future):not(.ghost)').length >= k, i, { timeout: 6000 });
 			await page.waitForTimeout(150);
-			const a = await sq(v.moves[i].uci.slice(0, 2)), c = await sq(v.moves[i].uci.slice(2, 4));
-			await page.mouse.click(a.x, a.y); await page.waitForTimeout(60); await page.mouse.click(c.x, c.y);
+			const a = await sq(v.moves[i].uci.slice(0, 2));
+			await page.mouse.click(a.x, a.y);
+			await page.waitForTimeout(60);
+			const c = await sq(v.moves[i].uci.slice(2, 4));
+			await page.mouse.click(c.x, c.y);
 		}
 		await page.waitForSelector('.done', { timeout: 8000 });
 		await page.locator('.done button.primary').first().click();
-		await page.waitForTimeout(800);
+		await page.waitForTimeout(1200);
 		const t = await page.locator('body').innerText();
 		if (/internal error|something went wrong/i.test(t)) { problems.push(`[${step}] ERROR PAGE`); break; }
 		if (/session complete/i.test(t)) { console.log('session complete after', n + 1); break; }

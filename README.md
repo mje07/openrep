@@ -6,11 +6,16 @@
 
 | | |
 |---|---|
+| 🎬 **Narrated studies** | Each chapter opens with an auto-playing walkthrough: the board follows the narration (browser text-to-speech, or captions only), with pause-and-play "your move" stops, a scrubber, speed control and a transcript. Model games included. |
 | 📖 **Learn mode** | Step through each line move by move. Every one of your moves has a short explanation, with arrows and highlighted squares on the board. You play the moves yourself, guided by a blue arrow. |
 | 🧠 **Drill mode** | Play your side from memory. A wrong move shakes the board and snaps back. The second miss highlights the right piece, and the third shows the answer. |
 | 🔁 **Spaced repetition** | Every line you drill is scheduled with [FSRS](https://github.com/open-spaced-repetition/ts-fsrs). Its grade (Again/Hard/Good/Easy) is set automatically from your mistakes and speed. |
 | 🔀 **Drill Shuffle** | Random practice across one course or every line you've learned. |
 | 🏆 **Gamification** | XP, levels, daily goals, streaks, 15 achievements, an activity heatmap, and confetti. |
+| 🧩 **Quizzes** | Find-the-move, punish-the-blunder and multiple-choice concept questions for every chapter, each with its own spaced-repetition card. Quiz Shuffle mixes them up. |
+| 🥊 **Spar** | A bot plays the opponent side of your repertoire, weighted toward the traps your course prepares you for. Leave the book and it shows you what the course plays; when theory runs out, Stockfish takes over. |
+| 🧭 **Onboarding** | Three questions (rating, 1.e4 or 1.d4, solid or sharp) build a complete repertoire, shown on the home screen with the next step for each course. |
+| ✅ **Engine-checked** | Every learner move in every line, quiz and study is verified with Stockfish at depth 18 (see Writing courses). |
 | 🤖 **Practice** | Play any line's final position against Stockfish 19 (WASM, runs locally) at six strength levels, with an optional evaluation bar. |
 | 📊 **Explorer** | Masters and club-level statistics from the Lichess opening explorer for the current position. |
 | 🎬 **Video lessons** | Privacy-friendly YouTube embeds: nothing loads until you press play. |
@@ -23,7 +28,7 @@
 |---|---|
 | Italian Game · London System · Queen's Gambit · Vienna Game & Gambit | Caro-Kann · Scandinavian · Sicilian Dragon · King's Indian |
 
-8 courses, 24 chapters, 61 variations and 556 explained moves.
+Every chapter follows the same flow: **Study → Learn → Quiz → Drill**. The Italian is the reference course (22 lines, 21 quizzes, 4 studies); the other courses are being expanded to the same shape.
 
 ## Development
 
@@ -46,6 +51,10 @@ node tests/e2e.mjs http://localhost:4173 italian pianissimo-main
 node tests/flow.mjs http://localhost:4173 italian      # finish cards, Next line, practice, explorer, settings
 node tests/shuffle.mjs http://localhost:4173 italian 9  # a whole Drill Shuffle session
 node tests/crawl.mjs http://localhost:4173             # every page, full load and client-side navigation
+node tests/quiz.mjs http://localhost:4173 italian two-knights-defence
+node tests/study.mjs http://localhost:4173 italian giuoco-piano-the-slow-squeeze
+node tests/spar.mjs http://localhost:4173 italian
+node tests/onboarding.mjs http://localhost:4173
 node tests/screens.mjs http://localhost:4173 ./screens
 ```
 
@@ -67,6 +76,22 @@ Each course is a folder in `content/courses/<slug>/` with a `course.json` and on
 - If a move repeats an earlier line in the same course, it reuses that line's explanation automatically.
 - `node scripts/fetch-wikibooks.mjs "Chess_Opening_Theory/1._e4/1...c6"` saves a Wikibooks page into `content/_raw/` for research and attribution.
 - **Write explanations in your own words.** Do not paste video transcripts or other copyrighted text.
+
+### Quizzes and studies
+
+- Quizzes live in `content/courses/<slug>/quizzes/<chapter>.json` (types `find-move`, `punish`, `choice`; positions given as `moves` or `fen`; `accept`, `wrong` and `marks` optional). Every move is validated.
+- Studies are PGN files in `studies/`: each game is a segment, comments are the narration, `[%pause "question"]` stops playback until the learner finds the next move, and `[Kind "model"]` marks a historical game.
+- Mark opponent errors with `?`/`??` (or `[%mistake]`) and give lines a `[Kind "main|alternative|trap"]`.
+
+### Engine QA
+
+```bash
+node scripts/vet.mjs white drafts.txt     # vet draft move sequences before writing commentary
+npm run sf -- "1. e4 e5 2. Nf3" --walk  # eval + best move after every ply
+npm run qa                              # check every learner move (cached in content/qa-cache.json)
+```
+
+CI runs `npm run qa -- --check`, which fails if any learner move is unanalysed or loses more than 60 cp. Established book moves the engine mildly dislikes can be marked `[%theory]`. See `content/STYLE.md` for the writing guide.
 
 ## Deploying to GitHub Pages
 

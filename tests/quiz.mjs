@@ -88,7 +88,8 @@ try {
 	await page.waitForSelector('.summary', { timeout: 5000 });
 	check(/Chapter quiz complete/.test(await page.locator('.summary').innerText()), 'chapter summary shown');
 	const prog = await page.evaluate(() => JSON.parse(localStorage.getItem('openrep:progress')));
-	check(chapter.quizzes.every((q) => prog.quizzes[`${slug}/${q.id}`]?.card), 'every quiz has an FSRS card');
+	const missing = chapter.quizzes.filter((q) => !prog.quizzes[`${slug}/${q.id}`]?.card).map((q) => q.id);
+	check(!missing.length, `every quiz has an FSRS card${missing.length ? ' (missing: ' + missing.join(', ') + ')' : ''}`);
 } catch (e) {
 	problems.push(`[${step}] FAILED ${e.message.split('\n')[0]}`);
 	await page.screenshot({ path: 'e2e-failure.png' });

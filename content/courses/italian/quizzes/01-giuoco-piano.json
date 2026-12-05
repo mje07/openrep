@@ -6,9 +6,21 @@
 		"prompt": "Why is the bishop so well placed on c4?",
 		"marks": "[%cal Gc4f7] [%csl Rf7]",
 		"options": [
-			{ "text": "It aims at f7, the one square only Black's king defends.", "correct": true, "why": "Exactly. Every Italian trick, from Ng5 to the Fried Liver, starts with this bishop staring at f7." },
-			{ "text": "It stops Black from ever playing ...d5.", "correct": false, "why": "...d5 is still Black's main freeing break. The bishop makes it harder, not impossible." },
-			{ "text": "It gets ready for queenside castling.", "correct": false, "why": "Moving the f1-bishop actually clears the way for kingside castling." }
+			{
+				"text": "It aims at f7, the one square only Black's king defends.",
+				"correct": true,
+				"why": "Exactly. Every Italian trick, from Ng5 to the Fried Liver, starts with this bishop staring at f7."
+			},
+			{
+				"text": "It stops Black from ever playing ...d5.",
+				"correct": false,
+				"why": "...d5 is still Black's main freeing break. The bishop makes it harder, not impossible."
+			},
+			{
+				"text": "It gets ready for queenside castling.",
+				"correct": false,
+				"why": "Moving the f1-bishop actually clears the way for kingside castling."
+			}
 		],
 		"explanation": "f7 is the softest point in Black's camp at the start of the game: only the king guards it. The c4-bishop and a knight on g5 can gang up on it very quickly."
 	},
@@ -19,9 +31,21 @@
 		"prompt": "What is the main idea behind 4.c3?",
 		"marks": "[%cal Gc3d4]",
 		"options": [
-			{ "text": "Prepare d4 to build a big centre, and give the bishop a retreat square.", "correct": true, "why": "Right. c3 supports d4, and the c4-bishop can drop back to b3 or c2 if it is attacked." },
-			{ "text": "Stop Black's knight from coming to b4.", "correct": false, "why": "There is no knight that wants b4 here. Think about the centre." },
-			{ "text": "Get the queen out to a4 as fast as possible.", "correct": false, "why": "Qa4 is rarely useful here. The pawn on c3 is about the d4 square." }
+			{
+				"text": "Prepare d4 to build a big centre, and give the bishop a retreat square.",
+				"correct": true,
+				"why": "Right. c3 supports d4, and the c4-bishop can drop back to b3 or c2 if it is attacked."
+			},
+			{
+				"text": "Stop Black's knight from coming to b4.",
+				"correct": false,
+				"why": "There is no knight that wants b4 here. Think about the centre."
+			},
+			{
+				"text": "Get the queen out to a4 as fast as possible.",
+				"correct": false,
+				"why": "Qa4 is rarely useful here. The pawn on c3 is about the d4 square."
+			}
 		],
 		"explanation": "With c3 White prepares the pawn break d4. It also opens a route for the bishop to retreat to b3 or c2, so it never gets trapped by ...b5 and ...a5 ideas."
 	},
@@ -32,10 +56,56 @@
 		"prompt": "Where is this knight going over the next few moves?",
 		"marks": "[%csl Gd2]",
 		"options": [
-			{ "text": "f1 and then g3, eyeing f5 and h5.", "correct": true, "why": "Yes, the classic Italian knight tour. From g3 the knight joins the kingside attack." },
-			{ "text": "b3, to attack the bishop on a7.", "correct": false, "why": "From b3 the knight would be offside and could be kicked by ...a5." },
-			{ "text": "It stays on d2 to defend e4 for good.", "correct": false, "why": "d2 is just a stepping stone. The knight blocks the c1-bishop if it stays." }
+			{
+				"text": "f1 and then g3, eyeing f5 and h5.",
+				"correct": true,
+				"why": "Yes, the classic Italian knight tour. From g3 the knight joins the kingside attack."
+			},
+			{
+				"text": "b3, to attack the bishop on a7.",
+				"correct": false,
+				"why": "From b3 the knight would be offside and could be kicked by ...a5."
+			},
+			{
+				"text": "It stays on d2 to defend e4 for good.",
+				"correct": false,
+				"why": "d2 is just a stepping stone. The knight blocks the c1-bishop if it stays."
+			}
 		],
 		"explanation": "Nbd2–f1–g3 is the signature manoeuvre of the slow Italian. The knight leaves d2 so the c1-bishop can develop, and arrives on g3 where it eyes f5 and h5."
+	},
+	{
+		"id": "ask-the-question",
+		"type": "find-move",
+		"moves": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d3 d6 6. O-O Bg4",
+		"prompt": "Black pinned your knight. Ask the bishop a question!",
+		"solution": "h3",
+		"accept": [
+			"Nbd2"
+		],
+		"marks": "[%cal Gh2h3] [%csl Rg4]",
+		"explanation": "7.h3 forces the bishop to decide straight away: trade on f3 (giving us the bishop pair) or retreat. Bringing a second defender with Nbd2 is also fine."
+	},
+	{
+		"id": "trap-the-bishop",
+		"type": "find-move",
+		"moves": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d3 d6 6. O-O Bb6",
+		"prompt": "Black dropped the bishop back to b6. Gain queenside space with tempo!",
+		"solution": "a4",
+		"marks": "[%cal Ga4a5] [%csl Rb6]",
+		"explanation": "7.a4 threatens a5, trapping the bishop on b6. Black has to spend a move on ...a6 or ...a5, and we gain space for free."
+	},
+	{
+		"id": "big-centre",
+		"type": "find-move",
+		"moves": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 d6",
+		"prompt": "Black chose the passive 4...d6 instead of attacking e4. Be ambitious!",
+		"solution": "d4",
+		"accept": [
+			"O-O",
+			"d3"
+		],
+		"marks": "[%cal Gd2d4]",
+		"explanation": "With no knight on f6 hitting e4, we can go for the big centre with 5.d4 straight away. The quiet moves are fine too, but d4 is the most testing."
 	}
 ]
