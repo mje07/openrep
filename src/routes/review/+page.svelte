@@ -116,6 +116,7 @@
 			<button class="btn ghost" onclick={() => (started = false)}><Icon name="back" size={18} /> End session</button>
 			<span class="chip">{courseSummary(currentCourse.slug)?.title}</span>
 		</nav>
+		{#key `${index}:${currentCourse.slug}/${found.variation.id}`}
 		<Trainer
 			course={currentCourse}
 			chapter={found.chapter}
@@ -125,6 +126,7 @@
 			onnext={() => index++}
 			nextLabel={index + 1 < queue.length ? 'Next line' : 'Finish'}
 		/>
+		{/key}
 	{/if}
 </div>
 

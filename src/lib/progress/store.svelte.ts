@@ -33,11 +33,19 @@ export interface Progress {
 const KEY = 'openrep:progress';
 const empty = (): Progress => ({ v: 1, xp: 0, lines: {}, days: {}, achievements: {}, reviews: 0 });
 
+/** Fill in any fields missing from saved or imported data (older or hand-edited files). */
+function normalize(p: Partial<Progress>): Progress {
+	const out = { ...empty(), ...p };
+	for (const k of ['lines', 'days', 'achievements'] as const) if (!out[k] || typeof out[k] !== 'object') out[k] = {};
+	for (const [k, l] of Object.entries(out.lines)) out.lines[k] = { ...l, drills: l?.drills ?? 0, perfect: l?.perfect ?? 0, mistakes: l?.mistakes ?? {} };
+	return out;
+}
+
 function load(): Progress {
 	if (!browser) return empty();
 	try {
 		const raw = localStorage.getItem(KEY);
-		return raw ? { ...empty(), ...JSON.parse(raw) } : empty();
+		return raw ? normalize(JSON.parse(raw)) : empty();
 	} catch {
 		return empty();
 	}
@@ -225,7 +233,7 @@ export function importProgress(json: string) {
 	const data = JSON.parse(json);
 	const p = data.progress ?? data;
 	if (p.v !== 1 || typeof p.lines !== 'object') throw new Error('This file is not an OpenRep progress export.');
-	Object.assign(progress, empty(), p);
+	Object.assign(progress, normalize(p));
 	save();
 }
 

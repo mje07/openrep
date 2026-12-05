@@ -25,6 +25,8 @@
 			<a role="tab" aria-selected={mode === 'drill'} class:on={mode === 'drill'} href={href(`/courses/${course.slug}/${variationId}/drill`)}>Drill</a>
 		</div>
 	</nav>
+	<!-- A fresh Trainer per line: its state (ply, drill...) belongs to one variation. -->
+	{#key `${course.slug}/${variationId}/${mode}`}
 	<Trainer
 		{course}
 		chapter={found.chapter}
@@ -34,6 +36,7 @@
 		onnext={nextVar ? () => goto(href(`/courses/${course.slug}/${nextVar.id}/${mode}`)) : () => goto(href(`/courses/${course.slug}`))}
 		nextLabel={nextVar ? 'Next line' : 'Back to course'}
 	/>
+	{/key}
 </div>
 
 <style>

@@ -43,6 +43,9 @@ End-to-end and screenshot scripts use Playwright with a locally installed Edge o
 ```bash
 npm run build && npx vite preview --port 4173 &
 node tests/e2e.mjs http://localhost:4173 italian pianissimo-main
+node tests/flow.mjs http://localhost:4173 italian      # finish cards, Next line, practice, explorer, settings
+node tests/shuffle.mjs http://localhost:4173 italian 9  # a whole Drill Shuffle session
+node tests/crawl.mjs http://localhost:4173             # every page, full load and client-side navigation
 node tests/screens.mjs http://localhost:4173 ./screens
 ```
 
