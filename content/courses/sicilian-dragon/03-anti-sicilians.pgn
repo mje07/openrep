@@ -1,0 +1,17 @@
+[Title "3.Bb5+: the Moscow"]
+[Id "moscow"]
+[Summary "White gives check. Block with ...Bd7 and trade."]
+
+1. e4 c5 2. Nf3 d6 3. Bb5+ {The Moscow Variation: White avoids the Open Sicilian.} Bd7 {Block and offer a trade.} 4. Bxd7+ Qxd7 {Recapture with the queen so the b8-knight can still go to c6.} 5. c4 {The Maroczy-style bind.} Nc6 {Develop and hit d4.} 6. Nc3 g6 {Fianchetto anyway: the dragon bishop is still our best piece. [%cal Gf8g7]} 7. d4 cxd4 {Trade the wing pawn for a centre pawn.} 8. Nxd4 Bg7 {Pressure the d4 knight along the diagonal.} 9. Be3 Nf6 {Develop and hit e4.} 10. f3 O-O {Solid. We'll aim for ...a6 and ...b5 or ...e6 and ...d5 breaks.}
+
+[Title "2.c3: the Alapin"]
+[Id "alapin"]
+[Summary "White wants a big centre with d4. Hit e4 with ...Nf6."]
+
+1. e4 c5 2. c3 {The Alapin: White prepares d4.} Nf6 {Attack e4 straight away.} 3. e5 Nd5 {The knight is centralised and well placed.} 4. d4 cxd4 {Trade, so the c-file opens for us.} 5. Nf3 Nc6 {Pressure d4.} 6. cxd4 d6 {Challenge e5.} 7. Bc4 Nb6 {Kick the bishop.} 8. Bb5 dxe5 {Take on e5 and open the centre.} 9. Nxe5 Bd7 {Trade off White's active pieces. A comfortable, equal position for Black.}
+
+[Title "2.Nc3: Closed Sicilian"]
+[Id "closed"]
+[Summary "White fianchettoes. Mirror with ...g6 and go for ...e6 and ...Nge7."]
+
+1. e4 c5 2. Nc3 {The Closed Sicilian.} Nc6 {Develop and control d4.} 3. g3 g6 {Mirror White's fianchetto.} 4. Bg2 Bg7 {The dragon bishop again.} 5. d3 d6 {Solid: control e5.} 6. f4 e6 {Prepare ...Nge7 so our f-pawn stays free.} 7. Nf3 Nge7 {On e7 the knight keeps the long diagonal open and can go to f5 or c6 later.} 8. O-O O-O {Solid. We'll aim for ...Rb8 and ...b5 on the queenside while White goes for f5. [%cal Gb7b5]}

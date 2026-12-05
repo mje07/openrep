@@ -1,0 +1,18 @@
+[Title "9.Bc4: the main line"]
+[Id "yugoslav-bc4"]
+[Summary "White aims Bc4–b3 at our king. We counter with ...Rc8, ...Ne5 and ...Nc4."]
+
+{The Sicilian Dragon. Our bishop on g7 will be the dragon's fire, breathing down the long diagonal. [%cal Gg7a1]}
+1. e4 c5 {The Sicilian: fight for d4 from the side and create an imbalance.} 2. Nf3 d6 {Control e5 and prepare ...Nf6.} 3. d4 cxd4 {Trade a wing pawn for a centre pawn.} 4. Nxd4 Nf6 {Hit e4 with tempo.} 5. Nc3 g6 {The Dragon! The pawn structure looks like a dragon's spine, and the bishop goes to g7. [%cal Gf8g7]} 6. Be3 Bg7 {The dragon bishop is in place.} 7. f3 {The Yugoslav Attack: f3 supports e4, stops ...Ng4, and prepares g4–h4–h5.} O-O {Castle: our king hides behind the dragon bishop.} 8. Qd2 Nc6 {Develop and pressure d4.} 9. Bc4 {The bishop eyes f7 and our king's diagonal.} Bd7 {Connect and prepare ...Rc8.} 10. O-O-O Rc8 {The rook on the half-open c-file is our attacking piece. [%cal Gc8c3]} 11. Bb3 Ne5 {The knight heads to c4 to exchange White's dangerous bishop. [%cal Ge5c4]} 12. Kb1 Nc4 {Challenge the bishop.} 13. Bxc4 Rxc4 {Our rook is active on c4. Now ...b5–b4 and ...Qa5 are coming, while the dragon bishop eyes b2.} 14. g4 b5 {Race! Our queenside pawns charge at White's king. [%cal Gb5b4]}
+
+[Title "9.O-O-O d5!"]
+[Id "yugoslav-ooo"]
+[Summary "White castles straight away. Strike in the centre with ...d5."]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be3 Bg7 7. f3 O-O 8. Qd2 Nc6 9. O-O-O {White castles immediately.} d5 {The thematic central break! When White castles long, ...d5 opens lines against their king. [%cal Gd6d5]} 10. exd5 Nxd5 {Recapture and centralise the knight.} 11. Nxc6 bxc6 {The b-file opens for our rook and the dragon bishop wakes up. [%cal Gg7b2]} 12. Bd4 e5 {Gain space and kick the bishop.} 13. Bc5 Be6 {Develop and offer the d5 knight extra support. Black has a dynamic position with excellent piece activity.}
+
+[Title "9.g4: trade on e6"]
+[Id "yugoslav-g4"]
+[Summary "White pushes g4 early. Develop ...Be6 and use the f-file."]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be3 Bg7 7. f3 O-O 8. Qd2 Nc6 9. g4 {White starts the pawn storm immediately.} Be6 {Challenge the d4 knight.} 10. Nxe6 fxe6 {Our rook gets the half-open f-file and the e6 pawn controls d5. [%cal Gf8f3]} 11. O-O-O Ne5 {The knight eyes f3 and c4. Black has excellent central control.}

@@ -1,0 +1,11 @@
+{
+	"name": "OpenRep: chess opening trainer",
+	"short_name": "OpenRep",
+	"description": "Free chess opening courses with interactive lessons, drills and spaced repetition.",
+	"start_url": "./",
+	"scope": "./",
+	"display": "standalone",
+	"background_color": "#f6f3ee",
+	"theme_color": "#2f9e6e",
+	"icons": [{ "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}

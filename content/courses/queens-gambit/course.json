@@ -1,0 +1,23 @@
+{
+	"title": "Queen's Gambit",
+	"side": "white",
+	"level": "intermediate",
+	"eco": "D06–D69",
+	"order": 3,
+	"accent": "#8a5cf6",
+	"tagline": "Offer a pawn, take the centre, and squeeze. A classic for every level.",
+	"description": "1.d4 d5 2.c4 has been a world-championship weapon for over a century. You put pressure on Black's centre from the side, and whether Black accepts, declines, or chooses the Slav, you get clear plans: the minority attack, central breaks with e4, and quick development. This course covers the Queen's Gambit Declined, Accepted, the Slav, and the Albin Countergambit with its famous traps.",
+	"videos": [
+		{ "id": "mfLWVoXogKo", "title": "How to play the Queen's Gambit" },
+		{ "id": "NTOPdpKMuUI", "title": "How to play the Queen's Gambit (overview)" }
+	],
+	"sources": [
+		{ "title": "Wikibooks: Chess Opening Theory / 1. d4 d5 2. c4", "url": "https://en.wikibooks.org/wiki/Chess_Opening_Theory/1._d4/1...d5/2._c4", "license": "CC BY-SA 4.0" },
+		{ "title": "Lichess opening explorer (masters database)", "url": "https://lichess.org/analysis#explorer", "license": "CC0 data" }
+	],
+	"chapters": [
+		{ "file": "01-declined.pgn", "title": "Queen's Gambit Declined", "summary": "2...e6: the Tartakower, the Exchange variation, and the Elephant Trap." },
+		{ "file": "02-accepted.pgn", "title": "Queen's Gambit Accepted", "summary": "2...dxc4: win the pawn back with e3 and Bxc4, and don't fall for ...b5 tricks." },
+		{ "file": "03-slav-albin.pgn", "title": "Slav and Albin", "summary": "2...c6 and the gambit 2...e5, plus Lasker's famous underpromotion trap." }
+	]
+}

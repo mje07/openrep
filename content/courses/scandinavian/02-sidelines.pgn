@@ -1,0 +1,17 @@
+[Title "2.e5: the Advance"]
+[Id "advance"]
+[Summary "White pushes past. Play ...Bf5, ...e6 and ...c5, just like the Caro-Kann."]
+
+1. e4 d5 2. e5 {White pushes past our pawn.} Bf5 {Bishop out before ...e6, as in the Caro-Kann Advance.} 3. d4 e6 {Solid chain.} 4. c3 c5 {Attack the base of White's chain. We gained a tempo compared to the Caro-Kann because our c-pawn went to c5 in one move! [%cal Gc5d4]} 5. Nf3 Nc6 {Pile up on d4.} 6. Be2 Qb6 {Pressure on d4 and b2. A great version of the French Advance for Black.}
+
+[Title "2.Nc3: avoid the trade"]
+[Id "nc3"]
+[Summary "White defends e4. Push ...d4 and gain space."]
+
+1. e4 d5 2. Nc3 {White refuses to take on d5.} d4 {Kick the knight and grab space. [%cal Gd5d4]} 3. Nce2 e5 {Support the d4 pawn. We have a big centre.} 4. Ng3 Be6 {Develop and control c4. Black's space advantage makes this very comfortable.} 5. Nf3 f6 {Solid support of e5. We'll follow with ...Qd7, ...Nc6 and castle queenside.}
+
+[Title "3.Nf3: delayed Nc3"]
+[Id "nf3"]
+[Summary "White develops the king's knight first. Pin with ...Bg4."]
+
+1. e4 d5 2. exd5 Qxd5 3. Nf3 {White doesn't hit our queen yet.} Bg4 {Pin the knight while we can.} 4. Be2 Nc6 {Fast development. We'll castle queenside.} 5. d4 O-O-O {Long castle! Our rook on d8 puts immediate pressure on d4. [%cal Gd8d4]} 6. c3 e5 {Strike in the centre. Black's pieces are very active.}

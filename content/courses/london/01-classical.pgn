@@ -1,0 +1,18 @@
+[Title "Main setup vs ...e6 and ...Bd6"]
+[Id "main-bd6"]
+[Summary "Black challenges your bishop with ...Bd6. Retreat to g3 and let Black take toward the h-file."]
+
+{The London System! We'll play the same setup almost every game: pawns on d4, e3, c3, and the dark-squared bishop on f4 outside the pawn chain.}
+1. d4 {Claim the centre with the queen's pawn.} d5 2. Bf4 {The signature London move: develop the dark-squared bishop BEFORE playing e3, so it doesn't get locked in. [%cal Gc1f4] [%csl Gf4]} Nf6 3. e3 {Support d4 and open a path for the light-squared bishop. [%cal Gf1d3]} e6 4. Nf3 {Develop toward the centre and eye the e5 square. [%cal Gf3e5]} Bd6 {Black offers a trade of dark-squared bishops.} 5. Bg3 {Retreat to g3 instead of trading. If Black takes, we recapture with the h-pawn and open the h-file for our rook! [%cal Gh1h7]} O-O 6. Nbd2 {The knight goes to d2 in the London, not c3, so our c-pawn can go to c3 and support d4.} c5 7. c3 {The London pyramid: c3, d4, e3. Rock solid. [%csl Gc3,Gd4,Ge3]} Nc6 8. Bd3 {Bishop to its best diagonal, aiming at h7 and Black's king. [%cal Gd3h7]} b6 9. Ne5 {Jump into e5! This knight is the spearhead of our kingside attack. [%csl Ge5]} Bb7 10. f4 {Lock the knight into e5 with the f-pawn. Next we can castle, play Qf3 and Rf3–h3, and swing pieces toward Black's king. [%cal Gf4e5,Gd1f3]}
+
+[Title "Black trades: ...Bxg3"]
+[Id "bxg3"]
+[Summary "Black takes on g3. Recapture with the h-pawn and use the half-open h-file."]
+
+1. d4 d5 2. Bf4 Nf6 3. e3 e6 4. Nf3 Bd6 5. Bg3 Bxg3 {Black trades bishops.} 6. hxg3 {Always take toward the centre... except here! hxg3 opens the h-file for our rook, so it is the better recapture. [%cal Gh1h7]} Nbd7 7. Nbd2 {Same setup: knight to d2, c3 coming.} O-O 8. Bd3 {Aim at h7. Our rook on h1 also points at h7! [%cal Gd3h7,Gh1h7] [%csl Rh7]} c5 9. c3 {Pyramid complete.} Qc7 10. Qc2 {Our queen joins the battery on the b1–h7 diagonal. Black must be careful about Bxh7+ sacrifices. [%cal Gc2h7]}
+
+[Title "Black hits back with ...Qb6"]
+[Id "qb6"]
+[Summary "The most annoying idea for London players: ...c5 and ...Qb6 hitting b2."]
+
+1. d4 d5 2. Bf4 Nf6 3. e3 c5 {Black strikes at d4 immediately.} 4. c3 {Support d4 with the c-pawn. We don't mind ...cxd4 exd4: our bishop and centre stay strong.} Nc6 5. Nd2 {Knight first to d2, keeping f3 for the other knight and getting ready for Qb3.} Qb6 {Black attacks b2 and d4 together.} 6. Qb3 {Meet the queen with the queen! If Black trades on b3, we recapture with the a-pawn and get a nice open a-file.} c4 {Black kicks the queen and grabs space.} 7. Qc2 {The queen retreats but keeps an eye on e4 and the b1–h7 diagonal.} Bf5 {The bishop hits our queen.} 8. Qc1 {Back to c1, a well-known idea in this line. The queen will come back to life after b3 or e4.} e6 9. Ngf3 {Develop and prepare Be2, O-O and an eventual b3 or e4 break to challenge Black's pawn chain.}

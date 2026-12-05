@@ -1,0 +1,11 @@
+[Title "Classical main line"]
+[Id "classical-main"]
+[Summary "The bishop goes f5–g6–h7. Simple, sound, and solid."]
+
+1. e4 c6 2. d4 d5 3. Nc3 dxe4 {Take: White's knight will recapture on e4.} 4. Nxe4 Bf5 {The Classical Variation. Our bishop develops with tempo against the knight. [%cal Gf5e4]} 5. Ng3 {The knight attacks our bishop.} Bg6 {Retreat but stay on the h7–b1 diagonal.} 6. h4 {White threatens h5 to trap the bishop.} h6 {Give the bishop the h7 square. [%cal Gg6h7]} 7. Nf3 Nd7 {Stop Ne5, which would attack our bishop.} 8. h5 Bh7 {Safe at home.} 9. Bd3 Bxd3 {Trade off White's best attacking piece.} 10. Qxd3 e6 {Solid pawn chain.} 11. Bd2 Ngf6 {Develop. White usually castles queenside here.} 12. O-O-O Be7 {Castle short next. A super-solid position where Black has no weaknesses.}
+
+[Title "6.N1e2: the ...e5 counterpunch"]
+[Id "classical-n1e2"]
+[Summary "White heads Ne2–f4. Break with ...e5 and win time with ...Qa5+."]
+
+1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Bf5 5. Ng3 Bg6 6. N1e2 {White plans Nf4 to hunt our bishop.} Nf6 {Develop normally.} 7. Nf4 e5 {Counterattack in the centre! [%cal Ge5d4,Ge5f4]} 8. dxe5 Qa5+ {Check, and then our queen takes e5 back.} 9. c3 Qxe5+ {Material is level and we've got active pieces. Black is very comfortable.}

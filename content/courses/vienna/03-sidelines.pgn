@@ -1,0 +1,11 @@
+[Title "2...Bc5: grab the bishop pair"]
+[Id "bc5"]
+[Summary "Trade Black's best piece with Na4."]
+
+1. e4 e5 2. Nc3 Bc5 {Black develops the bishop to c5 straight away.} 3. Nf3 {Attack e5.} d6 4. Na4 {Chase the strong bishop and win the bishop pair. [%cal Ga4c5]} Bb6 5. Nxb6 {Trade.} axb6 6. d4 {We have the two bishops and a strong centre. Long-term, that's a lasting edge.}
+
+[Title "2...Nc6 3.f4: Vienna Gambit vs Nc6"]
+[Id "nc6-f4"]
+[Summary "Against 2...Nc6, f4 still works if prepared with Bc4 and d3."]
+
+1. e4 e5 2. Nc3 Nc6 3. Bc4 Bc5 {Black mirrors us.} 4. d3 {Solid: now f4 is a serious threat.} Nf6 5. f4 {Here comes the f-pawn. If Black takes, we recapture with the bishop and get a half-open f-file. [%cal Gf4e5]} d6 6. Nf3 {Develop and keep the tension. We plan to castle and play f5 or fxe5 when the moment is right.}

@@ -1,0 +1,18 @@
+[Title "Tartakower main line"]
+[Id "qgd-tartakower"]
+[Summary "Pin with Bg5, trade on d5 and pressure the c-file."]
+
+{The Queen's Gambit: we offer the c-pawn to drag Black's d-pawn away from the centre.}
+1. d4 {Take the centre.} d5 2. c4 {The Queen's Gambit. It's not really a gambit: if Black takes, we can usually win the pawn back. [%cal Gc4d5]} e6 {The Queen's Gambit Declined: Black holds d5 firmly.} 3. Nc3 {Pile up on d5. [%cal Gc3d5]} Nf6 4. Bg5 {Pin the knight that defends d5. [%cal Gg5d8]} Be7 {Black unpins.} 5. e3 {Open the light-squared bishop's path.} O-O 6. Nf3 {Develop the last minor piece toward the centre.} h6 {Black asks our bishop a question.} 7. Bh4 {Keep the pin.} b6 {The Tartakower: Black plans ...Bb7 to fight for the long diagonal.} 8. cxd5 {Release the tension at the right moment.} Nxd5 9. Bxe7 {Trade off Black's good bishop.} Qxe7 10. Nxd5 {Simplify.} exd5 11. Rc1 {Our rook takes the half-open c-file and eyes c7. We'll follow with Be2 or Bd3 and pressure Black's hanging pawns if they appear. [%cal Gc1c7]}
+
+[Title "Exchange variation: minority attack"]
+[Id "qgd-exchange"]
+[Summary "Trade on d5 early, then push your b-pawn to create weaknesses."]
+
+1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 {The Exchange variation: we fix Black's pawn structure.} exd5 5. Bg5 {Pin the knight.} c6 6. Qc2 {A clever move: it stops ...Bf5, keeping Black's light-squared bishop passive. [%csl Rf5]} Be7 7. e3 {Solid.} Nbd7 8. Bd3 {Develop.} O-O 9. Nge2 {The knight goes to e2 to keep f2–f3 and e4 possible later.} Re8 10. O-O {Our plan: the minority attack. We'll play Rab1, b4 and b5 to create a weak pawn on c6. [%cal Gb2b4,Gb4b5]}
+
+[Title "Avoid the Elephant Trap"]
+[Id "elephant-trap"]
+[Summary "Black's ...Nbd7 sets a trap on d5. Don't take the pawn!"]
+
+1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5 Nbd7 {This looks like it hangs d5. It doesn't!} 5. cxd5 {Trade to clarify the centre.} exd5 6. e3 {Don't play Nxd5?? Black answers ...Nxd5! and if Bxd8 then ...Bb4+ wins back the queen with an extra piece. Just develop calmly. [%csl Rd5]} c6 7. Bd3 {Develop the bishop.} Be7 8. Qc2 {Stop ...Bf5 and prepare to castle.} O-O 9. Nge2 {Same structure as the Exchange variation. The minority attack is coming.}

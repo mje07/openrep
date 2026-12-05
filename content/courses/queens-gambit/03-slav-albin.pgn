@@ -1,0 +1,11 @@
+[Title "Slav main line"]
+[Id "slav-main"]
+[Summary "Black supports d5 with ...c6. Play a4 to stop ...b5 and regain the pawn."]
+
+1. d4 d5 2. c4 c6 {The Slav: Black defends d5 and keeps the light-squared bishop free.} 3. Nf3 {Develop flexibly.} Nf6 4. Nc3 {More pressure on d5.} dxc4 {Now Black takes, planning ...b5 to hold the pawn.} 5. a4 {Stop ...b5! Now we'll win the pawn back with e3 and Bxc4. [%csl Rb5]} Bf5 6. e3 {Open the path for the bishop.} e6 7. Bxc4 {Pawn regained.} Bb4 8. O-O {Castle.} O-O 9. Qe2 {Prepare e4, our main central break. [%cal Ge3e4]}
+
+[Title "Albin Countergambit: avoid Lasker's trap"]
+[Id "albin"]
+[Summary "2...e5!? is a sharp gambit. Develop with Nf3 and g3; avoid an early e3."]
+
+1. d4 d5 2. c4 e5 {The Albin Countergambit, a sharp gambit. Black gives a pawn for an annoying wedge on d4.} 3. dxe5 {Take the pawn.} d4 {The wedge on d4 cramps our position.} 4. Nf3 {Develop and keep an eye on d4. Don't play 4.e3? Bb4+ 5.Bd2 dxe3! and if 6.Bxb4?? exf2+ 7.Ke2 fxg1=N+! Lasker's famous underpromotion trap. [%cal Gf3d4]} Nc6 5. g3 {Fianchetto: the bishop on g2 will pressure the long diagonal and Black's d4 pawn. [%cal Gf1g2]} Be6 6. Nbd2 {Develop. The knight can go to b3 to win the d4 pawn later.} Qd7 7. Bg2 {White keeps the extra pawn and a comfortable position.}

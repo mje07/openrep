@@ -1,0 +1,11 @@
+[Title "Classical: 6.Be2"]
+[Id "classical"]
+[Summary "White plays quietly. Develop and play ...Be6 and ...Qc8."]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be2 {The Classical: White castles kingside and plays positionally.} Bg7 {The dragon bishop takes its post.} 7. O-O O-O {Castle.} 8. Be3 Nc6 {Develop and eye d4.} 9. Nb3 Be6 {Develop and fight for the c4 and d5 squares.} 10. f4 Qc8 {Connect the rooks and prepare ...Rd8 or ...Bc4 to trade White's good bishop. [%cal Ge6c4]}
+
+[Title "Levenfish: 6.f4"]
+[Id "levenfish"]
+[Summary "White threatens e5. Stop it with ...Nbd7."]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. f4 {The Levenfish: White threatens e5, kicking our knight.} Nbd7 {Control e5 so the push is impossible. [%csl Ge5]} 7. Nf3 Bg7 {The dragon bishop arrives.} 8. Bd3 O-O {Castle.} 9. O-O Nc5 {Hit the d3 bishop and pressure e4. A comfortable Dragon structure.}

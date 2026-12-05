@@ -1,0 +1,28 @@
+{
+	"extends": "$app/tsconfig",
+	"compilerOptions": {
+		"allowJs": true,
+		"checkJs": false,
+		"resolveJsonModule": true,
+		"skipLibCheck": true,
+		"strict": true,
+		"paths": {
+			"#lib/*": [
+				"./src/lib/*"
+			]
+		},
+		"types": [
+			"$app/types",
+			"node",
+			"vite/client"
+		]
+	},
+	"include": [
+		"src",
+		"scripts",
+		"*"
+	],
+	"exclude": [
+		"src/service-worker.ts"
+	]
+}

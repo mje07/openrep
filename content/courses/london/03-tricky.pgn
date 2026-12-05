@@ -1,0 +1,11 @@
+[Title "Punishing ...c5, d5 and ...Qxb2"]
+[Id "poisoned-pawn"]
+[Summary "Black grabs the b2 pawn with the queen. Develop with tempo and hunt the queen."]
+
+1. d4 Nf6 2. Bf4 c5 {An aggressive try.} 3. d5 {Gain space: our pawn cramps Black's queenside knight. [%csl Gd5]} Qb6 {Black attacks b2.} 4. Nc3 {Defend? No! We let Black take b2 and develop instead.} Qxb2 {The poisoned pawn.} 5. Bd2 {Now our rook is defended, and Nb5 or Rb1 will chase the queen around. [%cal Ga1b1,Gc3b5]} Qb6 6. e4 {Huge centre, fast development. White's lead in development is worth much more than a pawn.} d6 7. f4 {Grab even more space. Black's queen is offside and White has a big initiative. [%cal Ge4e5]}
+
+[Title "Black copies with ...Bf5"]
+[Id "mirror"]
+[Summary "Black mirrors your bishop. Hit b7 with c4 and Qb3."]
+
+1. d4 d5 2. Bf4 Bf5 {The mirror London. Black's queenside is now a little weak. [%csl Rb7]} 3. e3 {Support d4 and free the f1-bishop.} e6 4. c4 {Strike at d5. Now Qb3 is coming to attack b7 and d5. [%cal Gd1b3,Gb3b7]} Bb4+ 5. Nc3 {Block with a developing move.} Nf6 6. Qb3 {Attack the b4 bishop AND the b7 pawn. [%cal Gb3b4,Gb3b7]} Nc6 7. c5 {Grab space and take away the a5 and b6 squares. Black's bishop on b4 is in danger of being trapped with a3 next. [%cal Ga2a3]}

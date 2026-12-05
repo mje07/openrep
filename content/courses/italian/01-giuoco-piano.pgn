@@ -1,0 +1,18 @@
+[Title "Pianissimo main line"]
+[Id "pianissimo-main"]
+[Summary "The modern main line: c3, d3, Re1, a4 and the knight tour to g3."]
+
+{Welcome to the Italian! Our plan is simple: develop fast, castle, and aim everything at Black's king.}
+1. e4 {Grab the centre and open lines for the queen and the light-squared bishop. [%cal Gf1c4,Gd1h5]} e5 2. Nf3 {Develop with a threat: the knight attacks e5. [%cal Gf3e5]} Nc6 {Black defends the pawn with a developing move.} 3. Bc4 {The Italian bishop! It targets f7, the square only Black's king defends. [%cal Gc4f7] [%csl Rf7]} Bc5 {The Giuoco Piano ("quiet game"): Black mirrors us and eyes f2.} 4. c3 {Prepare d4 one day, and give the bishop a retreat square on c2 or b3 if it is ever chased. [%cal Gc3d4]} Nf6 {Black hits e4.} 5. d3 {Defend e4 solidly. This is the modern, patient approach: no early fireworks, just a rock-solid centre. [%csl Ge4,Gd3]} d6 6. O-O {King safe, rook connected. Always castle early in the Italian.} O-O 7. Re1 {The rook supports e4 and prepares d4 in the future. It also frees f1 for our knight's journey. [%cal Gb1d2,Gd2f1,Gf1g3]} a6 {Black makes a retreat square on a7 for the bishop.} 8. a4 {Grab some queenside space and stop ...b5, which would harass our bishop. [%cal Ga4b5]} Ba7 9. h3 {A tiny but important move: it stops ...Bg4 pinning our knight and ...Ng4 jumping in. [%csl Rg4]} h6 10. Nbd2 {Begin the famous knight manoeuvre: d2, f1, then g3 where it eyes f5 and h5.} Re8 11. Nf1 {Our knight steps out of the way so the bishop on c1 can breathe.} Be6 {Black offers a bishop trade to blunt our c4 bishop.} 12. Bxe6 {Take the trade. Black's best attacking piece disappears, and the e6-rook can become a target for our knight later.} Rxe6 13. Ng3 {Mission complete! The knight eyes f5 and h5, Black's kingside. We'll follow with Be3, d4 or Nh4–f5 and a slow kingside build-up. [%cal Gg3f5,Gg3h5]}
+
+[Title "Black plays an early ...d5"]
+[Id "pianissimo-d5"]
+[Summary "Black breaks with ...d5 in one go. Take it and keep the pressure on e5."]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 {Same idea as before: prepare d4 and keep a home for the bishop.} Nf6 5. d3 {Solid centre first.} O-O 6. O-O {Castle early, as always in the Italian.} d5 {Black tries to free their game with an immediate central break.} 7. exd5 {Take! This opens the e-file for our rook and pulls Black's knight to the centre.} Nxd5 8. Re1 {Now e5 is attacked twice (knight and rook) and only defended by the c6-knight. [%cal Ge1e5,Gf3e5] [%csl Re5]} Bg4 {Black pins our knight to defend e5 indirectly.} 9. h3 {Ask the question! The bishop must choose: trade or retreat.} Bh5 10. Nbd2 {Bring another piece and prepare Ne4 or Nf1. Our pieces are all heading toward the centre.} Nb6 11. Bb3 {Keep the bishop on the a2–g8 diagonal, still pointing at Black's king. [%cal Gb3g8]} Qd6 12. Ne4 {Gain a tempo on Black's queen and the c5-bishop. White's position is very comfortable. [%cal Ge4d6,Ge4c5]}
+
+[Title "Black plays ...Qe7"]
+[Id "piano-qe7"]
+[Summary "Against 4...Qe7, go for the big centre with d4."]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Qe7 {Black protects e5 a second time ahead of our d4 push, an old Giuoco Piano idea.} 5. d4 {Since Black is ready to keep a pawn on e5, we can play the big centre ourselves. Strike now! [%cal Gd2d4]} Bb6 {Black keeps the bishop on the diagonal, pressuring d4.} 6. O-O {Castle before opening the position.} d6 7. h3 {Stop ...Bg4, which would pin our knight and increase the pressure on d4. [%csl Rg4]} Nf6 8. Re1 {Guard e4 so our centre stays intact.} O-O 9. Na3 {The knight heads for c2 to support d4 again. It sounds odd but it's a known regrouping. [%cal Ga3c2,Gc2d4]} h6 10. Nc2 {Now d4 is rock solid and we can think about b4, a4 or Bd3 next.}

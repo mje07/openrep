@@ -1,0 +1,11 @@
+[Title "Main line: win the pawn back"]
+[Id "qga-main"]
+[Summary "Calmly play e3 and Bxc4."]
+
+1. d4 d5 2. c4 dxc4 {The Queen's Gambit Accepted. Black gives up the centre for now.} 3. e3 {Open the bishop's path to c4. We'll win the pawn back right away. [%cal Gf1c4]} Nf6 4. Bxc4 {Material is level and we have a nice centre.} e6 5. Nf3 {Develop and protect d4.} c5 {Black hits our centre.} 6. O-O {Castle before lines open.} a6 {Black prepares ...b5 to kick our bishop.} 7. Bb3 {Step back in advance so ...b5 doesn't come with tempo.} b5 8. a4 {Challenge Black's queenside pawns right away.} b4 9. Nbd2 {The knight heads to c4 or e4 via d2. Our pieces are active and Black's queenside has become a target.}
+
+[Title "Trap: Black holds the pawn with ...b5"]
+[Id "qga-b5-trap"]
+[Summary "Defending the extra pawn with ...b5 loses material."]
+
+1. d4 d5 2. c4 dxc4 3. e3 b5 {Black tries to hang on to the pawn. Big mistake!} 4. a4 {Attack the defender of c4.} c6 {Black defends b5.} 5. axb5 {Open the a-file and clear the long diagonal.} cxb5 6. Qf3 {The long diagonal is wide open: our queen attacks the a8-rook and Black can't save it without giving up material. [%cal Gf3a8] [%csl Ra8]}

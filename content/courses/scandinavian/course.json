@@ -1,0 +1,23 @@
+{
+	"title": "Scandinavian Defence",
+	"side": "black",
+	"level": "beginner",
+	"eco": "B01",
+	"order": 6,
+	"accent": "#0ea5a4",
+	"tagline": "1...d5! Hit e4 on move one and steer the game from the start.",
+	"description": "The Scandinavian (1.e4 d5) is the most direct answer to 1.e4. After 2.exd5 Qxd5 3.Nc3 Qa5 your queen sits safely on a5, you develop ...Nf6, ...Bf5, ...e6 and ...c6, and you get a reliable Caro-Kann-like structure with very little theory. This course covers the main line, White's sidelines, and the traps you need to know.",
+	"videos": [
+		{ "id": "4Rrt0Lm176I", "title": "Chess openings: Scandinavian Defence" },
+		{ "id": "dCuF29wBr8o", "title": "Scandinavian Defence ...Qa5 explained" }
+	],
+	"sources": [
+		{ "title": "Wikibooks: Chess Opening Theory / 1. e4 d5", "url": "https://en.wikibooks.org/wiki/Chess_Opening_Theory/1._e4/1...d5", "license": "CC BY-SA 4.0" },
+		{ "title": "Lichess opening explorer (masters database)", "url": "https://lichess.org/analysis#explorer", "license": "CC0 data" }
+	],
+	"chapters": [
+		{ "file": "01-main.pgn", "title": "Main line: 3...Qa5", "summary": "Queen to a5, then ...Nf6, ...c6, ...Bf5 and ...e6: the Scandinavian fortress." },
+		{ "file": "02-sidelines.pgn", "title": "White's sidelines", "summary": "2.e5, 2.Nc3, 3.d4 and 3.Nf3: what to do when White avoids the main line." },
+		{ "file": "03-traps.pgn", "title": "Traps and pitfalls", "summary": "Patterns that win games, and the queen traps to avoid." }
+	]
+}

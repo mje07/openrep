@@ -1,0 +1,11 @@
+[Title "Sämisch: 5.f3"]
+[Id "samisch"]
+[Summary "White protects e4 with f3. Strike with ...e5 and ...c6."]
+
+1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. f3 {The Sämisch: a rock-solid centre and plans of Be3, Qd2 and a kingside pawn storm.} O-O {Castle first, then strike in the centre.} 6. Be3 e5 {Hit the centre anyway.} 7. Nge2 c6 {Prepare ...b5 or ...d5 to open lines on the queenside, where White's king might go. [%cal Gb7b5]} 8. Qd2 Nbd7 {Support e5 and keep ...b5 ideas flexible.} 9. O-O-O a6 {Prepare ...b5 to attack White's king.}
+
+[Title "Four Pawns Attack: 5.f4"]
+[Id "four-pawns"]
+[Summary "White grabs maximum space. Hit back with ...c5 and ...e6."]
+
+1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. f4 {The Four Pawns Attack: a huge centre that can also become a target.} O-O {Castle before the position opens up.} 6. Nf3 c5 {Strike at the centre from the side. [%cal Gc5d4]} 7. d5 e6 {Undermine d5 right away.} 8. Be2 exd5 {Open the e-file for our rook.} 9. cxd5 Re8 {Pressure on e4. Black's pieces are active and White's centre is under fire. [%cal Ge8e4]}

@@ -1,0 +1,18 @@
+[Title "Short system: 4.Nf3 and 5.Be2"]
+[Id "advance-short"]
+[Summary "The modern main line. Develop, then hit d4 with ...c5 and ...Nc6."]
+
+{Welcome to the Caro-Kann! We prepare ...d5 with ...c6 so that our light-squared bishop can come out before we play ...e6.}
+1. e4 c6 {Prepare ...d5. The c-pawn will support it so we can recapture with a pawn. [%cal Gc7c6,Gd7d5]} 2. d4 d5 {Challenge e4 straight away. [%cal Gd5e4]} 3. e5 {The Advance Variation: White grabs space.} Bf5 {The whole point of the Caro-Kann: our bishop gets outside the pawn chain BEFORE we play ...e6. [%cal Gc8f5]} 4. Nf3 e6 {Now the pawn chain is solid and our bishop is free.} 5. Be2 c5 {Strike at the base of White's pawn chain. In closed centres, attack the chain at its base! [%cal Gc5d4] [%csl Rd4]} 6. O-O Nc6 {More pressure on d4.} 7. c3 cxd4 {Release the tension now so that White can't keep the chain with c3.} 8. cxd4 Nge7 {The knight heads for c8 and b6, or g6 and f5, hunting White's weak points.} 9. Nc3 Nc8 {An unusual-looking but standard regrouping: the knight heads to b6 to control c4 and d5. [%cal Gc8b6]}
+
+[Title "4.Bd3: trade the bishops"]
+[Id "advance-bd3"]
+[Summary "White offers a bishop trade. Accept, then play ...e6 and ...c5."]
+
+1. e4 c6 2. d4 d5 3. e5 Bf5 4. Bd3 {White offers to trade our good bishop.} Bxd3 {Take. Trading leaves us with no "bad" bishop problems.} 5. Qxd3 e6 {Solid pawn chain. Now our remaining bishop on f8 is the good one.} 6. Nf3 c5 {Same plan as always: hit the base of the chain.} 7. O-O Nc6 {Pile up on d4.} 8. c3 Qb6 {Another attacker on d4, and the b2 pawn is a target too. [%cal Gb6d4,Gb6b2]}
+
+[Title "4.h4: the aggressive try"]
+[Id "advance-h4"]
+[Summary "White tries to trap the bishop with h4–h5. Stop it with ...h5."]
+
+1. e4 c6 2. d4 d5 3. e5 Bf5 4. h4 {White threatens g4 and h5 to trap our bishop.} h5 {Stop g4–g5 ideas cold. The g5 square becomes a weakness, but our bishop is safe. [%csl Gh5]} 5. c4 e6 {Solid. We keep the bishop on f5 and finish development.} 6. Nc3 Ne7 {The knight heads to g6 or f5 later, targeting h4.} 7. Nge2 dxc4 {Grab the c4 pawn, which White left hanging.}

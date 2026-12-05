@@ -1,0 +1,18 @@
+[Title "Main line: 3...d5"]
+[Id "gambit-d5"]
+[Summary "Black's best reply. Push to e5 and build a big centre."]
+
+{The Vienna! Our knight goes to c3 first so the f-pawn is free to charge forward.}
+1. e4 {Take the centre and open lines for the bishop and queen.} e5 2. Nc3 {Develop and defend e4, keeping the f-pawn free. [%cal Gf2f4]} Nf6 3. f4 {The Vienna Gambit! Attack e5 and threaten to push e5, kicking Black's knight. [%cal Gf4e5]} d5 {The best reply: Black strikes back in the centre.} 4. fxe5 {Take the pawn.} Nxe4 {Black's knight jumps into the centre.} 5. Nf3 {Develop and support e5. We'll play d4 next for a big centre. [%cal Gd2d4]} Be7 6. d4 {Huge centre. The e5 pawn cramps Black's kingside. [%csl Gd4,Ge5]} O-O 7. Bd3 {Challenge the strong knight on e4.} f5 {Black props up the knight.} 8. exf6 {Take en passant, opening the f-file for our rook after castling.} Bxf6 9. O-O {Castle into the open f-file. Our pieces are pointing at Black's king. [%cal Gf1f6]}
+
+[Title "Black takes: 3...exf4"]
+[Id "gambit-exf4"]
+[Summary "Black accepts the gambit. Push e5 and win the pawn back with interest."]
+
+1. e4 e5 2. Nc3 Nf6 3. f4 exf4 {Black takes the gambit pawn.} 4. e5 {Kick the knight! It has no good squares. [%cal Ge4e5] [%csl Rf6]} Ng8 {The knight has to go home.} 5. Nf3 {Develop. We'll win back f4 later, and Black has no development at all.} d6 6. d4 {Big centre.} dxe5 7. Qe2 {Pin the e5 pawn against Black's king, so we recapture with tempo. [%cal Ge2e8]} Be7 8. dxe5 {White is far ahead in development, and the f4 pawn will fall soon. [%cal Gc1f4]}
+
+[Title "Black plays 3...d6"]
+[Id "gambit-d6"]
+[Summary "A passive reply. Develop and enjoy the open f-file."]
+
+1. e4 e5 2. Nc3 Nf6 3. f4 d6 {Black holds e5 passively.} 4. Nf3 {Develop and add pressure on e5.} Nc6 5. Bb5 {Pin the knight that defends e5. [%cal Gb5e8]} Bd7 6. d3 {Solid. We'll castle and open the f-file with fxe5 at the right moment.} exf4 7. Bxf4 {Our bishop is active on f4. Next we castle and use the half-open f-file. [%cal Gf4d6]}

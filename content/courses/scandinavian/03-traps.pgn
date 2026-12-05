@@ -1,0 +1,11 @@
+[Title "Trap: 4.Bc4 ...Bg4 h3 g4"]
+[Id "trap-bc4"]
+[Summary "White chases our bishop with h3 and g4. Hit back with ...Bb4!"]
+
+1. e4 d5 2. exd5 Qxd5 3. Nc3 Qa5 4. Bc4 Nf6 {Develop as usual.} 5. Nf3 Bg4 {Pin the knight.} 6. h3 Bh5 {Keep the pin.} 7. g4 Bg6 {Our bishop is safe on g6.} 8. Ne5 e6 {Cover f7 first.} 9. d4 Bb4 {Pin the c3 knight. With ...Ne4 coming, White's knight on c3 is under heavy fire. [%cal Gb4c3,Ga5c3]} 10. Bd2 Ne4 {Now c3 is attacked three times and pinned. White is struggling.}
+
+[Title "Pitfall: ...c6 saves the queen"]
+[Id "pitfall-nb5"]
+[Summary "Why ...c6 matters: without it, Bd2 and Nb5 can trap the queen."]
+
+1. e4 d5 2. exd5 Qxd5 3. Nc3 Qa5 4. d4 Nf6 5. Nf3 c6 {Never skip this move! Without ...c6, Bd2 and Nd5 or Nb5 ideas leave our queen with no squares.} 6. Bd2 Bg4 {The bishop is active. With c6 played, our queen has c7 and d8 to retreat to.} 7. Nd5 Qd8 {Safe!} 8. Nxf6+ gxf6 {This time we take with the g-pawn: the open g-file gives our rook an active line, and our centre stays intact. [%cal Gh8g8]}

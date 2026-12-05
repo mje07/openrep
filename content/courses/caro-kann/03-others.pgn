@@ -1,0 +1,17 @@
+[Title "Exchange Variation"]
+[Id "exchange"]
+[Summary "White trades on d5 and plays Bd3. Develop ...Bg4 and ...Qd7."]
+
+1. e4 c6 2. d4 d5 3. exd5 cxd5 {The pawn structure is symmetrical, with a half-open c-file for us.} 4. Bd3 Nc6 {Pressure on d4.} 5. c3 Nf6 {Develop and control e4.} 6. Bf4 Bg4 {Develop the bishop actively before ...e6, as always.} 7. Qb3 {White attacks b7.} Qd7 {Defend b7 with the queen. Our queen also connects with the bishop.} 8. Nd2 e6 {Now that the bishop is out, ...e6 builds a solid chain.} 9. Ngf3 Bxf3 {Trade before White plays Ne5.} 10. Nxf3 Bd6 {Activate the bishop. We'll castle and play ...b5–b4 in a minority attack of our own! [%cal Gb7b5,Gb5b4]}
+
+[Title "Fantasy Variation: 3.f3"]
+[Id "fantasy"]
+[Summary "White props up e4 with f3. Play ...e6 and pin with ...Bb4."]
+
+1. e4 c6 2. d4 d5 3. f3 {The Fantasy: aggressive but a little loosening.} e6 {Solid. Now ...Bb4 and ...c5 are coming.} 4. Nc3 Bb4 {Pin the knight and pressure e4. [%cal Gb4c3]} 5. Bd2 Ne7 {The knight goes to e7 so the f-pawn stays free.} 6. a3 Bxc3 {Take the knight before it can recapture with the pawn.} 7. Bxc3 dxe4 {Open the position while White's king is still in the centre.} 8. fxe4 Ng6 {The knight eyes e5 and f4, and ...e5 is coming to undermine White's centre. [%cal Ge6e5]}
+
+[Title "Two Knights: 2.Nc3 and 3.Nf3"]
+[Id "two-knights"]
+[Summary "White develops knights first. Pin with ...Bg4 and trade."]
+
+1. e4 c6 2. Nc3 d5 {Challenge e4, Caro-Kann style.} 3. Nf3 {The Two Knights Variation.} Bg4 {Pin the knight. If White kicks, we trade bishop for knight.} 4. h3 Bxf3 {Give up the bishop pair to get a solid centre.} 5. Qxf3 e6 {Solid. Our pawns on light squares work well with the remaining bishop on f8.} 6. d3 Nf6 {Develop the knight to its best square.} 7. Bd2 Nbd7 {Flexible development. We'll play ...Bc5 or ...Be7 and castle.} 8. O-O-O Qb6 {Our queen eyes b2 and f2. A solid, comfortable position. [%cal Gb6b2,Gb6f2]}

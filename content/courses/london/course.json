@@ -1,0 +1,23 @@
+{
+	"title": "London System",
+	"side": "white",
+	"level": "beginner",
+	"eco": "D02 / A46 / A48",
+	"order": 2,
+	"accent": "#3a7bd5",
+	"tagline": "One setup against everything: solid, low-theory, and full of hidden punch.",
+	"description": "The London is a system rather than a single line: d4, Bf4, e3, c3, Nf3, Nbd2 and Bd3, played against almost anything Black does. It's beloved at every level because the plans repeat from game to game. This course teaches the core setup, how to handle the annoying ...c5 and ...Qb6 ideas, King's Indian setups, and a few traps that win games quickly.",
+	"videos": [
+		{ "id": "c3PFB6S9HV8", "title": "How to play the London System" },
+		{ "id": "IIsjDXb79Cs", "title": "London System: general theory and basic concepts" }
+	],
+	"sources": [
+		{ "title": "Wikibooks: Chess Opening Theory / 1. d4 d5 2. Bf4", "url": "https://en.wikibooks.org/wiki/Chess_Opening_Theory/1._d4/1...d5/2._Bf4", "license": "CC BY-SA 4.0" },
+		{ "title": "Lichess opening explorer (masters database)", "url": "https://lichess.org/analysis#explorer", "license": "CC0 data" }
+	],
+	"chapters": [
+		{ "file": "01-classical.pgn", "title": "The core setup vs ...d5", "summary": "Bf4, e3, c3, Bd3, Nbd2: build the pyramid and learn the Ne5 attack." },
+		{ "file": "02-kings-indian.pgn", "title": "Against King's Indian setups", "summary": "Black fianchettoes. Keep your bishop, play h3, and claim space." },
+		{ "file": "03-tricky.pgn", "title": "Tricky replies and traps", "summary": "Early ...c5, ...Qb6 and mirror setups, plus how to punish greedy queens." }
+	]
+}

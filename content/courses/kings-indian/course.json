@@ -1,0 +1,23 @@
+{
+	"title": "King's Indian Defence",
+	"side": "black",
+	"level": "intermediate",
+	"eco": "E60–E99",
+	"order": 8,
+	"accent": "#b8860b",
+	"tagline": "Let White take the centre, then smash it, with a kingside attack to finish.",
+	"description": "The King's Indian (1.d4 Nf6 2.c4 g6) is a hypermodern fighting defence. Black fianchettoes, castles, and lets White build a big centre, then counterattacks with ...e5 and ...f5. Bobby Fischer and Garry Kasparov won countless games with it. This course covers the Classical (including the Mar del Plata), the Sämisch, the Four Pawns Attack, the Fianchetto, and how to play the KID setup against the London.",
+	"videos": [
+		{ "id": "gtnbr9l_0jI", "title": "How to play the King's Indian Defence" },
+		{ "id": "YCVuOc-MNvg", "title": "The King's Indian Defence explained in 12 minutes" }
+	],
+	"sources": [
+		{ "title": "Wikibooks: Chess Opening Theory / King's Indian Defence", "url": "https://en.wikibooks.org/wiki/Chess_Opening_Theory/1._d4/1...Nf6/2._c4/2...g6", "license": "CC BY-SA 4.0" },
+		{ "title": "Lichess opening explorer (masters database)", "url": "https://lichess.org/analysis#explorer", "license": "CC0 data" }
+	],
+	"chapters": [
+		{ "file": "01-classical.pgn", "title": "Classical Variation", "summary": "The Mar del Plata, Petrosian and Exchange: the heart of the KID." },
+		{ "file": "02-samisch-four-pawns.pgn", "title": "Sämisch and Four Pawns", "summary": "White's most aggressive tries, and how to hit back." },
+		{ "file": "03-fianchetto-london.pgn", "title": "Fianchetto and the London", "summary": "Quieter systems where the KID setup still works." }
+	]
+}

@@ -1,0 +1,23 @@
+{
+	"title": "Vienna Game & Gambit",
+	"side": "white",
+	"level": "intermediate",
+	"eco": "C25–C29",
+	"order": 4,
+	"accent": "#e0702f",
+	"tagline": "Knight to c3, then f4: an aggressive 1.e4 e5 weapon with many traps.",
+	"description": "The Vienna (1.e4 e5 2.Nc3) delays Nf3 so the f-pawn can join the fight. Against 2...Nf6 the Vienna Gambit (3.f4) leads to fast attacks on the kingside; against other moves you get a flexible Italian-style setup. This course covers the main gambit lines, the solid Bc4 approach, and the wild Frankenstein-Dracula variation.",
+	"videos": [
+		{ "id": "NKeSyWouCPc", "title": "The Vienna Gambit: ideas, patterns, traps and all variations" },
+		{ "id": "ujd6Pj24QuA", "title": "Learn the Vienna Gambit in 30 minutes" }
+	],
+	"sources": [
+		{ "title": "Wikibooks: Chess Opening Theory / 2. Nc3", "url": "https://en.wikibooks.org/wiki/Chess_Opening_Theory/1._e4/1...e5/2._Nc3", "license": "CC BY-SA 4.0" },
+		{ "title": "Lichess opening explorer (masters database)", "url": "https://lichess.org/analysis#explorer", "license": "CC0 data" }
+	],
+	"chapters": [
+		{ "file": "01-gambit.pgn", "title": "Vienna Gambit vs 2...Nf6", "summary": "3.f4! Push e5, kick the knight, and attack." },
+		{ "file": "02-bc4.pgn", "title": "The Bc4 Vienna", "summary": "A calmer approach against 2...Nc6 and 2...Nf6, including Frankenstein-Dracula." },
+		{ "file": "03-sidelines.pgn", "title": "Other replies", "summary": "2...Bc5 and 2...Nc6: grab the bishop pair or set up f4." }
+	]
+}

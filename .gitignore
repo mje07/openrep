@@ -1,0 +1,9 @@
+node_modules
+/build
+/.svelte-kit
+/src/lib/generated
+/content/_raw
+.DS_Store
+*.log
+e2e-failure.png
+/screens

@@ -1,0 +1,11 @@
+[Title "Fianchetto: Panno setup"]
+[Id "fianchetto"]
+[Summary "White fianchettoes too. Play ...Nc6, ...a6 and ...Rb8 for queenside play."]
+
+1. d4 Nf6 2. c4 g6 3. Nf3 Bg7 {The bishop takes the long diagonal.} 4. g3 O-O {Castle early.} 5. Bg2 d6 {Control e5 and open the c8-bishop.} 6. O-O Nc6 {The Panno: the knight pressures d4.} 7. Nc3 a6 {Prepare ...Rb8 and ...b5.} 8. d5 Na5 {The knight attacks c4.} 9. Nd2 c5 {Support the knight and gain queenside space. We'll follow with ...Rb8 and ...b5. [%cal Ga8b8,Gb7b5]}
+
+[Title "Against the London"]
+[Id "vs-london"]
+[Summary "White plays the London. Use the KID setup and break with ...e5."]
+
+1. d4 Nf6 2. Bf4 g6 {The KID setup works against everything.} 3. e3 Bg7 {The bishop eyes the long diagonal and the e5 square.} 4. Nf3 O-O {King safe before the central fight.} 5. Be2 d6 {Prepare ...e5.} 6. O-O Nbd7 {Support e5 with the knight.} 7. h3 Qe8 {Clever: the queen supports ...e5 and keeps the d-file clear.} 8. c4 e5 {Break! Now the London bishop on f4 is hit. [%cal Ge5f4]} 9. Bh2 e4 {Gain space and kick the f3-knight. Black has a good version of the King's Indian.}

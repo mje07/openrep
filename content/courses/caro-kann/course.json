@@ -1,0 +1,23 @@
+{
+	"title": "Caro-Kann Defence",
+	"side": "black",
+	"level": "beginner",
+	"eco": "B10–B19",
+	"order": 5,
+	"accent": "#c2416b",
+	"tagline": "Rock-solid against 1.e4: free bishop, healthy pawns, great endgames.",
+	"description": "With 1...c6 and 2...d5 Black builds an unbreakable centre while keeping the light-squared bishop free (unlike the French). The Caro-Kann is famous for being solid, but it's full of counterattacking ideas too. This course covers the Advance, Classical, Exchange and Fantasy variations plus the Two Knights, with a plan for each.",
+	"videos": [
+		{ "id": "qP_jVuPc3QU", "title": "Play the Caro-Kann!" },
+		{ "id": "IG-ThZdvtm8", "title": "Caro-Kann Advance Variation explained" }
+	],
+	"sources": [
+		{ "title": "Wikibooks: Chess Opening Theory / 1. e4 c6", "url": "https://en.wikibooks.org/wiki/Chess_Opening_Theory/1._e4/1...c6", "license": "CC BY-SA 4.0" },
+		{ "title": "Lichess opening explorer (masters database)", "url": "https://lichess.org/analysis#explorer", "license": "CC0 data" }
+	],
+	"chapters": [
+		{ "file": "01-advance.pgn", "title": "Advance Variation", "summary": "3.e5: develop the bishop to f5 before ...e6, then hit d4 with ...c5." },
+		{ "file": "02-classical.pgn", "title": "Classical Variation", "summary": "3.Nc3 dxe4 4.Nxe4 Bf5: the bishop dance and a solid, easy setup." },
+		{ "file": "03-others.pgn", "title": "Exchange, Fantasy and Two Knights", "summary": "Everything else White tries, with a clear plan for each." }
+	]
+}

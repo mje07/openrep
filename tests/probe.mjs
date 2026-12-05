@@ -1,0 +1,10 @@
+import { chromium } from 'playwright';
+const [url, js, w = '1440', h = '900'] = process.argv.slice(2);
+const b = await chromium.launch({ channel: 'msedge' });
+const p = await b.newPage({ viewport: { width: +w, height: +h } });
+p.on('pageerror', (e) => console.log('PAGEERROR', e.message));
+p.on('console', (m) => console.log('CONSOLE', m.type(), m.text()));
+await p.goto(url, { waitUntil: 'networkidle' });
+await p.waitForTimeout(800);
+console.log(JSON.stringify(await p.evaluate(js), null, 1));
+await b.close();

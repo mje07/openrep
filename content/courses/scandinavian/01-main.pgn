@@ -1,0 +1,18 @@
+[Title "Main line: ...Bf5, ...e6, ...c6"]
+[Id "main-bf5"]
+[Summary "The classical setup. Our queen on a5, bishop on f5, pawns on c6 and e6."]
+
+{The Scandinavian! We attack e4 on move one.}
+1. e4 d5 {Hit e4 immediately! [%cal Gd5e4]} 2. exd5 Qxd5 {Recapture with the queen. Yes, she'll be chased, but we have a safe square ready.} 3. Nc3 {White develops with tempo on our queen.} Qa5 {The main line. On a5 the queen is safe, pins the c3-knight and eyes the e1–a5 diagonal. [%cal Ga5c3,Ga5e1]} 4. d4 Nf6 {Develop and control e4.} 5. Nf3 c6 {A crucial move: it gives the queen a retreat on c7 or d8 and stops Nb5 and Bb5+ tricks. [%csl Gc6]} 6. Bc4 Bf5 {Develop the bishop outside the pawn chain, just like the Caro-Kann.} 7. Bd2 e6 {Solid. Our pawn structure is very hard to crack.} 8. Qe2 Bb4 {Develop with a pin. Now Nd5 tricks no longer work. [%cal Gb4c3]} 9. O-O-O Nbd7 {Complete development. We'll castle and play ...Nb6 or ...b5 to chase the bishop.} 10. a3 Bxc3 {Trade before White's queenside pawns roll. A very solid position for Black.}
+
+[Title "7.Bd2: the Nd5 trick"]
+[Id "main-nd5"]
+[Summary "White jumps to d5 to hit our queen. Retreat to d8 and trade."]
+
+1. e4 d5 2. exd5 Qxd5 3. Nc3 Qa5 4. d4 Nf6 5. Nf3 c6 6. Bc4 Bf5 7. Bd2 e6 8. Nd5 {A tricky jump: the knight hits our queen, and Nxf6+ would wreck our pawns.} Qd8 {The queen goes home. Thanks to ...c6 it has the d8 square.} 9. Nxf6+ Qxf6 {Recapture with the queen. No damage to our pawns, and our queen is active on f6.} 10. Qe2 Nd7 {Develop. We have a solid position and the two bishops.}
+
+[Title "6.Bc4 Bf5 7.Ne5"]
+[Id "main-ne5"]
+[Summary "White's aggressive Ne5 and g4. Keep calm and develop."]
+
+1. e4 d5 2. exd5 Qxd5 3. Nc3 Qa5 4. d4 Nf6 5. Nf3 c6 6. Bc4 Bf5 7. Ne5 {White's knight eyes f7 and prepares g4.} e6 {Solid, and our f7 square is covered.} 8. g4 Bg6 {Retreat but keep the diagonal.} 9. h4 Nbd7 {Challenge the e5-knight at once.} 10. Nxd7 Nxd7 {Recapture. If White plays h5, our bishop drops back to e4 and is perfectly safe. [%cal Gg6e4]}
