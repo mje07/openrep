@@ -1,0 +1,14 @@
+[
+	{
+		"id": "levenfish-nbd7",
+		"type": "find-move",
+		"moves": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. f4",
+		"prompt": "The Levenfish: White threatens e5. Which move stops it safely?",
+		"solution": "Nbd7",
+		"wrong": {
+			"Bg7": "Natural, but 7.e5! hits the knight, and after 7...dxe5 8.fxe5 Nfd7 9.e6 White is much better."
+		},
+		"marks": "[%cal Gd7e5]",
+		"explanation": "6...Nbd7 covers e5 so the e5 push loses its sting. Then ...Bg7 and ...O-O."
+	}
+]

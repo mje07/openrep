@@ -19,8 +19,8 @@
 		{ "title": "Lichess opening explorer (masters database)", "url": "https://lichess.org/analysis#explorer", "license": "CC0 data" }
 	],
 	"chapters": [
-		{ "file": "01-classical.pgn", "title": "Classical Variation", "summary": "The Mar del Plata, Petrosian and Exchange: the heart of the KID." },
-		{ "file": "02-samisch-four-pawns.pgn", "title": "Sämisch and Four Pawns", "summary": "White's most aggressive tries, and how to hit back." },
-		{ "file": "03-fianchetto-london.pgn", "title": "Fianchetto and the London", "summary": "Quieter systems where the KID setup still works." }
+		{ "file": "01-classical.pgn", "quizzes": "quizzes/01-classical.json", "study": "studies/01-classical.pgn", "title": "Classical Variation", "summary": "The Mar del Plata, Petrosian and Exchange: the heart of the KID." },
+		{ "file": "02-samisch-four-pawns.pgn", "quizzes": "quizzes/02-samisch-four-pawns.json", "study": "studies/02-samisch-four-pawns.pgn", "title": "Sämisch and Four Pawns", "summary": "White's most aggressive tries, and how to hit back." },
+		{ "file": "03-fianchetto-london.pgn", "quizzes": "quizzes/03-fianchetto-london.json", "study": "studies/03-fianchetto-london.pgn", "title": "Fianchetto and the London", "summary": "Quieter systems where the KID setup still works." }
 	]
 }

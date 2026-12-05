@@ -1,0 +1,32 @@
+[
+	{
+		"id": "vienna-f4",
+		"type": "find-move",
+		"moves": "1. e4 e5 2. Nc3 Nf6",
+		"prompt": "Our knight on c3 supports e4. Strike with the f-pawn!",
+		"solution": "f4",
+		"accept": [
+			"Bc4"
+		],
+		"marks": "[%cal Gf2f4]",
+		"explanation": "3.f4 is the Vienna Gambit: we attack e5 and aim to open the f-file. 3.Bc4 is the quieter alternative."
+	},
+	{
+		"id": "gambit-fxe5",
+		"type": "find-move",
+		"moves": "1. e4 e5 2. Nc3 Nf6 3. f4 d5",
+		"prompt": "Black strikes back in the centre. Grab space!",
+		"solution": "fxe5",
+		"marks": "[%cal Gf4e5]",
+		"explanation": "4.fxe5 kicks the f6-knight away from its best square. After 4...Nxe4 5.Nf3 we have a big pawn on e5."
+	},
+	{
+		"id": "gambit-e5",
+		"type": "find-move",
+		"moves": "1. e4 e5 2. Nc3 Nf6 3. f4 exf4",
+		"prompt": "Black took the gambit pawn. Kick the knight!",
+		"solution": "e5",
+		"marks": "[%cal Ge4e5]",
+		"explanation": "4.e5 sends the knight back to g8. Black's extra pawn on f4 is weak and we gain lots of space."
+	}
+]

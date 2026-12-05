@@ -1,0 +1,45 @@
+[
+	{
+		"id": "yug-bd7",
+		"type": "find-move",
+		"moves": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be3 Bg7 7. f3 O-O 8. Qd2 Nc6 9. Bc4",
+		"prompt": "The Yugoslav Attack. Develop and connect the rooks.",
+		"solution": "Bd7",
+		"marks": "[%cal Ga8c8]",
+		"explanation": "9...Bd7 develops and prepares ...Rc8 and ...Ne5, the standard queenside counterattack."
+	},
+	{
+		"id": "yug-d5",
+		"type": "find-move",
+		"moves": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be3 Bg7 7. f3 O-O 8. Qd2 Nc6 9. O-O-O",
+		"prompt": "White castled long without Bc4. Strike in the centre!",
+		"solution": "d5",
+		"marks": "[%cal Gd6d5]",
+		"explanation": "9...d5! opens the centre before White's attack gets going. It's the main reason White usually plays 9.Bc4 first."
+	},
+	{
+		"id": "dragon-race",
+		"type": "choice",
+		"moves": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be3 Bg7 7. f3 O-O 8. Qd2 Nc6 9. Bc4 Bd7 10. O-O-O",
+		"prompt": "Kings on opposite sides. What decides these games?",
+		"marks": "[%cal Gc8c4,Gh2h4]",
+		"options": [
+			{
+				"text": "Speed: whoever opens lines against the enemy king first.",
+				"correct": true,
+				"why": "Right. Every tempo matters in opposite-side castling."
+			},
+			{
+				"text": "Winning a pawn in the centre.",
+				"correct": false,
+				"why": "Material matters less than the attack here."
+			},
+			{
+				"text": "Trading queens as soon as possible.",
+				"correct": false,
+				"why": "Neither side wants that. It's a race."
+			}
+		],
+		"explanation": "With opposite-side castling, both sides throw pawns and pieces at the enemy king. Count tempi: the faster attack usually wins."
+	}
+]

@@ -28,7 +28,7 @@
 |---|---|
 | Italian Game · London System · Queen's Gambit · Vienna Game & Gambit | Caro-Kann · Scandinavian · Sicilian Dragon · King's Indian |
 
-Every chapter follows the same flow: **Study → Learn → Quiz → Drill**. The Italian is the reference course (22 lines, 21 quizzes, 4 studies); the other courses are being expanded to the same shape.
+Every chapter follows the same flow: **Study → Learn → Quiz → Drill**. In total: 8 courses, 103 lines (926 explained moves), 77 quizzes and 25 narrated studies, every learner move checked by Stockfish. The Italian is the most complete (22 lines, 21 quizzes, 4 studies).
 
 ## Development
 

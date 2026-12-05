@@ -1,0 +1,4 @@
+[Title "The Levenfish warning"]
+
+{In the Levenfish, White threatens a quick e5. Know the one move that defuses it.}
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. f4 {White threatens e5, kicking our knight. [%pause "Which move covers e5 so the push loses its sting?"]} Nbd7 {Now e5 can be met by ...dxe5 and our knight on d7 recaptures.} 7. Nf3 Bg7 8. Bd3 O-O 9. O-O Nc5 {The knight is active and hits d3 and e4. Black is fine.}

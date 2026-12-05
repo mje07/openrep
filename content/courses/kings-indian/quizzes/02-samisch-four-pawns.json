@@ -1,0 +1,11 @@
+[
+	{
+		"id": "four-pawns-e6",
+		"type": "find-move",
+		"moves": "1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. f4 O-O 6. Nf3 c5 7. d5",
+		"prompt": "White's big centre is overextended. Challenge d5!",
+		"solution": "e6",
+		"marks": "[%cal Ge6d5]",
+		"explanation": "7...e6 hits the d5-pawn and opens the e-file. White's pawns on e4 and f4 become targets."
+	}
+]

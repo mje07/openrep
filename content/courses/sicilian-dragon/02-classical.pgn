@@ -9,3 +9,17 @@
 [Summary "White threatens e5. Stop it with ...Nbd7."]
 
 1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. f4 {The Levenfish: White threatens e5, kicking our knight.} Nbd7 {Control e5 so the push is impossible. [%csl Ge5]} 7. Nf3 Bg7 {The dragon bishop arrives.} 8. Bd3 O-O {Castle.} 9. O-O Nc5 {Hit the d3 bishop and pressure e4. A comfortable Dragon structure.}
+
+[Title "Fianchetto: 6.g3"]
+[Id "fianchetto"]
+[Summary "White fianchettoes too. Develop normally and prepare ...Rb8 and ...b5."]
+[Kind "alternative"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. g3 {A calm, positional setup.} Nc6 {Develop and challenge the d4-knight.} 7. Nde2 Bg7 {Our Dragon bishop takes the long diagonal.} 8. Bg2 O-O {Castle.} 9. O-O Rb8 {Prepare ...b5 and ...b4 to push White's knight away from the centre. [%cal Gb7b5]}
+
+[Title "6.Bc4 without f3"]
+[Id "bc4-early"]
+[Summary "White plays Bc4 and castles kingside. Trade on d4, then hit the queen with ...Qa5."]
+[Kind "alternative"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Bc4 {The bishop aims at f7.} Bg7 {Our Dragon bishop takes the long diagonal.} 7. O-O O-O {Castle: our king is safe behind the fianchetto.} 8. Bb3 {Tuck the bishop away from ...Nxe4 tricks.} Nc6 {Develop and challenge the d4-knight.} 9. h3 Nxd4 {Trade the centralised knight.} 10. Qxd4 Qa5 {The queen takes a fine square, eyeing a2, c3 and the fifth rank. Black has a comfortable game. [%cal Ga5c3]}

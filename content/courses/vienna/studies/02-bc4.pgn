@@ -1,0 +1,4 @@
+[Title "Frankenstein-Dracula"]
+
+{The scariest name in chess. After 3.Bc4, Black can grab e4 with a fork trick, and the game turns into a monster.}
+1. e4 e5 2. Nc3 Nf6 3. Bc4 Nxe4 {Black grabs the pawn. [%pause "Find the move that threatens checkmate."]} 4. Qh5 {Threatening Qxf7#! [%cal Gh5f7,Gc4f7]} Nd6 {Black blocks the bishop and attacks it.} 5. Bb3 Nc6 6. Nb5 {Hit the d6-knight and threaten Nxc7+.} g6 7. Qf3 {Mate on f7 is threatened again!} f5 8. Qd5 {And again! Black has to give up material.} Qe7 9. Nxc7+ Kd8 10. Nxa8 b6 {We've won a rook. Our knight on a8 may get trapped, so the game stays wild, but material is on our side.}

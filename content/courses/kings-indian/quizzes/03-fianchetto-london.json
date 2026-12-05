@@ -1,0 +1,24 @@
+[
+	{
+		"id": "london-e5",
+		"type": "find-move",
+		"moves": "1. d4 Nf6 2. Bf4 g6 3. e3 Bg7 4. Nf3 O-O 5. Be2 d6 6. O-O Nbd7 7. h3 Qe8 8. c4",
+		"prompt": "All our pieces support it. Break!",
+		"solution": "e5",
+		"marks": "[%cal Ge7e5]",
+		"explanation": "8...e5 hits the London bishop and claims the centre. Black has a good King's Indian position."
+	},
+	{
+		"id": "tromp-ne4",
+		"type": "find-move",
+		"moves": "1. d4 Nf6 2. Bg5",
+		"prompt": "White wants to double our pawns. Sidestep with tempo!",
+		"solution": "Ne4",
+		"accept": [
+			"e6",
+			"d5"
+		],
+		"marks": "[%cal Gf6e4]",
+		"explanation": "2...Ne4 attacks the g5-bishop and avoids Bxf6. Then ...c5 and ...Qa5+ hit b2."
+	}
+]

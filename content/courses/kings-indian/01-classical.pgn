@@ -16,3 +16,17 @@
 [Summary "White trades queens. The endgame is fine for Black."]
 
 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Nf3 O-O 6. Be2 e5 7. dxe5 {White trades and hopes for a dull endgame.} dxe5 {Recapture. The centre is now symmetrical.} 8. Qxd8 Rxd8 {Recapture with the rook: it takes the open d-file.} 9. Bg5 Re8 {The rook defends e5, and our f6-knight no longer has to worry about the pin.} 10. Nd5 Nxd5 {Trade off the active knight.} 11. cxd5 c6 {Challenge the d5 pawn right away. Black is equal.}
+
+[Title "Averbakh: 6.Bg5"]
+[Id "averbakh"]
+[Summary "White pins with Bg5 before Nf3. Strike with ...c5, kick the bishop and open the e-file."]
+[Kind "alternative"]
+
+1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Be2 {The Averbakh setup: White keeps f3 free for the f-pawn or knight.} O-O {Castle first, as always.} 6. Bg5 {Pin the knight and stop ...e5 for a moment.} c5 {Strike from the other side. [%cal Gc5d4]} 7. d5 h6 {Ask the bishop.} 8. Be3 e6 {Challenge d5 and open the e-file. [%cal Ge6d5]} 9. Qd2 exd5 {Open the e-file for our rook.} 10. exd5 Kh7 {Step off the h6 diagonal so ...Ng4 doesn't lose to Bxh6. Black has active play on the e-file and the long diagonal.}
+
+[Title "Makogonov: 5.h3"]
+[Id "makogonov"]
+[Summary "White stops ...Ng4 and ...Bg4 with h3. Play ...e5, then ...a5 and ...Na6 to reach c5."]
+[Kind "alternative"]
+
+1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. h3 {Prophylaxis: no ...Ng4 or ...Bg4.} O-O {Castle before choosing a plan.} 6. Nf3 e5 {The thematic break.} 7. d5 a5 {Stop b4 before it starts, and secure c5 for a knight. [%csl Gc5]} 8. Bg5 Na6 {The knight heads for c5, its dream square. [%cal Ga6c5]}

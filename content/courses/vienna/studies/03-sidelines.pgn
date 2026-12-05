@@ -1,0 +1,4 @@
+[Title "Punishing the copycat"]
+
+{When Black copies our moves with ...Nc6 and ...Bc5, there's a sharp way to exploit the weak g7-pawn.}
+1. e4 e5 2. Nc3 Nc6 3. Bc4 Bc5 {The copycat. [%pause "Black can't castle yet. Which queen move attacks g7?"]} 4. Qg4 {Hit g7! Black must make a concession. [%cal Gg4g7]} g6 {The best defence, but it weakens the dark squares.} 5. Qg3 d6 6. Nf3 Nf6 7. d3 {We develop calmly, and Black's ...g6 will be a long-term weakness around the king.}

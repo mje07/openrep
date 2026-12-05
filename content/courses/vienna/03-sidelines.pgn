@@ -9,3 +9,24 @@
 [Summary "Against 2...Nc6, f4 still works if prepared with Bc4 and d3."]
 
 1. e4 e5 2. Nc3 Nc6 3. Bc4 Bc5 {Black mirrors us.} 4. d3 {Solid: now f4 is a serious threat.} Nf6 5. f4 {Here comes the f-pawn. If Black takes, we recapture with the bishop and get a half-open f-file. [%cal Gf4e5]} d6 6. Nf3 {Develop and keep the tension. We plan to castle and play f5 or fxe5 when the moment is right.}
+
+[Title "Copycat: 4.Qg4"]
+[Id "copycat-qg4"]
+[Summary "Black mirrors us with ...Nc6 and ...Bc5. Qg4 hits g7 and forces a concession."]
+[Kind "alternative"]
+
+1. e4 e5 2. Nc3 Nc6 3. Bc4 Bc5 {The Copycat: Black copies every move.} 4. Qg4 {Attack g7! Black can't simply castle out of it. [%cal Gg4g7] [%csl Rg7]} g6 {The safest reply: block the attack on g7.} 5. Qg3 {Keep the queen active, now eyeing e5 and g6.} d6 6. Nf3 {Develop and pressure e5.} Nf6 7. d3 {Solid. Black's ...g6 has weakened the dark squares around the king, and we have easy development.}
+
+[Title "Copycat: 4...Qf6"]
+[Id "copycat-qf6"]
+[Summary "Black defends g7 with the queen and grabs f2. Keep calm: the queen soon runs out of squares."]
+[Kind "alternative"]
+
+1. e4 e5 2. Nc3 Nc6 3. Bc4 Bc5 4. Qg4 {Hit g7.} Qf6 {Defends g7, but the queen becomes a target.} 5. Nd5 {Attack the queen and threaten Nxc7+. [%cal Gd5f6,Gd5c7]} Qxf2+ {Black grabs f2 with check, hoping for chaos.} 6. Kd1 {Step aside. Our king is safe enough, and Black's queen is deep in our camp.} Kf8 {Black has to stop Qxg7.} 7. Nh3 {Attack the queen again and cover g1. [%cal Gh3f2]} Qd4 8. d3 {Black's queen is short of squares, and we will win material with Rf1 and c3. White is clearly better.}
+
+[Title "Black pins with 2...Bb4"]
+[Id "bb4"]
+[Summary "Black pins the c3-knight early. Open the centre with d4 and recapture with the queen."]
+[Kind "alternative"]
+
+1. e4 e5 2. Nc3 Bb4 {An early pin, hoping to trade on c3.} 3. Nf3 {Develop and attack e5.} d6 {Black defends e5.} 4. d4 {Open the centre while Black's bishop is far from home.} exd4 5. Qxd4 {Recapture with the queen. It's safe here, because Black has no knight on c6 to kick it. [%csl Gd4]} Bxc3+ 6. Qxc3 {Recapture. We have the bishop pair and a powerful queen on the long diagonal. [%cal Gc3g7]} Nf6 7. b3 {Prepare Bb2 to aim at Black's king.} Qe7 8. Bd3 {Protect e4 and develop.} Nc6 9. Bb2 {Both bishops point at Black's kingside. White is much better.}

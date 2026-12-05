@@ -19,8 +19,8 @@
 		{ "title": "Lichess opening explorer (masters database)", "url": "https://lichess.org/analysis#explorer", "license": "CC0 data" }
 	],
 	"chapters": [
-		{ "file": "01-yugoslav.pgn", "title": "Yugoslav Attack", "summary": "6.Be3 Bg7 7.f3: the main battleground. Race on opposite wings." },
-		{ "file": "02-classical.pgn", "title": "Classical and Levenfish", "summary": "Quieter tries with Be2 or f4, and how to get active play." },
-		{ "file": "03-anti-sicilians.pgn", "title": "Anti-Sicilians", "summary": "3.Bb5+, the Alapin (2.c3) and the Closed Sicilian." }
+		{ "file": "01-yugoslav.pgn", "quizzes": "quizzes/01-yugoslav.json", "study": "studies/01-yugoslav.pgn", "title": "Yugoslav Attack", "summary": "6.Be3 Bg7 7.f3: the main battleground. Race on opposite wings." },
+		{ "file": "02-classical.pgn", "quizzes": "quizzes/02-classical.json", "study": "studies/02-classical.pgn", "title": "Classical and Levenfish", "summary": "Quieter tries with Be2 or f4, and how to get active play." },
+		{ "file": "03-anti-sicilians.pgn", "quizzes": "quizzes/03-anti-sicilians.json", "study": "studies/03-anti-sicilians.pgn", "title": "Anti-Sicilians", "summary": "3.Bb5+, the Alapin (2.c3) and the Closed Sicilian." }
 	]
 }

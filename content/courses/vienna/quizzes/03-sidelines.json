@@ -1,0 +1,27 @@
+[
+	{
+		"id": "copycat-hit-g7",
+		"type": "find-move",
+		"moves": "1. e4 e5 2. Nc3 Nc6 3. Bc4 Bc5",
+		"prompt": "Black copied every move. Attack the weak g7-pawn!",
+		"solution": "Qg4",
+		"accept": [
+			"Nf3",
+			"d3"
+		],
+		"marks": "[%cal Gg4g7]",
+		"explanation": "4.Qg4 hits g7, and Black has to make a concession like ...g6 or ...Kf8. Quiet development is fine too."
+	},
+	{
+		"id": "bb4-qxd4",
+		"type": "find-move",
+		"moves": "1. e4 e5 2. Nc3 Bb4 3. Nf3 d6 4. d4 exd4",
+		"prompt": "Recapture on d4. Which piece?",
+		"solution": "Qxd4",
+		"wrong": {
+			"Nxd4": "Playable, but ...Nf6 hits e4 and the pin on c3 hurts. Qxd4 is stronger here."
+		},
+		"marks": "[%csl Gd4]",
+		"explanation": "5.Qxd4 is safe because Black has no knight on c6 to kick it, and it attacks the b4-bishop and g7."
+	}
+]

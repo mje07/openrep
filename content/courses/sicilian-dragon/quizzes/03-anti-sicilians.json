@@ -1,0 +1,27 @@
+[
+	{
+		"id": "moscow-block",
+		"type": "find-move",
+		"moves": "1. e4 c5 2. Nf3 d6 3. Bb5+",
+		"prompt": "Check! Block it with a developing move.",
+		"solution": "Bd7",
+		"accept": [
+			"Nd7",
+			"Nc6"
+		],
+		"marks": "[%cal Gc8d7]",
+		"explanation": "3...Bd7 offers a bishop trade and keeps things simple. ...Nc6 and ...Nd7 are also fine."
+	},
+	{
+		"id": "alapin-nf6",
+		"type": "find-move",
+		"moves": "1. e4 c5 2. c3",
+		"prompt": "White prepares d4. Hit e4 first!",
+		"solution": "Nf6",
+		"accept": [
+			"d5"
+		],
+		"marks": "[%cal Gf6e4]",
+		"explanation": "2...Nf6 attacks e4 straight away. After 3.e5 Nd5 the knight is very active. 2...d5 is also good."
+	}
+]

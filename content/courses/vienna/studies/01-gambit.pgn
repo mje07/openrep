@@ -1,0 +1,4 @@
+[Title "The Vienna Gambit"]
+
+{The Vienna Game starts quietly with 2.Nc3, but it's a launching pad for one of the most aggressive gambits in chess.}
+1. e4 e5 2. Nc3 {The knight supports e4 and keeps the f-pawn free. [%cal Gc3e4]} Nf6 {Black develops and hits e4. [%pause "Our knight on c3 protects e4. Which pawn strikes at e5?"]} 3. f4 {The Vienna Gambit! We attack e5 and want to open the f-file. [%cal Gf4e5]} d5 {Black's best: counter-attack in the centre.} 4. fxe5 {Grab space and kick the knight's support.} Nxe4 5. Nf3 Be7 6. d4 O-O 7. Bd3 {Our pieces aim at Black's king, and the e5-pawn cramps Black. [%cal Gd3h7]} f5 8. exf6 Bxf6 9. O-O {Castle with an open f-file for our rook. White has an easy, active position.}

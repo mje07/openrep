@@ -1,0 +1,4 @@
+[Title "The great race"]
+
+{The King's Indian is a fighting defence. Black lets White build a big centre, then strikes back and attacks the king.}
+1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Nf3 O-O 6. Be2 {White has the classical centre. [%pause "Every piece is ready. Which pawn break hits the centre?"]} e5 {The thematic break.} 7. O-O Nc6 8. d5 Ne7 {The centre is locked. Now each side attacks where its pawns point.} 9. Ne1 Nd7 {Clear the way for the f-pawn.} 10. Be3 f5 11. f3 f4 {Gain space and lock out White's dark-squared bishop.} 12. Bf2 g5 {The pawn storm begins: ...g4 is next. White attacks on the queenside, we attack the king. [%cal Gg5g4]}
