@@ -1,0 +1,9 @@
+[Title "The isolated pawn"]
+
+{The Panov-Botvinnik Attack leads to a famous structure: White ends up with an isolated pawn on d4. Learn the plan once and you'll know what to do for the rest of the game.}
+1. e4 c6 2. d4 d5 3. exd5 cxd5 4. c4 Nf6 5. Nc3 e6 6. Nf3 Be7 7. cxd5 {White takes on d5. [%pause "Recapture so that White is left with an isolated d-pawn."]} Nxd5 {The knight lands on d5, right in front of the isolated pawn. A blockading knight is a great piece. [%csl Rd4,Gd5]} 8. Bd3 Nc6 {Hit d4 straight away.} 9. O-O O-O 10. Re1 Bf6 {Pile up on d4. Our plan: trade pieces, because the fewer pieces there are, the weaker an isolated pawn becomes. [%cal Gf6d4,Gc6d4]}
+
+[Title "The cheap shot"]
+
+{Some club players try to win quickly with an early queen attack on f7. Here's how to shut it down.}
+1. e4 c6 2. Bc4 d5 3. Bb3 dxe4 4. Qh5 {Threatening Qxf7+. [%cal Rh5f7] [%pause "How do we block the queen's attack on f7?"]} g6 {A simple block. Now our bishop can come to g7 too.} 5. Qe2 Nf6 6. Nc3 Bf5 7. f3 exf3 8. Nxf3 Bg7 {We're a pawn up with every piece developed. The cheap shot backfired.}

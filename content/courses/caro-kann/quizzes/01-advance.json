@@ -1,0 +1,54 @@
+[
+	{
+		"id": "bishop-out",
+		"type": "find-move",
+		"moves": "1. e4 c6 2. d4 d5 3. e5",
+		"prompt": "White closed the centre. Get your problem piece out before ...e6!",
+		"solution": "Bf5",
+		"marks": "[%cal Gc8f5]",
+		"explanation": "3...Bf5 develops the light-squared bishop outside the pawn chain. After ...e6 it would be stuck behind its own pawns."
+	},
+	{
+		"id": "strike-the-base",
+		"type": "find-move",
+		"moves": "1. e4 c6 2. d4 d5 3. e5 Bf5 4. Nf3 e6 5. Be2",
+		"prompt": "White's pawn chain points at our kingside. Attack its base!",
+		"solution": "c5",
+		"marks": "[%cal Gc5d4] [%csl Rd4]",
+		"explanation": "5...c5 hits d4, the base of White's pawn chain. Undermining the base is always Black's plan in the Advance."
+	},
+	{
+		"id": "advance-plan",
+		"type": "choice",
+		"moves": "1. e4 c6 2. d4 d5 3. e5 Bf5 4. Nf3 e6",
+		"prompt": "What is Black's main plan in the Advance Variation?",
+		"marks": "[%cal Gc7c5,Gb8c6,Gd8b6]",
+		"options": [
+			{
+				"text": "Pressure d4 with ...c5, ...Nc6 and ...Qb6.",
+				"correct": true,
+				"why": "Yes. Every piece aims at d4, the base of White's chain."
+			},
+			{
+				"text": "Attack e5 straight away with ...f6.",
+				"correct": false,
+				"why": "...f6 can come later, but it weakens our king. The main plan targets d4."
+			},
+			{
+				"text": "Castle queenside and push the g-pawn.",
+				"correct": false,
+				"why": "That's a plan for some lines, but not the standard idea."
+			}
+		],
+		"explanation": "In closed pawn chains you attack the base. Here that is d4: ...c5, ...Nc6, ...Qb6 and sometimes ...Ne7–f5."
+	},
+	{
+		"id": "g4-retreat",
+		"type": "find-move",
+		"moves": "1. e4 c6 2. d4 d5 3. e5 Bf5 4. Nc3 e6 5. g4",
+		"prompt": "White chases the bishop with g4. Where does it belong?",
+		"solution": "Bg6",
+		"marks": "[%cal Gf5g6]",
+		"explanation": "5...Bg6 keeps the bishop on its good diagonal. Next we hit the centre with ...c5."
+	}
+]

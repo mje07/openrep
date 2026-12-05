@@ -1,0 +1,4 @@
+[Title "The Classical bishop dance"]
+
+{In the Classical Variation, White takes on e4 and chases our bishop around the board. If you know the key squares, the bishop always finds a safe home.}
+1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Bf5 {Develop with tempo: the bishop attacks the knight. [%cal Gf5e4]} 5. Ng3 {The knight hits back.} Bg6 {The bishop keeps its diagonal.} 6. h4 {White threatens h5, trapping our bishop. [%cal Gh4h5] [%pause "Our bishop needs an escape square. Which pawn move gives it one?"]} h6 {Now after h5 the bishop slides back to h7. [%csl Gh7]} 7. Nf3 Nd7 {Stop Ne5, which would hit the g6-bishop.} 8. h5 Bh7 9. Bd3 {White offers a bishop trade.} Bxd3 10. Qxd3 e6 {Solid. Our pawns sit on light squares, safe from White's pieces, and we'll castle queenside or stay flexible.}

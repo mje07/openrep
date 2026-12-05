@@ -1,0 +1,45 @@
+[
+	{
+		"id": "classical-bf5",
+		"type": "find-move",
+		"moves": "1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4",
+		"prompt": "Develop your best piece with tempo!",
+		"solution": "Bf5",
+		"marks": "[%cal Gc8f5,Gf5e4]",
+		"explanation": "4...Bf5 develops the bishop outside the pawn chain and attacks the e4-knight. That's the Classical Caro-Kann."
+	},
+	{
+		"id": "classical-bg6",
+		"type": "find-move",
+		"moves": "1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Bf5 5. Ng3",
+		"prompt": "The knight attacks our bishop. Keep it on the diagonal.",
+		"solution": "Bg6",
+		"marks": "[%cal Gf5g6]",
+		"explanation": "5...Bg6 keeps the bishop active on the b1–h7 diagonal. White will now try h4–h5 to chase it."
+	},
+	{
+		"id": "why-h6",
+		"type": "choice",
+		"moves": "1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Bf5 5. Ng3 Bg6 6. h4 h6",
+		"prompt": "Why does Black answer h4 with ...h6?",
+		"marks": "[%csl Gh7]",
+		"options": [
+			{
+				"text": "So the bishop can retreat to h7 when White plays h5.",
+				"correct": true,
+				"why": "Right. Without ...h6, h5 would trap the bishop on g6."
+			},
+			{
+				"text": "To prepare ...g5 straight away.",
+				"correct": false,
+				"why": "...g5 isn't the plan. Think about the bishop."
+			},
+			{
+				"text": "To stop Ng5.",
+				"correct": false,
+				"why": "That's a side benefit, but the main reason is the bishop's escape square."
+			}
+		],
+		"explanation": "White's h4–h5 threatens to trap the g6-bishop. ...h6 gives it the h7 square, a key detail of the Classical."
+	}
+]

@@ -19,8 +19,8 @@
 		{ "title": "Lichess opening explorer (masters database)", "url": "https://lichess.org/analysis#explorer", "license": "CC0 data" }
 	],
 	"chapters": [
-		{ "file": "01-advance.pgn", "title": "Advance Variation", "summary": "3.e5: develop the bishop to f5 before ...e6, then hit d4 with ...c5." },
-		{ "file": "02-classical.pgn", "title": "Classical Variation", "summary": "3.Nc3 dxe4 4.Nxe4 Bf5: the bishop dance and a solid, easy setup." },
-		{ "file": "03-others.pgn", "title": "Exchange, Fantasy and Two Knights", "summary": "Everything else White tries, with a clear plan for each." }
+		{ "file": "01-advance.pgn", "quizzes": "quizzes/01-advance.json", "study": "studies/01-advance.pgn", "title": "Advance Variation", "summary": "3.e5: develop the bishop to f5 before ...e6, then hit d4 with ...c5." },
+		{ "file": "02-classical.pgn", "quizzes": "quizzes/02-classical.json", "study": "studies/02-classical.pgn", "title": "Classical Variation", "summary": "3.Nc3 dxe4 4.Nxe4 Bf5: the bishop dance and a solid, easy setup." },
+		{ "file": "03-others.pgn", "quizzes": "quizzes/03-others.json", "study": "studies/03-others.pgn", "title": "Exchange, Panov and other tries", "summary": "The Exchange, Panov-Botvinnik and Accelerated Panov, the Fantasy, Two Knights and the cheeky Hillbilly Attack." }
 	]
 }

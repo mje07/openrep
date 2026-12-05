@@ -1,0 +1,32 @@
+[
+	{
+		"id": "panov-iqp",
+		"type": "find-move",
+		"moves": "1. e4 c6 2. d4 d5 3. exd5 cxd5 4. c4 Nf6 5. Nc3 e6 6. Nf3 Be7 7. cxd5",
+		"prompt": "Recapture so that White is left with an isolated d-pawn.",
+		"solution": "Nxd5",
+		"marks": "[%csl Rd4]",
+		"explanation": "7...Nxd5 centralises the knight and leaves White with an isolated d4-pawn, a long-term target."
+	},
+	{
+		"id": "hillbilly-block",
+		"type": "find-move",
+		"moves": "1. e4 c6 2. Bc4 d5 3. Bb3 dxe4 4. Qh5",
+		"prompt": "White threatens Qxf7+. Block it!",
+		"solution": "g6",
+		"accept": [
+			"e6"
+		],
+		"marks": "[%cal Rh5f7]",
+		"explanation": "4...g6 blocks the queen's line to f7, and we stay a pawn up. 4...e6 also works."
+	},
+	{
+		"id": "two-knights-pin",
+		"type": "find-move",
+		"moves": "1. e4 c6 2. Nc3 d5 3. Nf3",
+		"prompt": "White developed both knights. Pin one!",
+		"solution": "Bg4",
+		"marks": "[%cal Gg4f3]",
+		"explanation": "3...Bg4 pins the f3-knight. After h3 we happily trade it off and build a solid centre."
+	}
+]
