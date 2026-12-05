@@ -1,0 +1,45 @@
+[
+	{
+		"id": "hit-f7-twice",
+		"type": "find-move",
+		"moves": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6",
+		"prompt": "Black ignored f7 and hit e4. Attack f7 a second time!",
+		"solution": "Ng5",
+		"wrong": { "Nxe5": "Grabbing e5 lets Black take back on e4 (or play ...Nxe5) and we have achieved nothing." },
+		"marks": "[%cal Gg5f7,Gc4f7] [%csl Rf7]",
+		"explanation": "4.Ng5 brings a second attacker to f7 (knight and bishop). Black has to defend right away, usually with 4...d5."
+	},
+	{
+		"id": "na5-check",
+		"type": "find-move",
+		"moves": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. Ng5 d5 5. exd5 Na5",
+		"prompt": "Black's knight is hitting our bishop. Where should it go?",
+		"solution": "Bb5+",
+		"wrong": {
+			"d3": "Natural, but after ...h6 and ...Nxc4 Black wins the bishop pair with great play.",
+			"Be2": "Too passive: Black plays ...h6 and ...e4 and our pieces get pushed around."
+		},
+		"marks": "[%cal Gc4b5]",
+		"explanation": "6.Bb5+ saves the bishop with check. After 6...c6 7.dxc6 bxc6 the bishop retreats with a healthy extra pawn."
+	},
+	{
+		"id": "fried-liver-strike",
+		"type": "find-move",
+		"moves": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. Ng5 d5 5. exd5 Nxd5",
+		"prompt": "Black recaptured with the knight. Strike!",
+		"solution": "Nxf7",
+		"accept": ["d4"],
+		"marks": "[%cal Gg5f7] [%csl Rf7,Re8]",
+		"explanation": "6.Nxf7! is the Fried Liver: after 6...Kxf7 7.Qf3+ the king must come forward to defend the d5-knight. 6.d4 (the Lolli Attack) is just as strong, so it counts too."
+	},
+	{
+		"id": "traxler-safe",
+		"type": "find-move",
+		"moves": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. Ng5 Bc5",
+		"prompt": "The Traxler! Black ignores f7 completely. What's the safe, strong reply?",
+		"solution": "Bxf7+",
+		"accept": ["Nxf7"],
+		"marks": "[%cal Gc4f7]",
+		"explanation": "5.Bxf7+ grabs a pawn with check and keeps things under control. 5.Nxf7 is objectively strong too, but it leads to wild lines where one slip loses. Both are accepted."
+	}
+]

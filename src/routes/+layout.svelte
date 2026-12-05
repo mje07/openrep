@@ -1,5 +1,6 @@
 <script lang="ts">
 	import '#lib/styles/global.css';
+	import '#lib/styles/training.css';
 	import { onMount } from 'svelte';
 	import { page } from '$app/state';
 	import { href } from '#lib/paths';
@@ -7,7 +8,7 @@
 	import Logo from '#lib/ui/Logo.svelte';
 	import Toasts from '#lib/ui/Toasts.svelte';
 	import { applyTheme, settings } from '#lib/settings.svelte';
-	import { dueLines, progress, streak } from '#lib/progress/store.svelte';
+	import { dueLines, dueQuizzes, progress, streak } from '#lib/progress/store.svelte';
 	import { levelInfo } from '#lib/progress/levels';
 
 	let { children } = $props();
@@ -37,7 +38,7 @@
 		return path === '/' ? current === p || current === p + '/' : current.startsWith(p);
 	}
 	// stats only on the client (progress lives in localStorage)
-	const due = $derived(mounted ? dueLines().length : 0);
+	const due = $derived(mounted ? dueLines().length + dueQuizzes().length : 0);
 	const s = $derived(mounted ? streak() : 0);
 	const lvl = $derived(levelInfo(mounted ? progress.xp : 0));
 </script>

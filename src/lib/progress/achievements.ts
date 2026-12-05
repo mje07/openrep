@@ -29,5 +29,11 @@ export const ACHIEVEMENTS: AchievementDef[] = [
 	{ id: 'streak-7', title: 'Week warrior', description: 'Practise 7 days in a row.', icon: '⚡', test: (_p, c) => c.streak >= 7 },
 	{ id: 'streak-30', title: 'Unstoppable', description: 'Practise 30 days in a row.', icon: '🏆', test: (_p, c) => c.streak >= 30 },
 	{ id: 'xp-1000', title: 'Four digits', description: 'Earn 1,000 XP.', icon: '💎', test: (p) => p.xp >= 1000 },
-	{ id: 'xp-5000', title: 'XP machine', description: 'Earn 5,000 XP.', icon: '🚀', test: (p) => p.xp >= 5000 }
+	{ id: 'xp-5000', title: 'XP machine', description: 'Earn 5,000 XP.', icon: '🚀', test: (p) => p.xp >= 5000 },
+	{ id: 'first-quiz', title: 'Quiz whiz', description: 'Solve your first quiz.', icon: '❓', test: (p) => Object.values(p.quizzes).some((q) => q.clean > 0) },
+	{ id: 'quizzes-50', title: 'Pattern spotter', description: 'Solve 50 quizzes on the first try.', icon: '🔎', test: (p) => Object.values(p.quizzes).reduce((n, q) => n + q.clean, 0) >= 50 },
+	{ id: 'first-study', title: 'Front row seat', description: 'Watch a study to the end.', icon: '🎬', test: (p) => Object.keys(p.studies).length >= 1 },
+	{ id: 'first-spar', title: 'Sparring partner', description: 'Finish a sparring game.', icon: '🥊', test: (p) => p.spar.games >= 1 },
+	{ id: 'spar-perfect', title: 'Booked up', description: 'Stay in your repertoire until the bot runs out of theory.', icon: '📖', test: (p) => p.spar.perfectGames >= 1 },
+	{ id: 'punisher', title: 'The punisher', description: 'Punish 10 opponent blunders while sparring.', icon: '⚔️', test: (p) => p.spar.punished >= 10 }
 ];

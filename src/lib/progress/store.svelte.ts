@@ -1,7 +1,7 @@
 import { browser } from '$app/env';
 import { courses, lineKey } from '#lib/content';
 import type { LineRef } from '#lib/types';
-import { gradeDrill } from './grading';
+import { gradeDrill, gradeQuiz } from './grading';
 import { levelInfo } from './levels';
 import { ACHIEVEMENTS, type AchievementDef } from './achievements';
 import { toast } from '#lib/ui/toast.svelte';
@@ -19,10 +19,36 @@ export interface LineProgress {
 	lastDrill?: { at: number; mistakes: number; grade: number };
 }
 
+export interface QuizProgress {
+	card?: StoredCard;
+	attempts: number;
+	/** solved first try, no hint */
+	clean: number;
+	lastAt?: number;
+	lastClean?: boolean;
+}
+
+export interface SparStats {
+	games: number;
+	/** learner moves played while still in the repertoire */
+	bookMoves: number;
+	/** of those, how many matched the repertoire */
+	bookHits: number;
+	/** opponent blunders correctly punished */
+	punished: number;
+	/** games where the learner stayed in book until the repertoire ran out */
+	perfectGames: number;
+}
+
 export interface Progress {
 	v: 1;
 	xp: number;
 	lines: Record<string, LineProgress>;
+	/** key: course/quizId */
+	quizzes: Record<string, QuizProgress>;
+	/** key: course/chapterId -> completed at */
+	studies: Record<string, number>;
+	spar: SparStats;
 	/** XP earned per local date (YYYY-MM-DD) */
 	days: Record<string, number>;
 	achievements: Record<string, number>;
@@ -31,12 +57,15 @@ export interface Progress {
 }
 
 const KEY = 'openrep:progress';
-const empty = (): Progress => ({ v: 1, xp: 0, lines: {}, days: {}, achievements: {}, reviews: 0 });
+const emptySpar = (): SparStats => ({ games: 0, bookMoves: 0, bookHits: 0, punished: 0, perfectGames: 0 });
+const empty = (): Progress => ({ v: 1, xp: 0, lines: {}, quizzes: {}, studies: {}, spar: emptySpar(), days: {}, achievements: {}, reviews: 0 });
 
 /** Fill in any fields missing from saved or imported data (older or hand-edited files). */
 function normalize(p: Partial<Progress>): Progress {
 	const out = { ...empty(), ...p };
-	for (const k of ['lines', 'days', 'achievements'] as const) if (!out[k] || typeof out[k] !== 'object') out[k] = {};
+	for (const k of ['lines', 'quizzes', 'studies', 'days', 'achievements'] as const) if (!out[k] || typeof out[k] !== 'object') out[k] = {};
+	out.spar = { ...emptySpar(), ...(typeof out.spar === 'object' ? out.spar : {}) };
+	for (const [k, q] of Object.entries(out.quizzes)) out.quizzes[k] = { ...q, attempts: q?.attempts ?? 0, clean: q?.clean ?? 0 };
 	for (const [k, l] of Object.entries(out.lines)) out.lines[k] = { ...l, drills: l?.drills ?? 0, perfect: l?.perfect ?? 0, mistakes: l?.mistakes ?? {} };
 	return out;
 }
@@ -120,15 +149,21 @@ export interface DrillResult {
 	mistakesByPly: Record<number, number>;
 }
 
-export async function completeDrill(ref: LineRef, r: DrillResult) {
+/** Review a stored card (or a new one) with a grade; returns the updated card as JSON-safe data. */
+async function reviewCard(stored: StoredCard | undefined, grade: number | ((reps: number) => number)): Promise<{ card: StoredCard; grade: number; wasDue: boolean }> {
 	const s = await scheduler();
-	const l = line(ref);
 	const now = new Date();
-	const card = l.card ? revive(l.card) : s.newCard({ now });
-	const grade = gradeDrill({ mistakes: r.mistakes, revealed: r.revealed, userMoves: r.userMoves, ms: r.ms, reps: (card as { reps: number }).reps });
-	const wasDue = !!l.card && new Date(l.card.dueAt) <= now;
-	const result = s.review({ card, grade, now });
-	l.card = JSON.parse(JSON.stringify(result.card));
+	const card = stored ? revive(stored) : s.newCard({ now });
+	const g = Math.min(4, Math.max(1, Math.round(typeof grade === 'function' ? grade((card as { reps: number }).reps) : grade))) as 1 | 2 | 3 | 4;
+	const wasDue = !!stored && new Date(stored.dueAt) <= now;
+	const result = s.review({ card, grade: g, now });
+	return { card: JSON.parse(JSON.stringify(result.card)), grade: g, wasDue };
+}
+
+export async function completeDrill(ref: LineRef, r: DrillResult) {
+	const l = line(ref);
+	const { card, grade, wasDue } = await reviewCard(l.card, (reps) => gradeDrill({ mistakes: r.mistakes, revealed: r.revealed, userMoves: r.userMoves, ms: r.ms, reps }));
+	l.card = card;
 	l.drills++;
 	if (r.mistakes === 0) l.perfect++;
 	l.learnedAt ??= Date.now();
@@ -141,6 +176,108 @@ export async function completeDrill(ref: LineRef, r: DrillResult) {
 	checkAchievements();
 	save();
 	return { grade, xp, due: new Date(l.card!.dueAt) };
+}
+
+// ---------- Quizzes ----------
+export interface QuizRef {
+	course: string;
+	quiz: string;
+}
+const quizKey = (r: QuizRef) => `${r.course}/${r.quiz}`;
+
+export function getQuiz(r: QuizRef): QuizProgress | undefined {
+	return progress.quizzes[quizKey(r)];
+}
+
+export async function completeQuiz(ref: QuizRef, r: { mistakes: number; revealed: boolean; ms: number }) {
+	const k = quizKey(ref);
+	const q = (progress.quizzes[k] ??= { attempts: 0, clean: 0 });
+	const { card, grade, wasDue } = await reviewCard(q.card, gradeQuiz(r));
+	q.card = card;
+	q.attempts++;
+	const clean = r.mistakes === 0 && !r.revealed;
+	if (clean) q.clean++;
+	q.lastAt = Date.now();
+	q.lastClean = clean;
+	if (wasDue) progress.reviews++;
+	const xp = (clean ? 6 : r.revealed ? 1 : 3) + (wasDue ? 3 : 0);
+	addXp(xp);
+	checkAchievements();
+	save();
+	return { grade, xp, clean, due: new Date(card.dueAt) };
+}
+
+export function allQuizRefs(courseSlug?: string): QuizRef[] {
+	return courses.filter((c) => !courseSlug || c.slug === courseSlug).flatMap((c) => (c.quizIds ?? []).map((quiz) => ({ course: c.slug, quiz })));
+}
+
+export function dueQuizzes(courseSlug?: string): QuizRef[] {
+	const now = Date.now();
+	return allQuizRefs(courseSlug)
+		.filter((r) => {
+			const c = getQuiz(r)?.card;
+			return !!c && new Date(c.dueAt).getTime() <= now;
+		})
+		.sort((a, b) => ((getQuiz(a)?.card?.dueAt ?? '') < (getQuiz(b)?.card?.dueAt ?? '') ? -1 : 1));
+}
+
+export function attemptedQuizzes(courseSlug?: string): QuizRef[] {
+	return allQuizRefs(courseSlug).filter((r) => !!getQuiz(r));
+}
+
+// ---------- Studies ----------
+export function studyDone(course: string, chapter: string): boolean {
+	return !!progress.studies[`${course}/${chapter}`];
+}
+
+export function completeStudy(course: string, chapter: string) {
+	const k = `${course}/${chapter}`;
+	const first = !progress.studies[k];
+	progress.studies[k] = Date.now();
+	addXp(first ? 15 : 3);
+	checkAchievements();
+	save();
+	return { first };
+}
+
+// ---------- Sparring ----------
+export interface SparResult {
+	bookMoves: number;
+	bookHits: number;
+	punished: number;
+	/** stayed in book until the repertoire ran out */
+	perfect: boolean;
+	covered: LineRef[];
+	deviations: { ref: LineRef; ply: number }[];
+}
+
+export async function completeSpar(r: SparResult) {
+	progress.spar.games++;
+	progress.spar.bookMoves += r.bookMoves;
+	progress.spar.bookHits += r.bookHits;
+	progress.spar.punished += r.punished;
+	if (r.perfect) progress.spar.perfectGames++;
+	for (const d of r.deviations) {
+		const l = line(d.ref);
+		l.mistakes[d.ply] = (l.mistakes[d.ply] ?? 0) + 1;
+	}
+	// A line played flawlessly from memory counts as a light review when it is due.
+	let reviewed = 0;
+	const now = Date.now();
+	for (const ref of r.covered) {
+		const l = getLine(ref);
+		if (!l?.card || new Date(l.card.dueAt).getTime() > now) continue;
+		if (r.deviations.some((d) => d.ref.course === ref.course && d.ref.variation === ref.variation)) continue;
+		const res = await reviewCard(l.card, 3);
+		l.card = res.card;
+		progress.reviews++;
+		reviewed++;
+	}
+	const xp = 5 + r.bookHits * 2 + r.punished * 5 + (r.perfect ? 10 : 0) + reviewed * 3;
+	addXp(xp);
+	checkAchievements();
+	save();
+	return { xp, reviewed };
 }
 
 // ---------- Derived queries ----------

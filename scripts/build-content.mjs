@@ -10,6 +10,12 @@ const SRC = path.join(ROOT, 'content', 'courses');
 const ECO_DIR = path.join(ROOT, 'content', 'eco');
 const OUT = path.join(ROOT, 'src', 'lib', 'generated');
 
+const KINDS = ['main', 'alternative', 'trap', 'mistake'];
+function kindOf(k, where) {
+	if (!k) return 'main';
+	if (!KINDS.includes(k)) throw new Error(`${where}: unknown Kind "${k}" (use ${KINDS.join('/')})`);
+	return k;
+}
 const epd = (fen) => fen.split(' ').slice(0, 4).join(' ');
 
 /** Lichess chess-openings (CC0) name lookup by position, if the TSVs are present. */
@@ -60,6 +66,9 @@ export function compileVariation(raw, side, ecoMap, where) {
 				m.comment = [m.comment, c.text].filter(Boolean).join(' ');
 				if (c.arrows.length) m.arrows = [...(m.arrows ?? []), ...c.arrows];
 				if (c.circles.length) m.circles = [...(m.circles ?? []), ...c.circles];
+				if (c.mistake) m.mistake = true;
+				if (c.theory) m.theory = true;
+				if (c.pause) m.pause = c.pause;
 			}
 			continue;
 		}
@@ -77,6 +86,7 @@ export function compileVariation(raw, side, ecoMap, where) {
 			color: mv.color === 'w' ? 'white' : 'black',
 			fen
 		};
+		if (tok.mistake) entry.mistake = true;
 		if (op && op.name !== lastName) {
 			entry.opening = `${op.eco} ${op.name}`;
 			lastName = op.name;
@@ -90,12 +100,108 @@ export function compileVariation(raw, side, ecoMap, where) {
 		id,
 		title,
 		summary: headers.Summary ?? null,
+		kind: kindOf(headers.Kind, where),
 		startFen,
 		intro,
 		moves,
 		userMoves,
 		uncommented
 	};
+}
+
+const words = (s) => (s ? s.split(/\s+/).filter(Boolean).length : 0);
+
+/** A study is a PGN file of ordered segments; comments are the narration. */
+export function compileStudy(text, side, ecoMap, where, title) {
+	const segments = splitGames(text).map((g, gi) => {
+		const { headers } = parseGame(g);
+		const v = compileVariation(g, side, ecoMap, `${where}#${gi + 1}`);
+		const players = headers.White && headers.Black ? `${headers.White} – ${headers.Black}` : null;
+		const caption = headers.Caption ?? (players ? [players, [headers.Event, headers.Date?.slice(0, 4)].filter(Boolean).join(' ')].filter(Boolean).join(', ') : null);
+		return { title: v.title, caption, startFen: v.startFen, intro: v.intro, moves: v.moves };
+	});
+	// ~160 words per minute of narration plus a beat per move
+	const w = segments.reduce((n, s) => n + words(s.intro?.text) + s.moves.reduce((k, m) => k + words(m.comment), 0), 0);
+	const plies = segments.reduce((n, s) => n + s.moves.length, 0);
+	return { title, segments, minutes: Math.max(1, Math.round(w / 160 + (plies * 1.2) / 60)) };
+}
+
+function sanTokens(s) {
+	return s
+		.split(/\s+/)
+		.filter((t) => t && !/^\d+\.+$/.test(t))
+		.map((t) => t.replace(/^\d+\.+/, ''));
+}
+
+/** Quizzes: a JSON array per chapter. Every move is validated with chess.js. */
+export function compileQuizzes(list, side, where, ids) {
+	return list.map((q, qi) => {
+		const at = `${where}[${qi}]${q.id ? ` "${q.id}"` : ''}`;
+		const id = q.id ?? `${where.split('/').pop().replace(/\.json$/, '')}-${qi + 1}`;
+		if (ids.has(id)) throw new Error(`${at}: duplicate quiz id "${id}"`);
+		ids.add(id);
+		if (!q.prompt) throw new Error(`${at}: missing "prompt"`);
+		if (!q.explanation) throw new Error(`${at}: missing "explanation"`);
+		const chess = new Chess(q.fen);
+		let lastMove;
+		if (q.moves) {
+			for (const t of sanTokens(q.moves)) {
+				try {
+					const mv = chess.move(t);
+					lastMove = mv.from + mv.to;
+				} catch {
+					throw new Error(`${at}: illegal move "${t}" in "moves"`);
+				}
+			}
+		}
+		const fen = chess.fen();
+		const type = q.type ?? (q.options ? 'choice' : 'find-move');
+		const toMove = chess.turn() === 'w' ? 'white' : 'black';
+		const norm = (s) => {
+			try {
+				return new Chess(fen).move(s).san;
+			} catch {
+				throw new Error(`${at}: "${s}" is not legal in the quiz position`);
+			}
+		};
+		const solution = [];
+		if (type !== 'choice') {
+			if (!q.solution) throw new Error(`${at}: missing "solution"`);
+			const c = new Chess(fen);
+			for (const t of sanTokens(q.solution)) {
+				let mv;
+				try {
+					mv = c.move(t);
+				} catch {
+					throw new Error(`${at}: illegal move "${t}" in "solution"`);
+				}
+				solution.push({ san: mv.san, uci: mv.from + mv.to + (mv.promotion ?? ''), color: mv.color === 'w' ? 'white' : 'black', fen: c.fen() });
+			}
+			if (type === 'find-move' && solution.length !== 1) throw new Error(`${at}: a find-move quiz has exactly one solution move (use "punish" for sequences)`);
+			if (type === 'punish' && solution.length % 2 === 0) throw new Error(`${at}: a punish sequence must end with the learner's move`);
+		}
+		const options = (q.options ?? []).map((o) => ({ text: o.text, correct: !!o.correct, why: o.why ?? '' }));
+		if (type === 'choice') {
+			if (options.length < 2 || options.length > 4) throw new Error(`${at}: a choice quiz needs 2–4 options`);
+			if (!options.some((o) => o.correct)) throw new Error(`${at}: no option is marked correct`);
+		}
+		const marks = parseComment(q.marks ?? '');
+		return {
+			id,
+			type,
+			prompt: q.prompt,
+			fen,
+			lastMove,
+			orientation: q.orientation ?? (type === 'choice' ? side : toMove),
+			solution,
+			accept: (q.accept ?? []).map(norm),
+			wrong: Object.fromEntries(Object.entries(q.wrong ?? {}).map(([k, v]) => [norm(k), v])),
+			options,
+			explanation: q.explanation,
+			arrows: marks.arrows,
+			circles: marks.circles
+		};
+	});
 }
 
 export function build() {
@@ -108,6 +214,7 @@ export function build() {
 		if (!fs.statSync(dir).isDirectory()) continue;
 		const meta = JSON.parse(fs.readFileSync(path.join(dir, 'course.json'), 'utf8'));
 		const ids = new Set();
+		const quizIds = new Set();
 		const known = new Map(); // "position|san" -> comment, so repeated moves reuse their explanation
 		const chapters = meta.chapters.map((ch, ci) => {
 			const text = fs.readFileSync(path.join(dir, ch.file), 'utf8');
@@ -135,9 +242,13 @@ export function build() {
 				}
 				delete v.uncommented;
 			}
-			return { id: ch.id ?? slugify(ch.title), index: ci + 1, title: ch.title, summary: ch.summary ?? '', variations };
+			const id = ch.id ?? slugify(ch.title);
+			const study = ch.study ? compileStudy(fs.readFileSync(path.join(dir, ch.study), 'utf8'), meta.side, ecoMap, `${slug}/${ch.study}`, ch.studyTitle ?? ch.title) : null;
+			const quizzes = ch.quizzes ? compileQuizzes(JSON.parse(fs.readFileSync(path.join(dir, ch.quizzes), 'utf8')), meta.side, `${slug}/${ch.quizzes}`, quizIds) : [];
+			return { id, index: ci + 1, title: ch.title, summary: ch.summary ?? '', variations, study, quizzes };
 		});
 		const { chapters: _c, ...rest } = meta;
+		if (!Array.isArray(rest.elo) || rest.elo.length !== 2) throw new Error(`${slug}/course.json: "elo" must be [min, max]`);
 		const course = { ...rest, slug, chapters };
 		fs.writeFileSync(path.join(OUT, 'courses', `${slug}.json`), JSON.stringify(course));
 		const variationCount = chapters.reduce((n, c) => n + c.variations.length, 0);
@@ -149,9 +260,13 @@ export function build() {
 			variationCount,
 			moveCount,
 			previewFen: chapters[0].variations[0].moves[Math.min(5, chapters[0].variations[0].moves.length - 1)].fen,
-			variationIds: chapters.flatMap((c) => c.variations.map((v) => v.id))
+			variationIds: chapters.flatMap((c) => c.variations.map((v) => v.id)),
+			quizCount: quizIds.size,
+			quizIds: chapters.flatMap((c) => c.quizzes.map((q) => q.id)),
+			studyMinutes: chapters.reduce((n, c) => n + (c.study?.minutes ?? 0), 0),
+			studyIds: chapters.filter((c) => c.study).map((c) => c.id)
 		});
-		console.log(`  ✓ ${slug}: ${chapters.length} chapters, ${variationCount} variations, ${moveCount} moves to learn`);
+		console.log(`  ✓ ${slug}: ${chapters.length} chapters, ${variationCount} lines, ${moveCount} moves, ${quizIds.size} quizzes, ${chapters.filter((c) => c.study).length} studies`);
 	}
 	index.sort((a, b) => (a.order ?? 99) - (b.order ?? 99));
 	fs.writeFileSync(path.join(OUT, 'index.json'), JSON.stringify(index, null, 1));

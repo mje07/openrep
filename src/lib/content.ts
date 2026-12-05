@@ -1,5 +1,5 @@
 import indexData from '#lib/generated/index.json';
-import type { Course, CourseSummary, Variation, Chapter } from './types';
+import type { Course, CourseSummary, Variation, Chapter, Quiz } from './types';
 
 export const courses = indexData as unknown as CourseSummary[];
 
@@ -26,6 +26,14 @@ export function findVariation(course: Course, id: string): { chapter: Chapter; v
 			if (variation.id === id) return { chapter, variation, flatIndex: i };
 			i++;
 		}
+	}
+	return undefined;
+}
+
+export function findQuiz(course: Course, id: string): { chapter: Chapter; quiz: Quiz } | undefined {
+	for (const chapter of course.chapters) {
+		const quiz = chapter.quizzes.find((q) => q.id === id);
+		if (quiz) return { chapter, quiz };
 	}
 	return undefined;
 }

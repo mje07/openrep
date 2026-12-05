@@ -1,11 +1,14 @@
-[Title "Trap: 4.Bc4 ...Bg4 h3 g4"]
+[Title "Trap: the knight jumps to e5 too soon"]
 [Id "trap-bc4"]
-[Summary "White chases our bishop with h3 and g4. Hit back with ...Bb4!"]
+[Summary "White chases our bishop with h3 and g4, then lands a knight on e5. It's just a free piece."]
+[Kind "trap"]
 
-1. e4 d5 2. exd5 Qxd5 3. Nc3 Qa5 4. Bc4 Nf6 {Develop as usual.} 5. Nf3 Bg4 {Pin the knight.} 6. h3 Bh5 {Keep the pin.} 7. g4 Bg6 {Our bishop is safe on g6.} 8. Ne5 e6 {Cover f7 first.} 9. d4 Bb4 {Pin the c3 knight. With ...Ne4 coming, White's knight on c3 is under heavy fire. [%cal Gb4c3,Ga5c3]} 10. Bd2 Ne4 {Now c3 is attacked three times and pinned. White is struggling.}
+1. e4 d5 2. exd5 Qxd5 3. Nc3 Qa5 4. Bc4 Nf6 {Develop as usual.} 5. Nf3 Bg4 {Pin the knight.} 6. h3 Bh5 {Keep the pin.} 7. g4 Bg6 {Our bishop is safe on g6.} 8. Ne5? {White attacks our bishop and eyes f7. It looks scary, but the knight has walked onto our queen's rank.} Qxe5+ {Free piece! Our queen on a5 was watching e5 along the fifth rank the whole time, and it takes with check. [%cal Ga5e5]} 9. Kf1 Nc6 {Bring out another piece. We are a full knight up and White's king has lost the right to castle. Always check what your queen on a5 can see.}
 
-[Title "Pitfall: ...c6 saves the queen"]
+[Title "Trap: the discovered attack that backfires"]
 [Id "pitfall-nb5"]
-[Summary "Why ...c6 matters: without it, Bd2 and Nb5 can trap the queen."]
+[Summary "Bd2 and Nd5 uncover an attack on our queen. Escape with a capture: ...Qxd5!"]
+[Kind "trap"]
 
-1. e4 d5 2. exd5 Qxd5 3. Nc3 Qa5 4. d4 Nf6 5. Nf3 c6 {Never skip this move! Without ...c6, Bd2 and Nd5 or Nb5 ideas leave our queen with no squares.} 6. Bd2 Bg4 {The bishop is active. With c6 played, our queen has c7 and d8 to retreat to.} 7. Nd5 Qd8 {Safe!} 8. Nxf6+ gxf6 {This time we take with the g-pawn: the open g-file gives our rook an active line, and our centre stays intact. [%cal Gh8g8]}
+1. e4 d5 2. exd5 Qxd5 3. Nc3 Qa5 4. d4 Nf6 5. Nf3 c6 {Never skip this move! It gives our queen a retreat on c7 and d8, and covers b5 and d5.} 6. Bd2 Bg4 {The bishop is active. With c6 played, our queen is never short of squares.} 7. Nd5? {Sneaky: the knight jumps forward and the d2-bishop now attacks our queen. [%cal Gd2a5]} Qxd5 {Escape with a capture! The queen grabs the knight and steps off the bishop's diagonal at the same time. [%cal Ga5d5]} 8. c4 {White tries to hit the queen again.} Bxf3 {First remove the knight, so White can't win anything back with tempo.} 9. Qb3 Qe6+ {Check! The queen escapes with tempo.} 10. Be3 Qc8 {A safe square, and b7 is defended. We are a piece up.} 11. gxf3 e6 {Open the bishop and get ready to castle. White has nothing for the missing knight.}
+

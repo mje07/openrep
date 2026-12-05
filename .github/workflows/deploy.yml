@@ -24,6 +24,9 @@ jobs:
           node-version: 24
           cache: npm
       - run: npm ci
+      - run: npm run content
+      - name: Engine QA (cached results only)
+        run: npm run qa -- --check
       - run: npm test
       - name: Build
         env:

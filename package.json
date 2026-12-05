@@ -12,7 +12,9 @@
     "check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
     "test": "vitest run",
     "fetch-wikibooks": "node scripts/fetch-wikibooks.mjs",
-    "fetch-eco": "node scripts/fetch-eco.mjs"
+    "fetch-eco": "node scripts/fetch-eco.mjs",
+    "qa": "node scripts/engine-qa.mjs",
+    "sf": "node scripts/sf.mjs"
   },
   "devDependencies": {
     "@sveltejs/adapter-static": "^4.0.1",

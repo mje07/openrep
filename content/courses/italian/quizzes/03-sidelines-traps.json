@@ -1,0 +1,43 @@
+[
+	{
+		"id": "shilling-dont-take",
+		"type": "find-move",
+		"moves": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Nd4",
+		"prompt": "Black's knight jumped to d4 and left e5 hanging. What do you play?",
+		"solution": "Nxd4",
+		"accept": ["O-O"],
+		"wrong": {
+			"Nxe5": "That's the trap! After 4...Qg5 Black hits e5 and g2 at the same time, and 5.Nxf7 Qxg2 6.Rf1 Qxe4+ 7.Be2 Nf3# is mate."
+		},
+		"marks": "[%cal Gf3d4]",
+		"explanation": "4.Nxd4 trades off the annoying knight and leaves Black with a clumsy pawn on d4. Castling is also good. Just never grab e5."
+	},
+	{
+		"id": "shilling-punish",
+		"type": "punish",
+		"moves": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Nd4 4. Nxd4 exd4 5. O-O Bc5",
+		"prompt": "Black developed the bishop to c5. Win material!",
+		"solution": "6. Bxf7+ Kxf7 7. Qh5+ g6 8. Qxc5",
+		"marks": "[%cal Gd1h5,Gh5c5]",
+		"explanation": "6.Bxf7+ drags the king out, and 7.Qh5+ is a fork: the check comes with an attack on the unprotected c5-bishop. White wins a pawn and a bishop."
+	},
+	{
+		"id": "legal-mate",
+		"type": "punish",
+		"moves": "1. e4 e5 2. Nf3 d6 3. Bc4 Bg4 4. Nc3 g6 5. Nxe5 Bxd1",
+		"prompt": "Black just grabbed your queen. Finish the game!",
+		"solution": "6. Bxf7+ Ke7 7. Nd5#",
+		"marks": "[%csl Re7]",
+		"explanation": "Legal's Mate: Bxf7+ forces the king to e7, and Nd5 is checkmate. The bishop, two knights and the e5-knight cover every escape square."
+	},
+	{
+		"id": "hungarian-space",
+		"type": "find-move",
+		"moves": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Be7",
+		"prompt": "Black chose the passive Hungarian Defence. Grab the centre!",
+		"solution": "d4",
+		"accept": ["O-O", "Nc3"],
+		"marks": "[%cal Gd2d4]",
+		"explanation": "4.d4 takes the centre while Black is being shy. Quiet developing moves like 4.O-O or 4.Nc3 are fine too."
+	}
+]

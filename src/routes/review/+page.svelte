@@ -1,16 +1,18 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import { href } from '#lib/paths';
-	import { courses, courseSummary, loadCourse, findVariation } from '#lib/content';
-	import { dueLines, learnedLines, progress } from '#lib/progress/store.svelte';
+	import { courses, courseSummary, loadCourse, findVariation, findQuiz } from '#lib/content';
+	import { dueLines, learnedLines, dueQuizzes, allQuizRefs, progress, type QuizRef } from '#lib/progress/store.svelte';
 	import Trainer from '#lib/trainer/Trainer.svelte';
+	import Quiz from '#lib/quiz/Quiz.svelte';
 	import Icon from '#lib/ui/Icon.svelte';
 	import type { Course, LineRef } from '#lib/types';
 
-	type Mode = 'due' | 'shuffle';
+	type Mode = 'due' | 'shuffle' | 'quiz';
+	type Item = { kind: 'line'; ref: LineRef } | { kind: 'quiz'; ref: QuizRef };
 	let mode: Mode = $state('due');
 	let courseFilter = $state('');
-	let queue: LineRef[] = $state([]);
+	let queue: Item[] = $state([]);
 	let index = $state(0);
 	let loaded: Record<string, Course> = $state({});
 	let started = $state(false);
@@ -19,13 +21,36 @@
 
 	onMount(() => {
 		const q = new URLSearchParams(location.search);
-		mode = q.get('mode') === 'shuffle' ? 'shuffle' : 'due';
+		const m = q.get('mode');
+		mode = m === 'shuffle' || m === 'quiz' ? m : 'due';
 		courseFilter = q.get('course') ?? '';
 		ready = true;
 	});
 
-	const dueCount = $derived(ready ? dueLines(courseFilter || undefined).length : 0);
-	const learnedCount = $derived(ready ? learnedLines(courseFilter || undefined).length : 0);
+	const filter = $derived(courseFilter || undefined);
+	const dueLineCount = $derived(ready ? dueLines(filter).length : 0);
+	const dueQuizCount = $derived(ready ? dueQuizzes(filter).length : 0);
+	const dueCount = $derived(dueLineCount + dueQuizCount);
+	const learnedCount = $derived(ready ? learnedLines(filter).length : 0);
+	/** Quiz Shuffle pool: every quiz in courses you have started (or the filtered course). */
+	const quizPool = $derived.by(() => {
+		if (!ready) return [] as QuizRef[];
+		if (filter) return allQuizRefs(filter);
+		const started = new Set([...learnedLines().map((r) => r.course), ...Object.keys(progress.quizzes).map((k) => k.split('/')[0])]);
+		return allQuizRefs().filter((r) => started.has(r.course));
+	});
+
+	/** Spread quizzes between lines so a due session alternates instead of clumping. */
+	function interleave(lines: Item[], quizzes: Item[]): Item[] {
+		const out: Item[] = [];
+		const step = lines.length && quizzes.length ? Math.max(1, Math.round(lines.length / quizzes.length)) : 1;
+		let q = 0;
+		lines.forEach((l, i) => {
+			out.push(l);
+			if ((i + 1) % step === 0 && q < quizzes.length) out.push(quizzes[q++]);
+		});
+		return [...out, ...quizzes.slice(q)];
+	}
 
 	function shuffle<T>(a: T[]): T[] {
 		const b = [...a];
@@ -38,9 +63,16 @@
 
 	async function start(m: Mode = mode) {
 		mode = m;
-		const list = m === 'due' ? dueLines(courseFilter || undefined).slice(0, 30) : shuffle(learnedLines(courseFilter || undefined)).slice(0, 15);
+		const asLines = (refs: LineRef[]): Item[] => refs.map((ref) => ({ kind: 'line', ref }));
+		const asQuizzes = (refs: QuizRef[]): Item[] => refs.map((ref) => ({ kind: 'quiz', ref }));
+		const list =
+			m === 'due'
+				? interleave(asLines(dueLines(filter).slice(0, 30)), asQuizzes(dueQuizzes(filter).slice(0, 20)))
+				: m === 'shuffle'
+					? asLines(shuffle(learnedLines(filter)).slice(0, 15))
+					: asQuizzes(shuffle(quizPool).slice(0, 12));
 		if (!list.length) return;
-		const slugs = [...new Set(list.map((r) => r.course))];
+		const slugs = [...new Set(list.map((r) => r.ref.course))];
 		for (const s of slugs) if (!loaded[s]) loaded[s] = (await loadCourse(s))!;
 		queue = list;
 		index = 0;
@@ -54,9 +86,13 @@
 	}
 
 	const current = $derived(started && index < queue.length ? queue[index] : undefined);
-	const currentCourse = $derived(current ? loaded[current.course] : undefined);
-	const found = $derived(current && currentCourse ? findVariation(currentCourse, current.variation) : undefined);
+	const currentCourse = $derived(current ? loaded[current.ref.course] : undefined);
+	const found = $derived(current?.kind === 'line' && currentCourse ? findVariation(currentCourse, current.ref.variation) : undefined);
+	const foundQuiz = $derived(current?.kind === 'quiz' && currentCourse ? findQuiz(currentCourse, current.ref.quiz) : undefined);
 	const sessionDone = $derived(started && index >= queue.length);
+	const label = $derived(`${mode === 'due' ? 'Review' : mode === 'quiz' ? 'Quiz' : 'Shuffle'} ${index + 1} / ${queue.length}`);
+	const nextLabel = $derived(index + 1 < queue.length ? 'Next' : 'Finish');
+	const itemCount = (kind: Item['kind']) => queue.filter((i) => i.kind === kind).length;
 </script>
 
 <svelte:head><title>Review · OpenRep</title></svelte:head>
@@ -81,7 +117,11 @@
 				<span class="mode-icon"><Icon name="repeat" size={28} /></span>
 				<span class="mode-text">
 					<strong>Due reviews</strong>
-					<span class="muted">{dueCount > 0 ? `${dueCount} ${dueCount === 1 ? 'line' : 'lines'} ready. The best use of your time.` : 'Nothing due right now. Nice work!'}</span>
+					<span class="muted"
+						>{dueCount > 0
+							? `${[dueLineCount && `${dueLineCount} ${dueLineCount === 1 ? 'line' : 'lines'}`, dueQuizCount && `${dueQuizCount} ${dueQuizCount === 1 ? 'quiz' : 'quizzes'}`].filter(Boolean).join(' and ')} ready. The best use of your time.`
+							: 'Nothing due right now. Nice work!'}</span
+					>
 				</span>
 				<span class="count">{dueCount}</span>
 			</button>
@@ -92,6 +132,14 @@
 					<span class="muted">{learnedCount > 0 ? `Random lines from the ${learnedCount} you've learned.` : 'Learn a line first to unlock shuffle drills.'}</span>
 				</span>
 				<span class="count">{learnedCount}</span>
+			</button>
+			<button class="mode card" onclick={() => start('quiz')} disabled={quizPool.length === 0}>
+				<span class="mode-icon quiz"><Icon name="target" size={28} /></span>
+				<span class="mode-text">
+					<strong>Quiz Shuffle</strong>
+					<span class="muted">{quizPool.length > 0 ? `Find-the-move, punish-it and plan questions from your courses.` : 'Start a course to unlock its quizzes.'}</span>
+				</span>
+				<span class="count">{quizPool.length}</span>
 			</button>
 		</div>
 
@@ -105,27 +153,38 @@
 		<div class="summary card">
 			<div class="big-emoji">🏁</div>
 			<h1>Session complete!</h1>
-			<p class="muted">You drilled {queue.length} {queue.length === 1 ? 'line' : 'lines'} and earned <strong>{progress.xp - xpAtStart} XP</strong>.</p>
+			<p class="muted">
+				You completed {[itemCount('line') && `${itemCount('line')} ${itemCount('line') === 1 ? 'line' : 'lines'}`, itemCount('quiz') && `${itemCount('quiz')} ${itemCount('quiz') === 1 ? 'quiz' : 'quizzes'}`]
+					.filter(Boolean)
+					.join(' and ')} and earned <strong>{progress.xp - xpAtStart} XP</strong>.
+			</p>
 			<div class="row">
-				<button class="btn primary lg" onclick={() => start('shuffle')}><Icon name="shuffle" size={18} /> Shuffle again</button>
+				{#if mode === 'quiz'}
+					<button class="btn primary lg" onclick={() => start('quiz')}><Icon name="target" size={18} /> More quizzes</button>
+				{:else}
+					<button class="btn primary lg" onclick={() => start('shuffle')}><Icon name="shuffle" size={18} /> Shuffle again</button>
+				{/if}
 				<a class="btn lg" href={href('/')}>Home</a>
 			</div>
 		</div>
-	{:else if found && currentCourse}
+	{:else if currentCourse && (found || foundQuiz)}
 		<nav class="crumbs">
 			<button class="btn ghost" onclick={() => (started = false)}><Icon name="back" size={18} /> End session</button>
 			<span class="chip">{courseSummary(currentCourse.slug)?.title}</span>
 		</nav>
-		{#key `${index}:${currentCourse.slug}/${found.variation.id}`}
-		<Trainer
-			course={currentCourse}
-			chapter={found.chapter}
-			variation={found.variation}
-			mode="drill"
-			queueLabel={`${mode === 'due' ? 'Review' : 'Shuffle'} ${index + 1} / ${queue.length}`}
-			onnext={() => index++}
-			nextLabel={index + 1 < queue.length ? 'Next line' : 'Finish'}
-		/>
+		{#key `${index}:${currentCourse.slug}`}
+			{#if found}
+				<Trainer course={currentCourse} chapter={found.chapter} variation={found.variation} mode="drill" queueLabel={label} onnext={() => index++} {nextLabel} />
+			{:else if foundQuiz}
+				<Quiz
+					course={currentCourse}
+					quiz={foundQuiz.quiz}
+					queueLabel={label}
+					subtitle={`Chapter ${foundQuiz.chapter.index}: ${foundQuiz.chapter.title}`}
+					onnext={() => index++}
+					{nextLabel}
+				/>
+			{/if}
 		{/key}
 	{/if}
 </div>
@@ -194,6 +253,9 @@
 	}
 	.mode-icon.alt {
 		background: var(--info);
+	}
+	.mode-icon.quiz {
+		background: var(--warn);
 	}
 	.mode-text {
 		flex: 1;

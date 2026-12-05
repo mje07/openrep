@@ -8,7 +8,7 @@
 [Id "fantasy"]
 [Summary "White props up e4 with f3. Play ...e6 and pin with ...Bb4."]
 
-1. e4 c6 2. d4 d5 3. f3 {The Fantasy: aggressive but a little loosening.} e6 {Solid. Now ...Bb4 and ...c5 are coming.} 4. Nc3 Bb4 {Pin the knight and pressure e4. [%cal Gb4c3]} 5. Bd2 Ne7 {The knight goes to e7 so the f-pawn stays free.} 6. a3 Bxc3 {Take the knight before it can recapture with the pawn.} 7. Bxc3 dxe4 {Open the position while White's king is still in the centre.} 8. fxe4 Ng6 {The knight eyes e5 and f4, and ...e5 is coming to undermine White's centre. [%cal Ge6e5]}
+1. e4 c6 2. d4 d5 3. f3 {The Fantasy: aggressive but a little loosening.} e6 {Solid. Now ...Bb4 and ...c5 are coming.} 4. Nc3 Bb4 {Pin the knight and pressure e4. [%cal Gb4c3]} 5. Bd2 Ne7 {The knight goes to e7 so the f-pawn stays free.} 6. a3 Bxc3 {Take the knight before it can recapture with the pawn.} 7. Bxc3 O-O {Castle first. With the centre still closed, there is no rush to open lines.} 8. Ne2 b6 {Prepare ...Ba6 to trade off our worst piece, and get ready for ...c5. [%cal Gc8a6]} 9. Qd2 c5 {Strike at d4! White's f3 pawn means e4 has less support, so the centre is shaky. [%cal Gc5d4]} 10. exd5 exd5 {Recapture with the pawn. We get a solid d5 point and an open e-file for our rook, and White's king still has to decide where to live.}
 
 [Title "Two Knights: 2.Nc3 and 3.Nf3"]
 [Id "two-knights"]

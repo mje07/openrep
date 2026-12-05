@@ -2,7 +2,7 @@
 	import { onMount } from 'svelte';
 	import { courses, courseSummary } from '#lib/content';
 	import { href } from '#lib/paths';
-	import { progress, dueLines, streak, courseStats, today, learnedLines } from '#lib/progress/store.svelte';
+	import { progress, dueLines, dueQuizzes, streak, courseStats, today, learnedLines } from '#lib/progress/store.svelte';
 	import { settings } from '#lib/settings.svelte';
 	import { levelInfo, levelTitle } from '#lib/progress/levels';
 	import CourseCard from '#lib/ui/CourseCard.svelte';
@@ -13,7 +13,7 @@
 	let mounted = $state(false);
 	onMount(() => (mounted = true));
 
-	const due = $derived(mounted ? dueLines() : []);
+	const due = $derived(mounted ? [...dueLines(), ...dueQuizzes()] : []);
 	const s = $derived(mounted ? streak() : 0);
 	const todayXp = $derived(mounted ? (progress.days[today()] ?? 0) : 0);
 	const lvl = $derived(levelInfo(mounted ? progress.xp : 0));
@@ -79,7 +79,7 @@
 				<div class="tile-head"><Icon name="repeat" /><h2>Reviews</h2></div>
 				{#if due.length > 0}
 					<p class="big">{due.length}</p>
-					<p class="muted">{due.length === 1 ? 'line is' : 'lines are'} ready for review</p>
+					<p class="muted">{due.length === 1 ? 'item is' : 'items are'} ready for review</p>
 					<a class="btn primary lg" href={href('/review')}>Start review</a>
 				{:else}
 					<p class="big">0</p>

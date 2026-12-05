@@ -2,6 +2,9 @@
 // Each "game" in a chapter file is one variation (a single mainline, no nested variations).
 // Supported: [Tag "value"] headers, move numbers, SAN moves, {comments} with optional
 // [%cal Ge2e4,Rd7d5] arrows and [%csl Gd4,Re5] circled squares (lichess/ChessBase syntax).
+// Extensions: [%mistake] marks the move as an intentional error (also "Bc5?" / "Bc5??"),
+// [%pause "question"] makes a study stop and ask the learner to find the NEXT move,
+// [%theory] marks an established book move the engine mildly dislikes (QA allows up to 150 cp).
 
 const BRUSH = { G: 'green', R: 'red', Y: 'yellow', B: 'blue' };
 
@@ -28,7 +31,22 @@ export function splitGames(text) {
 export function parseComment(raw) {
 	const arrows = [];
 	const circles = [];
+	let mistake = false;
+	let pause = null;
+	let theory = false;
 	const text = raw
+		.replace(/\[%theory\]/g, () => {
+			theory = true;
+			return '';
+		})
+		.replace(/\[%mistake\]/g, () => {
+			mistake = true;
+			return '';
+		})
+		.replace(/\[%pause(?:\s+"([^"]*)")?\]/g, (_, q) => {
+			pause = q ?? 'Your move: what would you play here?';
+			return '';
+		})
 		.replace(/\[%cal\s+([^\]]+)\]/g, (_, list) => {
 			for (const a of list.split(',')) {
 				const m = a.trim().match(/^([GRYB])([a-h][1-8])([a-h][1-8])$/);
@@ -47,7 +65,7 @@ export function parseComment(raw) {
 		})
 		.replace(/\s+/g, ' ')
 		.trim();
-	return { text, arrows, circles };
+	return { text, arrows, circles, mistake, pause, theory };
 }
 
 /** Parse a single game into headers + token list. */
@@ -84,7 +102,8 @@ export function parseGame(raw) {
 			const stripped = word.replace(/^\d+\.+/, ''); // "12.e4" glued
 			if (['1-0', '0-1', '1/2-1/2', '*'].includes(stripped)) continue;
 			if (/^\$\d+$/.test(stripped)) continue; // NAGs
-			tokens.push({ type: 'move', value: stripped.replace(/[!?]+$/, '') });
+			const nag = stripped.match(/[!?]+$/)?.[0] ?? '';
+			tokens.push({ type: 'move', value: stripped.replace(/[!?]+$/, ''), mistake: nag === '?' || nag === '??' });
 		}
 	}
 	return { headers, tokens };
