@@ -1,0 +1,9 @@
+[Title "Punishing the greedy queen"]
+
+{Club players love to attack our b2-pawn with an early queen. It's tempting to defend, but often the best answer is to let the queen take and use the time to attack.}
+1. d4 d5 2. Bf4 c5 3. e3 Qb6 4. Nc3 {We simply develop, giving up b2.} Qxb2 {Black takes the bait. The queen is now far away from the centre. [%pause "Black's queen left the centre. Which capture creates a fork threat?"]} 5. Nxd5 {Take on d5, threatening Nc7+ forking the king and rook. [%cal Gd5c7] [%csl Ra8]} cxd4 6. Bb5+ Nd7 7. Rb1 {Chase the queen before cashing in.} Qxa2 8. Nc7+ {The fork lands. The rook on a8 is lost and Black's king is stuck in the centre.}
+
+[Title "The Englund trap"]
+
+{1...e5 is the Englund Gambit. It hides one famous trap, and once you know it, the gambit is just a pawn down for Black.}
+1. d4 e5 2. dxe5 Nc6 3. Nf3 Qe7 4. Bf4 {Protect e5 with our London bishop.} Qb4+ 5. Bd2 Qxb2 {The queen takes b2 and eyes our rook. [%pause "One natural move here loses on the spot. Find the safe developing move."]} 6. Nc3 {This covers b1 and d1. The tempting 6.Bc3 would lose to 6...Bb4, pinning the bishop and threatening ...Qc1 mate.} Bb4 7. Rb1 Qa3 8. Nd5 {The knight jumps in with threats on c7 and b4, and Black's queen is a long way from home.}

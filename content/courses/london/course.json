@@ -19,8 +19,8 @@
 		{ "title": "Lichess opening explorer (masters database)", "url": "https://lichess.org/analysis#explorer", "license": "CC0 data" }
 	],
 	"chapters": [
-		{ "file": "01-classical.pgn", "title": "The core setup vs ...d5", "summary": "Bf4, e3, c3, Bd3, Nbd2: build the pyramid and learn the Ne5 attack." },
-		{ "file": "02-kings-indian.pgn", "title": "Against King's Indian setups", "summary": "Black fianchettoes. Keep your bishop, play h3, and claim space." },
-		{ "file": "03-tricky.pgn", "title": "Tricky replies and traps", "summary": "Early ...c5, ...Qb6 and mirror setups, plus how to punish greedy queens." }
+		{ "file": "01-classical.pgn", "quizzes": "quizzes/01-classical.json", "study": "studies/01-classical.pgn", "title": "The core setup vs ...d5", "summary": "Bf4, e3, c3, Bd3, Nbd2: build the pyramid and learn the Ne5 attack." },
+		{ "file": "02-kings-indian.pgn", "quizzes": "quizzes/02-kings-indian.json", "study": "studies/02-kings-indian.pgn", "title": "Against King's Indian setups", "summary": "Black fianchettoes. Keep your bishop, play h3, and claim space." },
+		{ "file": "03-tricky.pgn", "quizzes": "quizzes/03-tricky.json", "study": "studies/03-tricky.pgn", "title": "Tricky replies and traps", "summary": "Early ...c5, ...Qb6 and mirror setups, plus how to punish greedy queens." }
 	]
 }

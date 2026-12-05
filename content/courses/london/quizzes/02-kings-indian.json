@@ -1,0 +1,36 @@
+[
+	{
+		"id": "why-h3",
+		"type": "choice",
+		"moves": "1. d4 Nf6 2. Bf4 g6 3. e3 Bg7 4. Nf3 O-O 5. Be2 d6 6. h3",
+		"prompt": "What is the main point of h3 here?",
+		"marks": "[%csl Gh2]",
+		"options": [
+			{
+				"text": "Give the f4-bishop a safe retreat on h2.",
+				"correct": true,
+				"why": "Right. Against ...e5 or ...Nh5 the bishop drops to h2 and stays on the diagonal."
+			},
+			{
+				"text": "Prepare a g4 pawn storm right away.",
+				"correct": false,
+				"why": "g4 is possible later, but not the point now."
+			},
+			{
+				"text": "Stop ...Bg4 pins.",
+				"correct": false,
+				"why": "That helps too, but the main reason is the bishop's retreat."
+			}
+		],
+		"explanation": "Against King's Indian setups Black wants ...e5 or ...Nh5 to hit our bishop. h3 gives it h2, so we keep our best piece."
+	},
+	{
+		"id": "keep-the-bishop",
+		"type": "find-move",
+		"moves": "1. d4 Nf6 2. Bf4 g6 3. e3 Bg7 4. Nf3 O-O 5. Be2 d6 6. h3 Nbd7 7. O-O Qe8 8. c4 e5",
+		"prompt": "Black hit our bishop with ...e5. Where should it go?",
+		"solution": "Bh2",
+		"marks": "[%csl Gh2]",
+		"explanation": "9.Bh2 keeps the bishop on the b8–h2 diagonal, where it presses on e5 and d6. That's why we played h3."
+	}
+]

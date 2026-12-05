@@ -1,0 +1,44 @@
+[
+	{
+		"id": "punish-qxb2",
+		"type": "find-move",
+		"moves": "1. d4 d5 2. Bf4 c5 3. e3 Qb6 4. Nc3 Qxb2",
+		"prompt": "Black's queen grabbed b2. Strike in the centre!",
+		"solution": "Nxd5",
+		"accept": [
+			"Bb5+"
+		],
+		"marks": "[%cal Gd5c7] [%csl Ra8]",
+		"explanation": "5.Nxd5 threatens Nc7+, forking the king and the a8-rook, and Rb1 is coming. Black's queen is far from home."
+	},
+	{
+		"id": "englund-avoid",
+		"type": "find-move",
+		"moves": "1. d4 e5 2. dxe5 Nc6 3. Nf3 Qe7 4. Bf4 Qb4+ 5. Bd2 Qxb2",
+		"prompt": "The Englund trap! Black took on b2. What's the safe move?",
+		"solution": "Nc3",
+		"wrong": {
+			"Bc3": "That's the trap: 6...Bb4! pins the bishop and wins material, often with a quick mate on d1 or c1."
+		},
+		"marks": "[%cal Gb1c3]",
+		"explanation": "6.Nc3 covers b1 and d1 and develops. After 6...Bb4 7.Rb1 the queen is chased and Black is just worse."
+	},
+	{
+		"id": "poisoned-b2",
+		"type": "find-move",
+		"moves": "1. d4 Nf6 2. Bf4 c5 3. d5 Qb6 4. Nc3 Qxb2",
+		"prompt": "Black grabbed b2 and attacks our knight. Save it with tempo.",
+		"solution": "Bd2",
+		"marks": "[%cal Gf4d2]",
+		"explanation": "5.Bd2 defends c3 and gets ready for Rb1, gaining time against the queen. White gets a big lead in development for the pawn."
+	},
+	{
+		"id": "mirror-qb3",
+		"type": "find-move",
+		"moves": "1. d4 d5 2. Bf4 Bf5 3. e3 e6 4. c4 Bb4+ 5. Nc3 Nf6",
+		"prompt": "Black copied our setup. Find the move that hits two weak points.",
+		"solution": "Qb3",
+		"marks": "[%cal Gb3b7,Gb3b4]",
+		"explanation": "6.Qb3 attacks b7 and the b4-bishop at the same time. Black's light-squared bishop has left the queenside undefended."
+	}
+]

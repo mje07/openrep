@@ -16,3 +16,24 @@
 [Summary "The most annoying idea for London players: ...c5 and ...Qb6 hitting b2."]
 
 1. d4 d5 2. Bf4 Nf6 3. e3 c5 {Black strikes at d4 immediately.} 4. c3 {Support d4 with the c-pawn. We don't mind ...cxd4 exd4: our bishop and centre stay strong.} Nc6 5. Nd2 {Knight first to d2, keeping f3 for the other knight and getting ready for Qb3.} Qb6 {Black attacks b2 and d4 together.} 6. Qb3 {Meet the queen with the queen! If Black trades on b3, we recapture with the a-pawn and get a nice open a-file.} c4 {Black kicks the queen and grabs space.} 7. Qc2 {The queen retreats but keeps an eye on e4 and the b1–h7 diagonal.} Bf5? {The bishop attacks our queen. It looks natural, but count the defenders of f5: there are none!} 8. Qxf5 {Take it! Black can grab b2 in return, but a whole bishop is worth far more. [%csl Rf5]} Qxb2 {Black hits our rook on a1.} 9. Qb1 {Offer the queen trade and save the rook.} Qxc3 {Black grabs another pawn.} 10. Ne2 {Kick the queen with tempo.} Qb4 11. a3 {Chase it again: the queen trade is coming on our terms.} Qxb1+ 12. Nxb1 {The queens are off and we are a piece for two pawns up. In an endgame, an extra piece usually wins.}
+
+[Title "Black takes on d4 early"]
+[Id "cxd4-bf5"]
+[Summary "Black exchanges on d4 and develops the bishop to f5. Recapture with the e-pawn and hit b7."]
+[Kind "alternative"]
+
+1. d4 d5 2. Bf4 Nf6 3. e3 c5 {Black strikes at d4 straight away.} 4. c3 {Support d4 with a pawn. Our pyramid is taking shape.} Nc6 5. Nd2 {The knight goes to d2 so the other one can come to f3, and we keep Qb3 ideas.} cxd4 {Black releases the tension.} 6. exd4 {Recapture toward the centre. Our f4-bishop is now protected and the e-file opens for a rook.} Bf5 {Black gets the light-squared bishop out before ...e6.} 7. Ngf3 {Develop and control e5.} e6 8. Qb3 {Hit b7! The bishop on f5 can't help defend the queenside any more. [%cal Gb3b7] [%csl Rb7]} Qc8 {Black defends b7 passively.} 9. Bb5 {Pin the c6-knight. Black's pieces are tied up and we have easy play with Ne5 and O-O. [%cal Gb5c6]}
+
+[Title "Black chases the bishop with ...Nh5"]
+[Id "nh5-chase"]
+[Summary "Black's knight hunts our dark-squared bishop. Offer a trade on our terms with Bg5."]
+[Kind "alternative"]
+
+1. d4 d5 2. Bf4 Nf6 3. e3 e6 4. Nd2 {Knight to d2 first keeps the option of Ngf3 and stops ...Ne4 annoying us.} c5 5. c3 {Support d4: the London pyramid.} Nc6 6. Ngf3 {All our minor pieces head for their usual squares.} Nh5 {Black goes after our bishop, a common way to fight the London.} 7. Bg5 {Step aside with tempo: the bishop attacks the d8-queen. [%cal Gg5d8]} Be7 8. Bxe7 {Trade bishops. The knight on h5 is now offside and does nothing.} Qxe7 9. Bd3 {Develop the last piece toward Black's king. We'll castle and play Ne5, while Black's knight has to find its way back from h5. [%cal Gd3h7]}
+
+[Title "Black castles first and fianchettoes"]
+[Id "bd6-trade"]
+[Summary "Black plays ...Bd6, ...O-O and ...b6. Keep our bishop with Bg3 and plant a knight on e5."]
+[Kind "alternative"]
+
+1. d4 d5 2. Bf4 Nf6 3. e3 e6 4. Nd2 Bd6 {Black offers to trade the dark-squared bishops.} 5. Bg3 {Keep our good bishop. If Black takes, we recapture hxg3 and get a half-open h-file.} O-O 6. Ngf3 {Develop toward e5.} b6 {Black prepares ...Bb7 to fight for e4.} 7. Bd3 {Point the bishop at h7, Black's castled king. [%cal Gd3h7]} Bb7 8. Ne5 {Plant the knight in the centre, supported by d4. It eyes c6, d7, f7 and g4. [%csl Ge5]} c5 9. c3 {Complete the pyramid. Next comes Qf3 or f4 to back up the e5-knight and start a kingside attack. [%cal Gf2f4]}

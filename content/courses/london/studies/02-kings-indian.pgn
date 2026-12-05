@@ -1,0 +1,4 @@
+[Title "The same setup against ...g6"]
+
+{Against the King's Indian setup, Black wants to play ...e5 or ...Nh5 to chase our London bishop. The answer is one tiny pawn move.}
+1. d4 Nf6 2. Bf4 g6 3. e3 Bg7 4. Nf3 O-O 5. Be2 d6 {Black is ready for ...e5 or ...Nh5. [%pause "How do we make sure our bishop always has a safe square?"]} 6. h3 {With h3, the bishop can retreat to h2 and stay on its best diagonal. [%csl Gh2]} Nbd7 7. O-O Qe8 {A clever idea: the queen supports ...e5.} 8. c4 {Grab some queenside space while Black prepares ...e5.} e5 9. Bh2 {Exactly why we played h3. The bishop stays alive and keeps pressing on e5 and d6. A slow, strategic game follows, and our position is very healthy.}

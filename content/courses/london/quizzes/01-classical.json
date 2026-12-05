@@ -1,0 +1,82 @@
+[
+	{
+		"id": "why-bf4-first",
+		"type": "choice",
+		"moves": "1. d4 d5 2. Bf4",
+		"prompt": "Why does the bishop come to f4 before we play e3?",
+		"marks": "[%csl Gf4] [%cal Ge2e3]",
+		"options": [
+			{
+				"text": "To get it outside the pawn chain before e3 shuts it in.",
+				"correct": true,
+				"why": "Exactly. After e3 the bishop on c1 would be blocked by its own pawn."
+			},
+			{
+				"text": "To attack Black's queen.",
+				"correct": false,
+				"why": "The bishop isn't attacking anything yet. Think about our own pawns."
+			},
+			{
+				"text": "To prepare queenside castling.",
+				"correct": false,
+				"why": "We usually castle kingside in the London."
+			}
+		],
+		"explanation": "The London's whole idea is to develop the dark-squared bishop actively first, then build the solid e3–c3–d4 pyramid behind it."
+	},
+	{
+		"id": "ne5-outpost",
+		"type": "find-move",
+		"moves": "1. d4 d5 2. Bf4 Nf6 3. e3 e6 4. Nf3 Bd6 5. Bg3 O-O 6. Nbd2 c5 7. c3 Nc6 8. Bd3 b6",
+		"prompt": "Every piece is developed. Where does the knight belong?",
+		"solution": "Ne5",
+		"marks": "[%csl Ge5]",
+		"explanation": "9.Ne5 plants the knight on a monster square backed by d4. Next comes f4 to support it and a kingside attack."
+	},
+	{
+		"id": "hit-b7",
+		"type": "find-move",
+		"moves": "1. d4 d5 2. Bf4 Nf6 3. e3 c5 4. c3 Nc6 5. Nd2 cxd4 6. exd4 Bf5 7. Ngf3 e6",
+		"prompt": "Black's light-squared bishop left the queenside. Exploit it!",
+		"solution": "Qb3",
+		"marks": "[%cal Gb3b7] [%csl Rb7]",
+		"explanation": "8.Qb3 attacks b7, which the f5-bishop can no longer protect. Black has to defend passively with ...Qc8 or ...Qb6."
+	},
+	{
+		"id": "dodge-nh5",
+		"type": "find-move",
+		"moves": "1. d4 d5 2. Bf4 Nf6 3. e3 e6 4. Nd2 c5 5. c3 Nc6 6. Ngf3 Nh5",
+		"prompt": "Black's knight is hunting our bishop. Step aside with tempo!",
+		"solution": "Bg5",
+		"accept": [
+			"Bg3"
+		],
+		"marks": "[%cal Gg5d8]",
+		"explanation": "7.Bg5 attacks the queen, and after 7...Be7 8.Bxe7 the knight on h5 is left offside. Bg3 is also fine."
+	},
+	{
+		"id": "why-hxg3",
+		"type": "choice",
+		"moves": "1. d4 d5 2. Bf4 Nf6 3. e3 e6 4. Nf3 Bd6 5. Bg3 Bxg3 6. hxg3",
+		"prompt": "Why is it good to recapture with the h-pawn here?",
+		"marks": "[%cal Gh1h7]",
+		"options": [
+			{
+				"text": "It opens the h-file for our rook, pointing at h7.",
+				"correct": true,
+				"why": "Yes. With Bd3 and a queen on c2, h7 becomes a real target."
+			},
+			{
+				"text": "It protects the f2-pawn.",
+				"correct": false,
+				"why": "f2 was never in danger. Look at the h-file."
+			},
+			{
+				"text": "It lets us castle queenside faster.",
+				"correct": false,
+				"why": "Castling speed doesn't change. The point is the open file."
+			}
+		],
+		"explanation": "Taking toward the edge is unusual, but here hxg3 gives us a half-open h-file and a rook already aiming at h7."
+	}
+]

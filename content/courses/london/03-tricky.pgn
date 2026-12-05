@@ -9,3 +9,17 @@
 [Summary "Black mirrors your bishop. Hit b7 with c4 and Qb3."]
 
 1. d4 d5 2. Bf4 Bf5 {The mirror London. Black's queenside is now a little weak. [%csl Rb7]} 3. e3 {Support d4 and free the f1-bishop.} e6 4. c4 {Strike at d5. Now Qb3 is coming to attack b7 and d5. [%cal Gd1b3,Gb3b7]} Bb4+ 5. Nc3 {Block with a developing move.} Nf6 6. Qb3 {Attack the b4 bishop AND the b7 pawn. [%cal Gb3b4,Gb3b7]} Nc6 7. c5 {Grab space and take away the a5 and b6 squares. Black's bishop on b4 is in danger of being trapped with a3 next. [%cal Ga2a3]}
+
+[Title "Trap: ...Qxb2 walks into Nxd5"]
+[Id "qxb2-nd5"]
+[Summary "Black's queen grabs b2. Strike in the centre with Nxd5 and hunt the king."]
+[Kind "trap"]
+
+1. d4 d5 2. Bf4 c5 3. e3 {Solid: protect d4 and open the bishop.} Qb6 {Black eyes b2 right away.} 4. Nc3 {Develop and give up b2 on purpose. [%cal Gc3d5]} Qxb2? {Greedy! Black's queen leaves the centre unguarded.} 5. Nxd5 {Take the d5-pawn with a threat: Nc7+ forking the king and rook. [%cal Gd5c7] [%csl Ra8]} cxd4 6. Bb5+ {Check, so Black can't defend c7 comfortably.} Nd7 7. Rb1 {Chase the queen first.} Qxa2 8. Nc7+ {Fork! The king has to move, and the rook on a8 falls.} Kd8 9. Nf3 {Develop calmly: Nxa8 is coming next. We are winning.}
+
+[Title "Englund Gambit: 1...e5?"]
+[Id "englund"]
+[Summary "Black gives a pawn on move one and sets a nasty queen trap. Avoid it with Nc3."]
+[Kind "trap"]
+
+1. d4 e5? {The Englund Gambit. It's objectively bad, but it hides a famous trap.} 2. dxe5 {Take the pawn.} Nc6 3. Nf3 {Defend e5 and develop.} Qe7 {Black attacks e5 a second time and prepares ...Qb4+.} 4. Bf4 {Protect e5 with the bishop: our London bishop to the rescue.} Qb4+ {The trap: check and attack on b2.} 5. Bd2 {Block the check.} Qxb2 {Black grabs the pawn.} 6. Nc3 {Not 6.Bc3??, when ...Bb4 wins. Nc3 defends everything. [%cal Gc3b5]} Bb4 7. Rb1 {Kick the queen.} Qa3 8. Nd5 {The knight jumps in, hitting b4 and c7. Material is level, but Black's queen is stranded on a3 and Nxc7+ or Nxb4 is coming. [%cal Gd5c7,Gd5b4]}

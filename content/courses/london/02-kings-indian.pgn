@@ -9,3 +9,17 @@
 [Summary "A Grünfeld-style setup. Build the pyramid and castle."]
 
 1. d4 Nf6 2. Bf4 g6 3. e3 Bg7 4. Nf3 {Same plan.} d5 5. c3 {The pyramid is our anchor. Black's g7-bishop bites on granite. [%csl Gc3,Gd4,Ge3]} O-O 6. Be2 {Solid development.} c5 7. O-O {King safe first.} Nc6 8. Nbd2 {The knight supports e4 and c4 breaks later.} Qb6 9. Qb3 {Same antidote as before: offer the queen trade.} Qxb3 10. axb3 {The a-file opens for our rook and the doubled pawns are actually useful: they control a4 and c4. Comfortable and easy to play. [%cal Ga1a7]}
+
+[Title "Black plays ...d6 and ...c5"]
+[Id "kid-d6-c5"]
+[Summary "A King's Indian setup with ...c5. Calm h3, Be2 and c3 keep everything under control."]
+[Kind "alternative"]
+
+1. d4 Nf6 2. Bf4 d6 {Black prepares ...e5 to kick our bishop.} 3. e3 {Open a retreat for the bishop on the b8–h2 diagonal.} g6 4. Nf3 {Control e5 so ...e5 isn't so easy.} Bg7 5. h3 {Give the bishop a safe home on h2, out of reach of ...Nh5. [%csl Gh2]} O-O 6. Be2 {Modest but solid. Our king will be safe in a move.} c5 {Black attacks d4 from the side.} 7. c3 {Hold d4 firmly with a pawn.} Nc6 8. O-O {Castle. Our setup is rock solid, and we can expand with Nbd2 and e4 later.}
+
+[Title "Against the Dutch: 1...f5"]
+[Id "dutch"]
+[Summary "Black plays 1...f5. The London works here too: same moves, same plans."]
+[Kind "alternative"]
+
+1. d4 f5 {The Dutch Defence: Black grabs e4 with a pawn.} 2. Bf4 {The same bishop move as always.} Nf6 3. e3 {Open the f1-bishop and support d4.} e6 4. Nf3 {Develop and keep an eye on e5.} b6 {Black prepares ...Bb7 to control e4 even more.} 5. h3 {A useful waiting move that gives the bishop a retreat on h2.} Bb7 6. Nbd2 {The knight eyes e4 and f3.} Be7 7. c3 {Our pyramid again.} O-O 8. Bd3 {The bishop pressures f5 and gets ready to fight for e4. Plans include Qe2, e4 or a kingside push with g4. [%cal Gd3f5]}
