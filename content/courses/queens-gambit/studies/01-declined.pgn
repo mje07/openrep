@@ -1,0 +1,11 @@
+[Title "The Queen's Gambit Declined"]
+
+{The Queen's Gambit is one of the oldest and most respected openings. White offers the c-pawn to pull Black away from the centre. In the Declined, Black refuses and builds a fortress. Here's how White keeps the pressure on.}
+1. d4 d5 2. c4 {The gambit: our c-pawn challenges d5 from the side. [%cal Gc4d5]} e6 {Black defends d5 with a pawn and declines.} 3. Nc3 Nf6 {Both sides fight for the d5 square. [%pause "Develop a bishop to pin the knight that defends d5."]} 4. Bg5 {Pin the f6-knight, which defends d5. [%cal Gg5f6]} Be7 5. e3 O-O 6. Nf3 h6 7. Bh4 b6 {The Tartakower: Black will fianchetto the light-squared bishop, usually Black's problem piece.} 8. cxd5 Nxd5 9. Bxe7 Qxe7 10. Nxd5 exd5 {Trades in the centre leave Black with a pawn on d5.} 11. Rc1 {Our rook takes the open c-file, aiming at c7 and Black's queenside. That's our long-term plan. [%cal Gc1c7]}
+
+[Title "The Elephant Trap"]
+[Kind "model"]
+[Caption "What happens if White grabs d5"]
+
+{One of the most famous traps in the Queen's Gambit. It looks like Black's knight is pinned, but it isn't.}
+1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5 Nbd7 5. cxd5 exd5 6. Nxd5 {White grabs the pawn, thinking the f6-knight is pinned.} Nxd5 {But it isn't! The knight takes back.} 7. Bxd8 Bb4+ {Check, and the only way to block is with the queen.} 8. Qd2 Bxd2+ 9. Kxd2 Kxd8 {Black has won a whole piece. So in this position, never take on d5!}

@@ -1,0 +1,35 @@
+[
+	{
+		"id": "albin-avoid-e3",
+		"type": "find-move",
+		"moves": "1. d4 d5 2. c4 e5 3. dxe5 d4",
+		"prompt": "The Albin! Black's pawn on d4 is cramping us. Develop safely.",
+		"solution": "Nf3",
+		"wrong": {
+			"e3": "That's Lasker's Trap: 4...Bb4+ 5.Bd2 dxe3! and after 6.Bxb4 exf2+ 7.Ke2 fxg1=N+! Black wins."
+		},
+		"marks": "[%cal Gg1f3]",
+		"explanation": "4.Nf3 develops and avoids every trick. Follow up with g3, Bg2 and Nbd2 to round up the d4-pawn."
+	},
+	{
+		"id": "slav-undermine",
+		"type": "find-move",
+		"moves": "1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 dxc4 5. e3 b5",
+		"prompt": "Black props up c4 with ...b5. Undermine it!",
+		"solution": "a4",
+		"marks": "[%cal Ga4b5]",
+		"explanation": "6.a4 attacks the support of the c4-pawn. Black can't keep the pawn chain together."
+	},
+	{
+		"id": "baltic-check",
+		"type": "find-move",
+		"moves": "1. d4 d5 2. c4 Bf5 3. cxd5 Bxb1",
+		"prompt": "Black just took our knight. Recover the material with tempo.",
+		"solution": "Qa4+",
+		"accept": [
+			"Rxb1"
+		],
+		"marks": "[%cal Gd1a4]",
+		"explanation": "4.Qa4+ forces ...c6 or ...Qd7 first, then 5.Rxb1. We keep the bishop pair and the initiative."
+	}
+]

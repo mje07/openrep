@@ -19,8 +19,8 @@
 		{ "title": "Lichess opening explorer (masters database)", "url": "https://lichess.org/analysis#explorer", "license": "CC0 data" }
 	],
 	"chapters": [
-		{ "file": "01-declined.pgn", "title": "Queen's Gambit Declined", "summary": "2...e6: the Tartakower, the Exchange variation, and the Elephant Trap." },
-		{ "file": "02-accepted.pgn", "title": "Queen's Gambit Accepted", "summary": "2...dxc4: win the pawn back with e3 and Bxc4, and don't fall for ...b5 tricks." },
-		{ "file": "03-slav-albin.pgn", "title": "Slav and Albin", "summary": "2...c6 and the gambit 2...e5, plus Lasker's famous underpromotion trap." }
+		{ "file": "01-declined.pgn", "quizzes": "quizzes/01-declined.json", "study": "studies/01-declined.pgn", "title": "Queen's Gambit Declined", "summary": "2...e6: the Tartakower, the Exchange variation, and the Elephant Trap." },
+		{ "file": "02-accepted.pgn", "quizzes": "quizzes/02-accepted.json", "study": "studies/02-accepted.pgn", "title": "Queen's Gambit Accepted", "summary": "2...dxc4: win the pawn back with e3 and Bxc4, and don't fall for ...b5 tricks." },
+		{ "file": "03-slav-albin.pgn", "quizzes": "quizzes/03-slav-albin.json", "study": "studies/03-slav-albin.pgn", "title": "Slav, Albin and other defences", "summary": "The Slav and Semi-Slav, the Albin Countergambit, the Chigorin and the Baltic: how to handle Black’s other tries." }
 	]
 }

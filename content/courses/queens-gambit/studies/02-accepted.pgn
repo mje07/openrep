@@ -1,0 +1,4 @@
+[Title "Winning the pawn back"]
+
+{In the Queen's Gambit Accepted, Black takes the c4-pawn. Don't panic about the pawn: we develop naturally and get it back with a lead in development.}
+1. d4 d5 2. c4 dxc4 {Black accepts the gambit.} 3. e3 {Open the bishop's path to c4. [%cal Gf1c4]} Nf6 {Black develops. [%pause "How do we win the pawn back?"]} 4. Bxc4 {The pawn comes back, and our bishop is actively placed.} e6 5. Nf3 c5 6. O-O a6 7. Bb3 {Tuck the bishop away from ...b5. It still points at e6 and f7.} b5 8. a4 {Hit the queenside pawns before Black finishes developing. [%cal Ga4b5]}

@@ -1,0 +1,67 @@
+[
+	{
+		"id": "why-c4",
+		"type": "choice",
+		"moves": "1. d4 d5 2. c4",
+		"prompt": "Why is 2.c4 called a gambit, and why is it good?",
+		"marks": "[%cal Gc4d5]",
+		"options": [
+			{
+				"text": "It offers a pawn to pull Black's d-pawn away from the centre.",
+				"correct": true,
+				"why": "Right. If ...dxc4, we take the centre with e4 and win the pawn back later."
+			},
+			{
+				"text": "It wins a pawn by force.",
+				"correct": false,
+				"why": "It offers a pawn; it doesn't win one."
+			},
+			{
+				"text": "It prepares queenside castling.",
+				"correct": false,
+				"why": "c4 is about the centre, not castling."
+			}
+		],
+		"explanation": "The Queen's Gambit challenges d5 with a wing pawn. Taking gives us the centre; declining leaves us with more space."
+	},
+	{
+		"id": "elephant-dont-take",
+		"type": "find-move",
+		"moves": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5 Nbd7 5. cxd5 exd5",
+		"prompt": "Black's knight looks pinned. Develop safely!",
+		"solution": "e3",
+		"accept": [
+			"Nf3"
+		],
+		"wrong": {
+			"Nxd5": "The Elephant Trap: 5...Nxd5! 6.Bxd8 Bb4+ 7.Qd2 Bxd2+ 8.Kxd2 Kxd8 and Black wins a piece."
+		},
+		"marks": "[%csl Rd5]",
+		"explanation": "The knight on d7 isn't really pinned: Nxd5 walks into the Elephant Trap. Just develop with e3 or Nf3."
+	},
+	{
+		"id": "tarrasch-fianchetto",
+		"type": "choice",
+		"moves": "1. d4 d5 2. c4 e6 3. Nc3 c5 4. cxd5 exd5 5. Nf3 Nc6 6. g3",
+		"prompt": "Why is the fianchetto so good against the Tarrasch?",
+		"marks": "[%cal Gf1g2,Gg2d5]",
+		"options": [
+			{
+				"text": "The g2-bishop puts long-term pressure on the isolated d5-pawn.",
+				"correct": true,
+				"why": "Yes. d5 can't be defended by a pawn, so pieces must defend it forever."
+			},
+			{
+				"text": "It protects our king from a queenside attack.",
+				"correct": false,
+				"why": "Our king will be on the kingside. Think about d5."
+			},
+			{
+				"text": "It prepares e4 next move.",
+				"correct": false,
+				"why": "e4 isn't the plan. The bishop aims at d5."
+			}
+		],
+		"explanation": "An isolated pawn can only be defended by pieces. The g2-bishop attacks it for the whole game."
+	}
+]

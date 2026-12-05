@@ -16,3 +16,17 @@
 [Summary "Black's ...Nbd7 sets a trap on d5. Don't take the pawn!"]
 
 1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5 Nbd7 {This looks like it hangs d5. It doesn't!} 5. cxd5 {Trade to clarify the centre.} exd5 6. e3 {Don't play Nxd5?? Black answers ...Nxd5! and if Bxd8 then ...Bb4+ wins back the queen with an extra piece. Just develop calmly. [%csl Rd5]} c6 7. Bd3 {Develop the bishop.} Be7 8. Qc2 {Stop ...Bf5 and prepare to castle.} O-O 9. Nge2 {Same structure as the Exchange variation. The minority attack is coming.}
+
+[Title "Tarrasch Defence: 3...c5"]
+[Id "tarrasch"]
+[Summary "Black accepts an isolated pawn for active pieces. Fianchetto and pressure d5."]
+[Kind "alternative"]
+
+1. d4 d5 2. c4 e6 3. Nc3 c5 {The Tarrasch: Black fights for the centre at once, accepting an isolated pawn.} 4. cxd5 {Take on d5 to fix Black's structure.} exd5 5. Nf3 {Develop and put a piece on d4 soon.} Nc6 6. g3 {The fianchetto: the bishop on g2 will stare straight at the d5-pawn. [%cal Gf1g2,Gg2d5]} Nf6 7. Bg2 {The bishop takes up its post.} Be7 8. O-O {Castle.} O-O 9. Bg5 {Pin the knight that defends d5. Next we pile up with Rc1, dxc5 or Nxd4 ideas. The isolated pawn is a long-term target. [%cal Gg5f6] [%csl Rd5]}
+
+[Title "Ragozin: 4...Bb4"]
+[Id "ragozin"]
+[Summary "Black pins the c3-knight. Clarify the centre with cxd5, then pin back with Bg5."]
+[Kind "alternative"]
+
+1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Nf3 {Develop the knight first.} Bb4 {The Ragozin: Black pins our knight, a mix of QGD and Nimzo-Indian ideas.} 5. cxd5 {Clarify the centre so Black can't take on c4 later.} exd5 6. Bg5 {Pin back! Black's knight on f6 is now under pressure too.} Nbd7 7. e3 {Support d4 and open the f1-bishop.} c5 8. Bd3 {Develop toward Black's king. We'll castle next and keep a nice, healthy position. [%cal Gd3h7]}

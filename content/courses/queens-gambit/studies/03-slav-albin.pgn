@@ -1,0 +1,11 @@
+[Title "Lasker's Trap"]
+[Kind "model"]
+[Caption "Why we answer the Albin with Nf3"]
+
+{The Albin Countergambit is a sharp try. Black's pawn on d4 looks harmless, but one natural move by White leads to disaster.}
+1. d4 d5 2. c4 e5 3. dxe5 d4 4. e3 {Natural, but a mistake.} Bb4+ 5. Bd2 dxe3 {Black ignores the bishop!} 6. Bxb4 exf2+ 7. Ke2 fxg1=N+ {The pawn promotes to a knight with check! White's rook on h1 falls next. That's why we always play 4.Nf3.}
+
+[Title "Handling the Albin correctly"]
+
+{Now the right way. We develop calmly and round up the d4-pawn later.}
+1. d4 d5 2. c4 e5 3. dxe5 d4 {Black's pawn cramps us. [%pause "Develop safely, avoiding Lasker's Trap."]} 4. Nf3 {Simple development.} Nc6 5. g3 {Our bishop will go to g2, aiming at the queenside.} Be6 6. Nbd2 Qd7 7. Bg2 {We're a pawn up with a safe position. Next comes O-O, a3 and b4 to attack on the queenside.}

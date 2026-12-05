@@ -9,3 +9,31 @@
 [Summary "2...e5!? is a sharp gambit. Develop with Nf3 and g3; avoid an early e3."]
 
 1. d4 d5 2. c4 e5 {The Albin Countergambit, a sharp gambit. Black gives a pawn for an annoying wedge on d4.} 3. dxe5 {Take the pawn.} d4 {The wedge on d4 cramps our position.} 4. Nf3 {Develop and keep an eye on d4. Don't play 4.e3? Bb4+ 5.Bd2 dxe3! and if 6.Bxb4?? exf2+ 7.Ke2 fxg1=N+! Lasker's famous underpromotion trap. [%cal Gf3d4]} Nc6 5. g3 {Fianchetto: the bishop on g2 will pressure the long diagonal and Black's d4 pawn. [%cal Gf1g2]} Be6 6. Nbd2 {Develop. The knight can go to b3 to win the d4 pawn later.} Qd7 7. Bg2 {White keeps the extra pawn and a comfortable position.}
+
+[Title "Semi-Slav: 4...e6"]
+[Id "semi-slav"]
+[Summary "Black combines ...c6 and ...e6. Build calmly with e3, Qc2 and Bd3, aiming for e4."]
+[Kind "alternative"]
+
+1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 e6 {The Semi-Slav: a very solid setup.} 5. e3 {Support d4 and open the bishop.} Nbd7 6. Qc2 {The queen eyes e4 and h7, preparing an e4 break. [%cal Gc2h7,Ge3e4]} Bd6 7. Bd3 {Develop toward the kingside.} O-O 8. O-O {Castle. Next we aim for e4 to open the centre while our pieces are better placed. [%cal Ge3e4]}
+
+[Title "Slav: Black holds the pawn with ...b5"]
+[Id "slav-b5"]
+[Summary "Black takes on c4 and props it up with ...b5. Undermine with a4 and win it back."]
+[Kind "alternative"]
+
+1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 dxc4 {Black grabs the c4-pawn.} 5. e3 {Prepare Bxc4.} b5 {Black tries to hold on to the extra pawn.} 6. a4 {Hit the b5-pawn, the support of c4. [%cal Ga4b5]} b4 7. Na2 {The knight steps aside, and it can come back via c1 or hit b4 later.} e6 8. Bxc4 {We win the pawn back with a comfortable position and a target on b4.}
+
+[Title "Chigorin Defence: 2...Nc6"]
+[Id "chigorin"]
+[Summary "Black develops the knight in front of the c-pawn. Take on d5 and use the bishop pair."]
+[Kind "alternative"]
+
+1. d4 d5 2. c4 Nc6 {The Chigorin: unusual, active piece play.} 3. Nf3 {Develop and defend d4.} Bg4 {Black pressures d4 and plans ...Bxf3.} 4. cxd5 {Open the position before Black is ready.} Bxf3 5. gxf3 {Recapture with the pawn. Our bishops will love the open lines.} Qxd5 6. e3 {Solid: d4 is protected and the f1-bishop is free.} e5 7. Nc3 {Develop with tempo on the queen.} Bb4 8. Bd2 {Break the pin. We have the bishop pair and a strong centre.}
+
+[Title "Baltic Defence: 2...Bf5"]
+[Id "baltic"]
+[Summary "Black develops the bishop at once. Take on d5, check on a4 and pick up material."]
+[Kind "alternative"]
+
+1. d4 d5 2. c4 Bf5 {The Baltic: Black develops the bishop before ...e6.} 3. cxd5 {Take, and b7 becomes a target.} Bxb1 {Black gives up the bishop to avoid losing a pawn.} 4. Qa4+ {Check! We recover the material with tempo.} c6 5. Rxb1 {Take back the bishop.} Qxd5 6. Nf3 {Develop. We have the bishop pair and a lead in development.}

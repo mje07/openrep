@@ -1,0 +1,20 @@
+[
+	{
+		"id": "qga-win-back",
+		"type": "find-move",
+		"moves": "1. d4 d5 2. c4 dxc4 3. e3 Nf6",
+		"prompt": "Black took on c4. Win the pawn back!",
+		"solution": "Bxc4",
+		"marks": "[%csl Gc4]",
+		"explanation": "4.Bxc4 recovers the pawn and develops the bishop. In the QGA, White usually gets the pawn back comfortably."
+	},
+	{
+		"id": "qga-b5-punish",
+		"type": "find-move",
+		"moves": "1. d4 d5 2. c4 dxc4 3. e3 b5 4. a4 c6 5. axb5 cxb5",
+		"prompt": "Black clung to the pawn. Which move wins material?",
+		"solution": "Qf3",
+		"marks": "[%cal Gf3a8] [%csl Ra8]",
+		"explanation": "6.Qf3 attacks the a8-rook down the long diagonal, and the a-file is open too. Black can't save everything."
+	}
+]
