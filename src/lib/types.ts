@@ -61,6 +61,8 @@ export interface StudySegment {
 	title: string;
 	/** model games: "Morphy – Duke of Brunswick, Paris 1858" */
 	caption: string | null;
+	/** model = a historical game narrated as played (not engine-checked) */
+	kind: 'lesson' | 'model';
 	startFen: string;
 	intro: { text: string; arrows: Arrow[]; circles: Arrow[] } | null;
 	moves: LineMove[];

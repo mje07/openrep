@@ -1,7 +1,10 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import { href } from '#lib/paths';
-	import { courseStats, lineStatus, isDue, nextUp, getLine, type LineStatus } from '#lib/progress/store.svelte';
+	import { courseStats, lineStatus, isDue, getLine, progress, type LineStatus } from '#lib/progress/store.svelte';
+	import { chapterSteps, nextStep, STEP_VERB } from '#lib/progress/flow';
+	import { buildMap } from '#lib/repertoire/map';
+	import CourseMap from '#lib/repertoire/CourseMap.svelte';
 	import ProgressRing from '#lib/ui/ProgressRing.svelte';
 	import VideoEmbed from '#lib/ui/VideoEmbed.svelte';
 	import Icon from '#lib/ui/Icon.svelte';
@@ -13,7 +16,14 @@
 	onMount(() => (mounted = true));
 
 	const stats = $derived(mounted ? courseStats(course.slug) : { total: 0, learned: 0, mastered: 0, due: 0, pct: 0 });
-	const upNext = $derived(mounted ? nextUp(course.slug) : course.chapters[0].variations[0].id);
+	// re-read progress-derived values whenever progress changes (xp changes on every completion)
+	const next = $derived(mounted ? (progress.xp, nextStep(course)) : undefined);
+	const stepsOf = (ch: (typeof course.chapters)[number]) => (mounted ? (progress.xp, chapterSteps(course, ch)) : chapterSteps(course, ch).map((s) => ({ ...s, done: false })));
+	const lineCount = $derived(course.chapters.reduce((n, c) => n + c.variations.length, 0));
+	const quizCount = $derived(course.chapters.reduce((n, c) => n + c.quizzes.length, 0));
+	const studyMinutes = $derived(course.chapters.reduce((n, c) => n + (c.study?.minutes ?? 0), 0));
+	const map = $derived(buildMap(course));
+	let showMap = $state(false);
 	const statusOf = (id: string): LineStatus => (mounted ? lineStatus({ course: course.slug, variation: id }) : 'new');
 	const dueOf = (id: string) => mounted && isDue({ course: course.slug, variation: id });
 	const statusLabel: Record<LineStatus, string> = { new: 'New', learned: 'Learned', learning: 'Learning', mastered: 'Mastered' };
@@ -33,19 +43,28 @@
 		<div class="hero-main">
 			<div class="chips">
 				<span class="chip side-{course.side}">Play as {course.side === 'white' ? 'White' : 'Black'}</span>
-				<span class="chip" style="text-transform:capitalize">{course.level}</span>
+				<span class="chip">Elo {course.elo[0]}–{course.elo[1]}</span>
 				<span class="chip">ECO {course.eco}</span>
 			</div>
 			<h1>{course.title}</h1>
 			<p class="tagline">{course.tagline}</p>
 			<p class="muted desc">{course.description}</p>
+			<ul class="totals" aria-label="Course contents">
+				<li><strong>{lineCount}</strong> lines</li>
+				{#if quizCount}<li><strong>{quizCount}</strong> quizzes</li>{/if}
+				{#if studyMinutes}<li><strong>{studyMinutes}</strong> min of studies</li>{/if}
+				<li><strong>{course.chapters.length}</strong> chapters</li>
+			</ul>
 			<div class="cta">
-				{#if upNext}
-					<a class="btn primary lg" href={href(`/courses/${course.slug}/${upNext}/learn`)}>
+				{#if next}
+					<a class="btn primary lg" href={next.step.href}>
 						<Icon name="play" size={18} />
-						{stats.learned ? 'Continue learning' : 'Start course'}
+						{stats.learned || Object.keys(progress.studies).some((k) => k.startsWith(course.slug + '/')) ? 'Continue' : 'Start course'}: {STEP_VERB[next.step.kind].toLowerCase()}
 					</a>
+				{:else if mounted}
+					<span class="chip accent">Course complete 🎉</span>
 				{/if}
+				<a class="btn lg" href={href(`/spar?course=${course.slug}`)}><Icon name="swords" size={18} /> Spar</a>
 				{#if stats.due > 0}
 					<a class="btn lg" href={href(`/review?course=${course.slug}`)}><Icon name="repeat" size={18} /> Review {stats.due} due</a>
 				{/if}
@@ -81,6 +100,16 @@
 						<span class="chev" class:open={isOpen(ch.id, ci)} aria-hidden="true">▾</span>
 					</button>
 					{#if isOpen(ch.id, ci)}
+						<ol class="flow" aria-label="Chapter steps">
+							{#each stepsOf(ch) as s, si (s.kind)}
+								<li>
+									<a class="step {s.kind}" class:done={s.done} class:next={next?.chapter.id === ch.id && next.step.kind === s.kind} href={s.href}>
+										<span class="step-ico">{#if s.done}<Icon name="check" size={16} />{:else}{si + 1}{/if}</span>
+										<span class="step-txt"><strong>{s.label}</strong><span>{s.detail}</span></span>
+									</a>
+								</li>
+							{/each}
+						</ol>
 						<ul class="lines">
 							{#each ch.variations as v (v.id)}
 								{@const st = statusOf(v.id)}
@@ -92,6 +121,7 @@
 									<a class="line-main" href={href(`/courses/${course.slug}/${v.id}/learn`)}>
 										<strong>{v.title}</strong>
 										<span class="muted small">
+											{#if v.kind === 'trap'}<span class="chip danger">Trap</span>{/if}
 											{v.userMoves} moves
 											{#if lp?.drills}· {lp.drills} drills{/if}
 											{#if dueOf(v.id)}<span class="chip warn">Due</span>{/if}
@@ -110,6 +140,19 @@
 		</section>
 
 		<aside class="side">
+			<section class="card side-card">
+				<button class="map-toggle" aria-expanded={showMap} onclick={() => (showMap = !showMap)}>
+					<h3><Icon name="map" size={18} /> Course map</h3>
+					<span class="chev" class:open={showMap} aria-hidden="true">▾</span>
+				</button>
+				{#if showMap}
+					<div class="map">
+						<CourseMap node={map} root status={statusOf} lineHref={(id) => href(`/courses/${course.slug}/${id}/learn`)} />
+					</div>
+				{:else}
+					<p class="muted tiny">Every line in this course as one move tree, coloured by your progress.</p>
+				{/if}
+			</section>
 			{#if course.videos.length}
 				<section class="card side-card">
 					<h3><Icon name="video" size={18} /> Video lessons</h3>
@@ -373,6 +416,103 @@
 	.side {
 		display: grid;
 		gap: 16px;
+	}
+	.totals {
+		list-style: none;
+		margin: 0;
+		padding: 0;
+		display: flex;
+		flex-wrap: wrap;
+		gap: 6px 18px;
+		color: var(--muted);
+		font-weight: 600;
+	}
+	.totals strong {
+		color: var(--text);
+		font-size: 1.05rem;
+	}
+	.flow {
+		list-style: none;
+		margin: 0;
+		padding: 0 20px 12px;
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(118px, 1fr));
+		gap: 8px;
+	}
+	.step {
+		display: flex;
+		align-items: center;
+		gap: 10px;
+		padding: 10px 12px;
+		border-radius: 14px;
+		border: 1.5px solid var(--border);
+		background: var(--surface);
+		height: 100%;
+		transition:
+			border-color 0.15s,
+			transform 0.15s var(--ease);
+	}
+	.step:hover {
+		border-color: var(--c);
+		transform: translateY(-1px);
+	}
+	.step.next {
+		border-color: var(--c);
+		box-shadow: 0 0 0 3px color-mix(in srgb, var(--c) 18%, transparent);
+	}
+	.step.done {
+		background: var(--accent-soft);
+		border-color: transparent;
+	}
+	.step-ico {
+		display: grid;
+		place-items: center;
+		width: 28px;
+		height: 28px;
+		border-radius: 50%;
+		background: var(--surface-2);
+		font-weight: 800;
+		font-size: 0.85rem;
+		flex: none;
+	}
+	.step.done .step-ico {
+		background: var(--accent);
+		color: #fff;
+	}
+	.step.next .step-ico {
+		background: var(--c);
+		color: #fff;
+	}
+	.step-txt {
+		display: grid;
+		line-height: 1.2;
+	}
+	.step-txt span {
+		font-size: 0.78rem;
+		color: var(--muted);
+		font-weight: 600;
+	}
+	.chip.danger {
+		background: var(--danger-soft);
+		color: var(--danger);
+		font-size: 0.7rem;
+		padding: 1px 7px;
+	}
+	.map-toggle {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		background: none;
+		border: 0;
+		padding: 0;
+		cursor: pointer;
+		color: inherit;
+		width: 100%;
+	}
+	.map {
+		max-height: 520px;
+		overflow: auto;
+		padding-right: 4px;
 	}
 	.side-card {
 		padding: 18px;

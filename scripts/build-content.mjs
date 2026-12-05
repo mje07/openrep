@@ -10,7 +10,7 @@ const SRC = path.join(ROOT, 'content', 'courses');
 const ECO_DIR = path.join(ROOT, 'content', 'eco');
 const OUT = path.join(ROOT, 'src', 'lib', 'generated');
 
-const KINDS = ['main', 'alternative', 'trap', 'mistake'];
+const KINDS = ['main', 'alternative', 'trap', 'mistake', 'model'];
 function kindOf(k, where) {
 	if (!k) return 'main';
 	if (!KINDS.includes(k)) throw new Error(`${where}: unknown Kind "${k}" (use ${KINDS.join('/')})`);
@@ -118,7 +118,7 @@ export function compileStudy(text, side, ecoMap, where, title) {
 		const v = compileVariation(g, side, ecoMap, `${where}#${gi + 1}`);
 		const players = headers.White && headers.Black ? `${headers.White} – ${headers.Black}` : null;
 		const caption = headers.Caption ?? (players ? [players, [headers.Event, headers.Date?.slice(0, 4)].filter(Boolean).join(' ')].filter(Boolean).join(', ') : null);
-		return { title: v.title, caption, startFen: v.startFen, intro: v.intro, moves: v.moves };
+		return { title: v.title, caption, kind: headers.Kind === 'model' ? 'model' : 'lesson', startFen: v.startFen, intro: v.intro, moves: v.moves };
 	});
 	// ~160 words per minute of narration plus a beat per move
 	const w = segments.reduce((n, s) => n + words(s.intro?.text) + s.moves.reduce((k, m) => k + words(m.comment), 0), 0);

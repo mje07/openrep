@@ -73,7 +73,8 @@ for (const summary of index) {
 	for (const ch of course.chapters) {
 		for (const v of ch.variations) items.push({ where: `${course.slug}/${v.id}`, startFen: v.startFen, moves: v.moves, limit: LOSS_CP });
 		for (const [i, seg] of (ch.study?.segments ?? []).entries())
-			items.push({ where: `${course.slug}/study:${ch.id}#${i + 1}`, startFen: seg.startFen, moves: seg.moves, limit: LOSS_CP, study: true });
+			if (seg.kind !== 'model') // historical games are narrated as played, not recommended
+				items.push({ where: `${course.slug}/study:${ch.id}#${i + 1}`, startFen: seg.startFen, moves: seg.moves, limit: LOSS_CP, study: true });
 	}
 	for (const q of course.chapters.flatMap((c) => c.quizzes ?? [])) {
 		if (q.type === 'choice') continue;

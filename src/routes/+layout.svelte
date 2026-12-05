@@ -17,7 +17,7 @@
 		{ path: '/', label: 'Home', icon: 'home' },
 		{ path: '/courses', label: 'Courses', icon: 'book' },
 		{ path: '/review', label: 'Review', icon: 'repeat' },
-		{ path: '/practice', label: 'Practice', icon: 'bot' },
+		{ path: '/spar', label: 'Spar', icon: 'swords' },
 		{ path: '/profile', label: 'Profile', icon: 'user' }
 	];
 
@@ -35,6 +35,7 @@
 	const current = $derived(page.url.pathname);
 	function active(path: string) {
 		const p = href(path);
+		if (path === '/spar' && current.startsWith(href('/practice'))) return true;
 		return path === '/' ? current === p || current === p + '/' : current.startsWith(p);
 	}
 	// stats only on the client (progress lives in localStorage)

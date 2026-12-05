@@ -12,6 +12,25 @@ export interface Settings {
 	dailyGoal: number; // XP
 	autoNext: boolean; // auto-advance to next line after a drill
 	explorer: boolean;
+	/** studies: read the narration aloud (browser speech synthesis) */
+	voice: boolean;
+	/** preferred speechSynthesis voice (voiceURI); empty = best available English voice */
+	voiceURI: string;
+	/** study playback speed */
+	studyRate: number;
+	/** set by onboarding */
+	profile: Profile | null;
+}
+
+export type RatingBand = 'new' | 'u800' | '800-1400' | '1400-1800' | '1800+';
+
+export interface Profile {
+	rating: RatingBand;
+	whiteFirst: 'e4' | 'd4';
+	style: 'solid' | 'sharp';
+	/** course slugs: one White course, one vs 1.e4, one vs 1.d4 */
+	repertoire: string[];
+	createdAt: number;
 }
 
 const KEY = 'openrep:settings';
@@ -23,7 +42,11 @@ const defaults: Settings = {
 	animation: 220,
 	dailyGoal: 60,
 	autoNext: false,
-	explorer: true
+	explorer: true,
+	voice: true,
+	voiceURI: '',
+	studyRate: 1,
+	profile: null
 };
 
 function load(): Settings {

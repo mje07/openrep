@@ -9,14 +9,7 @@
 	import type { Color, Variation } from '#lib/types';
 	import Icon from '#lib/ui/Icon.svelte';
 
-	const LEVELS = [
-		{ skill: 0, time: 80, label: 'Beginner' },
-		{ skill: 3, time: 120, label: 'Casual' },
-		{ skill: 6, time: 200, label: 'Club' },
-		{ skill: 10, time: 300, label: 'Strong club' },
-		{ skill: 15, time: 500, label: 'Expert' },
-		{ skill: 20, time: 900, label: 'Maximum' }
-	];
+	import { LEVELS } from '#lib/engine/levels';
 
 	let startFen = $state(START_FEN);
 	let color: Color = $state('white');
