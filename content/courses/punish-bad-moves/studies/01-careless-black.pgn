@@ -1,0 +1,4 @@
+[Title "The punishing checklist"]
+
+{When your opponent leaves the book, don't panic. Ask three questions after every one of their moves. One: what does their move attack? Two: what did it leave undefended? Three: can I attack something with tempo while I develop? Let's watch the checklist win a queen in five moves.}
+1. e4 e5 2. Nf3 Nf6 {Black counter-attacks e4.} 3. Nxe5 {We take e5.} Nxe4 {Black copies us. Almost half of 1100-rated players do this. Now run the checklist: Black's knight on e4 sits on the same file as Black's king. [%csl Re4,Re8] [%pause "Find the move that attacks the e4-knight and pins it to the king."]} 4. Qe2 {The pin. If the knight moves, our queen gives check.} Nf6 {Black saves the knight, and opens the e-file. [%pause "Now find the discovered check that wins Black's queen."]} 5. Nc6+ {Discovered check from our queen, and the knight attacks d8. Black loses the queen. That's the checklist in action: attack, pin, discover. [%cal Ge2e8,Gc6d8]}

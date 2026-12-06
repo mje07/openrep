@@ -15,6 +15,8 @@ export type LearnerResult =
 export interface SparOptions {
 	/** weight multiplier for opponent mistakes/traps (1 = as often as other replies) */
 	mistakeBoost: number;
+	/** rating band for Maia-weighted replies */
+	band?: string;
 	random?: () => number;
 }
 
@@ -70,7 +72,7 @@ export class SparGame {
 	/** Bot's reply from the book, or undefined when the engine should take over. */
 	botBookMove(fen: string): TreeMove | undefined {
 		if (!this.inBook) return undefined;
-		const m = pickReply(this.tree, fen, { mistakeBoost: this.opts.mistakeBoost, random: this.opts.random });
+		const m = pickReply(this.tree, fen, { mistakeBoost: this.opts.mistakeBoost, band: this.opts.band, random: this.opts.random });
 		if (!m) {
 			this.endBook(true);
 			return undefined;

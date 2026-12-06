@@ -20,6 +20,8 @@ export interface LineMove {
 	opening?: string;
 	/** Intentional error (usually the opponent's), shown as a blunder badge */
 	mistake?: boolean;
+	/** Maia estimate of how often club players play this move, by rating ("1100": 0.24) */
+	humanFreq?: Record<string, number>;
 	/** Studies only: stop before the NEXT move and ask the learner to find it */
 	pause?: string;
 }
@@ -91,6 +93,8 @@ export interface Chapter {
 	index: number;
 	title: string;
 	summary: string;
+	/** whose moves the learner plays in this chapter (mixed courses have both) */
+	side: Color;
 	variations: Variation[];
 	study: Study | null;
 	quizzes: Quiz[];
@@ -115,6 +119,8 @@ export interface CourseMeta {
 	level: 'beginner' | 'intermediate' | 'advanced';
 	/** recommended rating band */
 	elo: [number, number];
+	/** chapters for both colours (side is then just the default) */
+	mixed?: boolean;
 	/** which first move it answers (Black courses) or plays (White courses) */
 	against?: 'e4' | 'd4';
 	style?: 'solid' | 'sharp';

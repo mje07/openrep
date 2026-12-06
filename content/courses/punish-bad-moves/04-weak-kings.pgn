@@ -1,0 +1,23 @@
+[Title "Damiano Defence: 2...f6?"]
+[Id "damiano"]
+[Summary "Black defends e5 with the f-pawn, opening the king's diagonal. Sacrifice on e5 and invade with the queen."]
+[Kind "trap"]
+[Maia "1100=0.052,1500=0.01,1900=0.003"]
+
+1. e4 e5 2. Nf3 f6? {Defending e5 with a pawn sounds logical, but it weakens the e8–h5 diagonal and takes f6 away from the knight. [%cal Rh5e8]} 3. Nxe5 {Sacrifice the knight!} fxe5? {Accepting is a mistake.} 4. Qh5+ {Check down the weakened diagonal.} g6 {Black blocks.} 5. Qxe5+ {Fork: check, and the h8-rook is attacked. [%cal Ge5h8]} Qe7 6. Qxh8 {We win the rook. White is clearly winning.}
+
+[Title "Fool's Mate, reversed"]
+[Id "g5-fool"]
+[Summary "Black pushes the g- and f-pawns and opens the e8–h5 diagonal. Qh5 is mate."]
+[Kind "trap"]
+[Maia "1100=0.006,1500=0.001,1900=0.001"]
+
+1. e4 g5? {A rare but real beginner move. It weakens the king's side.} 2. d4 {Take the centre. Notice the queen's diagonal to h5 is now open. [%cal Gd1h5]} f6?? {Black defends g5, and leaves the king with no cover on the e8–h5 diagonal.} 3. Qh5# {Checkmate in three moves. The fastest possible win with White.}
+
+[Title "The early rook lift: 1...h5 2...Rh6?"]
+[Id "h5-rook"]
+[Summary "Black brings the rook out via h6. Our dark-squared bishop takes it."]
+[Kind "trap"]
+[Maia "1100=0.007,1500=0.002,1900=0.001"]
+
+1. e4 h5? {A wasted pawn move, sometimes played to bring the rook out.} 2. d4 {Take the centre, and open the c1-bishop's diagonal toward h6. [%cal Gc1h6]} Rh6? {The rook comes out onto the bishop's diagonal.} 3. Bxh6 {A free rook. Rooks belong behind pawns early on, not in front of them.}

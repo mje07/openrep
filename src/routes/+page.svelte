@@ -28,7 +28,7 @@
 	$effect(() => {
 		for (const c of repertoire) if (!loaded[c.slug]) loadCourse(c.slug).then((full) => full && (loaded[c.slug] = full));
 	});
-	const roleOf = (c: CourseSummary) => (c.side === 'white' ? 'As White' : c.against === 'd4' ? 'Against 1.d4' : 'Against 1.e4');
+	const roleOf = (c: CourseSummary) => (c.mixed ? 'Skills' : c.side === 'white' ? 'As White' : c.against === 'd4' ? 'Against 1.d4' : 'Against 1.e4');
 	const last = $derived(mounted && progress.last ? { ...progress.last, course: courseSummary(progress.last.course) } : null);
 
 	// Week activity strip

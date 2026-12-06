@@ -23,3 +23,19 @@
 [Kind "trap"]
 
 1. d4 e5? {The Englund Gambit. It's objectively bad, but it hides a famous trap.} 2. dxe5 {Take the pawn.} Nc6 3. Nf3 {Defend e5 and develop.} Qe7 {Black attacks e5 a second time and prepares ...Qb4+.} 4. Bf4 {Protect e5 with the bishop: our London bishop to the rescue.} Qb4+ {The trap: check and attack on b2.} 5. Bd2 {Block the check.} Qxb2 {Black grabs the pawn.} 6. Nc3 {Not 6.Bc3??, when ...Bb4 wins. Nc3 defends everything. [%cal Gc3b5]} Bb4 7. Rb1 {Kick the queen.} Qa3 8. Nd5 {The knight jumps in, hitting b4 and c7. Material is level, but Black's queen is stranded on a3 and Nxc7+ or Nxb4 is coming. [%cal Gd5c7,Gd5b4]}
+
+[Title "Off-book: 5...Na6? after ...Qxb2"]
+[Id "off-qxb2-na6"]
+[Summary "Black's queen took b2 and now Black defends c7 with ...Na6. Take the knight and keep hunting."]
+[Kind "trap"]
+[Maia "1100=0.174,1500=0.516,1900=0.363"]
+
+1. d4 d5 2. Bf4 c5 3. e3 Qb6 4. Nc3 Qxb2? 5. Nxd5 Na6? {[%maia] Black covers c7, which is what half of 1500-rated players do. But the knight on a6 is loose.} 6. Bxa6 {Take it. The b7-pawn recaptures, but then Black's queenside is wrecked.} cxd4 7. Rb1 {Chase the queen.} Qxa2 8. Bb5+ {Check, and Nc7+ is coming. Black's position is collapsing.}
+
+[Title "Off-book: 8...b6? defending b7"]
+[Id "off-cxd4-b6"]
+[Summary "Black defends b7 with ...b6, weakening the c6-knight's support. Pin it and pile on."]
+[Kind "trap"]
+[Maia "1100=0.182,1500=0.282,1900=0.081"]
+
+1. d4 d5 2. Bf4 Nf6 3. e3 c5 4. c3 Nc6 5. Nd2 cxd4 6. exd4 Bf5 7. Ngf3 e6 8. Qb3 b6? {It protects b7, but now the c6-knight can't be defended by a pawn.} 9. Bb5 {Pin the knight. [%cal Gb5c6]} Rc8 10. Ne5 {Attack c6 a second time.} Qd6 11. Bxc6+ {Win the knight: c6 falls with check. We are a piece up.}

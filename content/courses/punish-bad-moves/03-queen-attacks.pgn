@@ -1,0 +1,29 @@
+[Title "Stopping Scholar's Mate"]
+[Id "scholar-basic"]
+[Summary "White aims the queen and bishop at f7. Block with ...g6, then develop with tempo."]
+
+1. e4 e5 {Take our share of the centre.} 2. Bc4 Nc6 {Develop and defend e5.} 3. Qh5 {Scholar's Mate is threatened: Qxf7#! [%cal Gh5f7,Gc4f7] [%csl Rf7]} g6 {Block the queen's path to f7, and attack the queen at the same time.} 4. Qf3 {The queen comes back to aim at f7 again.} Nf6 {Block once more, with a developing move. f7 is safe. [%cal Gf6f7]} 5. Ne2 Bg7 {Develop. White's queen is out early and will be chased around. We are already very comfortable.}
+
+[Title "Punishing the queen on f3: ...Nd4"]
+[Id "scholar-qh5"]
+[Summary "White's queen sits on f3 and White pushes g4. Jump into d4, hitting the queen and c2."]
+[Kind "trap"]
+[Maia "1100=0.042,1500=0.013,1900=0.003"]
+
+1. e4 e5 {Take our share of the centre.} 2. Qh5 Nc6 {Defend e5 first.} 3. Bc4 g6 {Block the mate threat on f7.} 4. Qf3 Nf6 {Block again with a developing move.} 5. g4? {White tries a pawn attack on our knight, but leaves the queen and c2 exposed.} Nd4 {Hit the queen and threaten ...Nxc2+ forking king and rook. [%cal Gd4f3,Gd4c2]} 6. Qd1 {The queen has to go home.} d5 {Strike in the centre, hitting the c4-bishop.} 7. exd5 Bxg4 {Win the pawn back with tempo on the queen. White's position is a mess.}
+
+[Title "Qf3 and g4: the knight hunt"]
+[Id "scholar-qf3"]
+[Summary "White's queen on f3 and a g4 push. Develop, then use the d4-square to hit the queen."]
+[Kind "trap"]
+[Maia "1100=0.09,1500=0.023,1900=0.007"]
+
+1. e4 e5 {Take our share of the centre.} 2. Bc4 Bc5 {Develop and aim at f2.} 3. Qf3 {Threatening Qxf7#.} Nf6 {Block it with a developing move.} 4. g4? {White chases our knight, but neglects development.} Nc6 {Keep developing and eye d4.} 5. g5 Nd4 {The knight jumps forward with tempo on the queen. [%cal Gd4f3]} 6. Qd3 d5 {Strike in the centre. Our pieces are all active, and White's are scattered.}
+
+[Title "The early Ng5: just take it"]
+[Id "early-ng5"]
+[Summary "White jumps to g5 to attack f7, forgetting our queen guards g5. Capture the knight."]
+[Kind "trap"]
+[Maia "1100=0.068,1500=0.01,1900=0.001"]
+
+1. e4 e5 {Take our share of the centre.} 2. Nf3 Nc6 {Defend e5.} 3. Bc4 Bc5 {Develop actively.} 4. Ng5? {White attacks f7 twice. But look at the diagonal from d8 to g5. [%cal Gd8g5]} Qxg5 {The queen simply takes the knight.} 5. O-O Qg6 {The queen steps back, keeping an eye on g2 and e4. We are a piece up.}

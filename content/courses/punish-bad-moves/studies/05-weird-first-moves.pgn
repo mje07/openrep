@@ -1,0 +1,4 @@
+[Title "Just take the centre"]
+
+{Weird first moves like 1.a4 or 1.h4 aren't scary. They waste time. Answer them by taking the centre, and watch for pieces that come out onto your diagonals.}
+1. a4 e5 {Take the centre. This also opens our bishop's diagonal, all the way to a3. [%cal Gf8a3]} 2. Ra3 {White tries to bring the rook into play. [%pause "The rook stepped onto one of our diagonals. Take it!"]} Bxa3 {Free rook. Rooks belong behind pawns early in the game, not in front of them.} 3. Nxa3 d5 {More centre. We are a full exchange up.}

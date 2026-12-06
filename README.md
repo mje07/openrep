@@ -15,6 +15,7 @@
 | 🧩 **Quizzes** | Find-the-move, punish-the-blunder and multiple-choice concept questions for every chapter, each with its own spaced-repetition card. Quiz Shuffle mixes them up. |
 | 🥊 **Spar** | A bot plays the opponent side of your repertoire, weighted toward the traps your course prepares you for. Leave the book and it shows you what the course plays; when theory runs out, Stockfish takes over. |
 | 🧭 **Onboarding** | Three questions (rating, 1.e4 or 1.d4, solid or sharp) build a complete repertoire, shown on the home screen with the next step for each course. |
+| 🎯 **Punish It!** | A course on punishing bad opening moves, with both colours. Built from the moves club players really play: Maia (a neural network trained to play like 1100–1900 rated humans) found the common moves, Stockfish found which are mistakes. Lines show how often players make each mistake, and Spar picks them at realistic rates. Every other course also has "Off-book" lines mined the same way. |
 | ✅ **Engine-checked** | Every learner move in every line, quiz and study is verified with Stockfish at depth 18 (see Writing courses). |
 | 🤖 **Practice** | Play any line's final position against Stockfish 19 (WASM, runs locally) at six strength levels, with an optional evaluation bar. |
 | 📊 **Explorer** | Masters and club-level statistics from the Lichess opening explorer for the current position. |
@@ -82,6 +83,16 @@ Each course is a folder in `content/courses/<slug>/` with a `course.json` and on
 - Quizzes live in `content/courses/<slug>/quizzes/<chapter>.json` (types `find-move`, `punish`, `choice`; positions given as `moves` or `fen`; `accept`, `wrong` and `marks` optional). Every move is validated.
 - Studies are PGN files in `studies/`: each game is a segment, comments are the narration, `[%pause "question"]` stops playback until the learner finds the next move, and `[Kind "model"]` marks a historical game.
 - Mark opponent errors with `?`/`??` (or `[%mistake]`) and give lines a `[Kind "main|alternative|trap"]`.
+
+### Mining human mistakes (Maia)
+
+```bash
+node scripts/setup-maia.mjs                # one-time: downloads Lc0 + Maia-1 weights into ./tools (gitignored, never shipped)
+node scripts/mine-maia.mjs italian opening  # Maia 1100/1500/1900 + Stockfish -> content/mined/REPORT*.md
+node scripts/maia-freq.mjs drafts.txt       # [Maia "..."] header for the move tagged ? in each draft line
+```
+
+A line's `[Maia "1100=0.24,1500=0.15,1900=0.06"]` header attaches to its first opponent mistake (or the move whose comment has `[%maia]`). Chapters can set `"side"` in course.json, so one course can teach both colours.
 
 ### Engine QA
 

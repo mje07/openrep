@@ -16,3 +16,11 @@
 [Summary "A passive reply. Develop and enjoy the open f-file."]
 
 1. e4 e5 2. Nc3 Nf6 3. f4 d6 {Black holds e5 passively.} 4. Nf3 {Develop and add pressure on e5.} Nc6 5. Bb5 {Pin the knight that defends e5. [%cal Gb5e8]} Bd7 6. d3 {Solid. We'll castle and open the f-file with fxe5 at the right moment.} exf4 7. Bxf4 {Our bishop is active on f4. Next we castle and use the half-open f-file. [%cal Gf4d6]}
+
+[Title "Off-book: 4...dxe4?"]
+[Id "off-gambit-dxe4"]
+[Summary "In the Vienna Gambit, Black takes e4 with the pawn instead of the knight. exf6 wins a piece."]
+[Kind "trap"]
+[Maia "1100=0.197,1500=0.141,1900=0.056"]
+
+1. e4 e5 2. Nc3 Nf6 3. f4 d5 4. fxe5 dxe4? {Black's f6-knight is attacked by our e5-pawn, and taking with the pawn doesn't save it.} 5. exf6 {Take the knight.} Qxf6 6. Qe2 {Attack e4 and develop.} Nc6 7. Nxe4 {Win the pawn back. We are a full piece up.}

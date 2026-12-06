@@ -16,3 +16,11 @@
 [Summary "White pushes g4 early. Develop ...Be6 and use the f-file."]
 
 1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be3 Bg7 7. f3 O-O 8. Qd2 Nc6 9. g4 {White starts the pawn storm immediately.} Be6 {Challenge the d4 knight.} 10. Nxe6 fxe6 {Our rook gets the half-open f-file and the e6 pawn controls d5. [%cal Gf8f3]} 11. O-O-O Ne5 {The knight eyes f3 and c4. Black has excellent central control.}
+
+[Title "Off-book: 9.Bh6? too early"]
+[Id "off-yug-bh6"]
+[Summary "White trades dark bishops before castling, leaving d4 loose. Take it after the trade."]
+[Kind "trap"]
+[Maia "1100=0.14,1500=0.107,1900=0.011"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be3 Bg7 7. f3 O-O 8. Qd2 Nc6 9. Bh6? {White rushes to trade our Dragon bishop, but the e3-bishop was guarding d4.} Bxh6 {Trade first.} 10. Qxh6 Nxd4 {The d4-knight falls. [%csl Rd4]} 11. O-O-O Ne6 {The knight retreats and defends g7. We are a piece up.}

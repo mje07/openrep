@@ -9,6 +9,8 @@ export interface TreeMove {
 	fen: string;
 	comment?: string;
 	mistake: boolean;
+	/** Maia estimate of how often club players play it, by rating band */
+	humanFreq?: Record<string, number>;
 	/** strongest kind among the lines through this move (main > alternative > trap > mistake) */
 	kind: LineKind;
 	/** lines that play this move from this position */
@@ -31,14 +33,20 @@ export const epd = (fen: string) => fen.split(' ').slice(0, 4).join(' ');
 
 const RANK: Record<LineKind, number> = { main: 0, alternative: 1, trap: 2, mistake: 3 };
 
-export function buildTree(courses: Course[]): RepTree {
+/**
+ * Merge courses into one repertoire for `side`. Chapters for the other colour (in mixed courses) are skipped;
+ * without `side`, all courses must be single-colour and agree.
+ */
+export function buildTree(courses: Course[], side?: Color): RepTree {
 	if (!courses.length) throw new Error('buildTree needs at least one course');
-	const side = courses[0].side;
+	const explicit = side !== undefined;
+	side ??= courses[0].side;
 	const nodes = new Map<string, TreeNode>();
 	const lines: RepTree['lines'] = [];
 	for (const course of courses) {
-		if (course.side !== side) throw new Error(`Cannot merge a ${course.side} course into a ${side} repertoire`);
+		if (!explicit && (course.side !== side || course.mixed)) throw new Error(`Cannot merge a ${course.mixed ? 'mixed' : course.side} course into a ${side} repertoire`);
 		for (const ch of course.chapters) {
+			if ((ch.side ?? course.side) !== side) continue;
 			for (const v of ch.variations) {
 				const ref = { course: course.slug, variation: v.id };
 				lines.push({ ref, title: v.title, startFen: v.startFen, moves: v.moves });
@@ -53,6 +61,7 @@ export function buildTree(courses: Course[]): RepTree {
 						node.moves.push(tm);
 					}
 					tm.comment ??= m.comment;
+					tm.humanFreq ??= m.humanFreq;
 					if (m.mistake) tm.mistake = true;
 					if (RANK[v.kind ?? 'main'] < RANK[tm.kind]) tm.kind = v.kind ?? 'main';
 					tm.lines.push(ref);
@@ -61,7 +70,7 @@ export function buildTree(courses: Course[]): RepTree {
 			}
 		}
 	}
-	return { side, nodes, lines };
+	return { side: side as Color, nodes, lines };
 }
 
 export function nodeAt(tree: RepTree, fen: string): TreeNode | undefined {
@@ -83,6 +92,8 @@ export interface PickOptions {
 	mistakeBoost?: number;
 	/** club popularity per uci (0–1) for this position, when known */
 	popularity?: Record<string, number>;
+	/** rating band ("1100", "1500", "1900") used to weight replies by how often humans play them */
+	band?: string;
 	random?: () => number;
 }
 
@@ -92,7 +103,9 @@ export function pickReply(tree: RepTree, fen: string, opts: PickOptions = {}): T
 	if (!replies.length) return undefined;
 	const boost = opts.mistakeBoost ?? 1;
 	const weights = replies.map((r) => {
-		const base = opts.popularity?.[r.uci] ?? r.lines.length;
+		// moves real players often make get chosen more (Maia estimate, e.g. 0.24 -> x2.2)
+		const human = opts.band && r.humanFreq?.[opts.band] !== undefined ? 1 + 5 * r.humanFreq[opts.band] : 1;
+		const base = (opts.popularity?.[r.uci] ?? r.lines.length) * human;
 		return Math.max(0.05, base) * (r.mistake || r.kind === 'trap' || r.kind === 'mistake' ? boost : 1);
 	});
 	const total = weights.reduce((a, b) => a + b, 0);

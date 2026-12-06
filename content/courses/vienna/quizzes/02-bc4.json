@@ -19,5 +19,14 @@
 		"solution": "Qf3",
 		"marks": "[%cal Gf3f7]",
 		"explanation": "7.Qf3 threatens Qxf7# again. After 7...f5 8.Qd5 Black has to give up the exchange."
+	},
+	{
+		"id": "off-qxe5",
+		"type": "find-move",
+		"moves": "1. e4 e5 2. Nc3 Nf6 3. Bc4 Nxe4 4. Qh5 g6",
+		"prompt": "Black blocked the mate threat. What did that leave behind?",
+		"solution": "Qxe5+",
+		"marks": "[%csl Re5]",
+		"explanation": "5.Qxe5+ takes the undefended pawn with check and hits the e4-knight and h8-rook."
 	}
 ]

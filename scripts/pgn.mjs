@@ -38,7 +38,12 @@ export function parseComment(raw) {
 	let mistake = false;
 	let pause = null;
 	let theory = false;
+	let maia = false;
 	const text = raw
+		.replace(/\[%maia\]/g, () => {
+			maia = true;
+			return '';
+		})
 		.replace(/\[%theory\]/g, () => {
 			theory = true;
 			return '';
@@ -69,7 +74,7 @@ export function parseComment(raw) {
 		})
 		.replace(/\s+/g, ' ')
 		.trim();
-	return { text, arrows, circles, mistake, pause, theory };
+	return { text, arrows, circles, mistake, pause, theory, maia };
 }
 
 /** Parse a single game into headers + token list. */

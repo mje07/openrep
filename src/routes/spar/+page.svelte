@@ -27,13 +27,21 @@
 	let choice = $state(''); // course slug or "rep:white" / "rep:black"
 	let level = $state(2);
 	let blunders = $state(1);
+	let sparSide: Color = $state('white');
+	const chosenMixed = $derived(!choice.startsWith('rep:') && !!courseSummary(choice)?.mixed);
+	// the punish course is all about blunders: default to seeing lots of them
+	$effect(() => {
+		if (chosenMixed) blunders = 2;
+	});
+	/** Maia band closest to the player's rating, for realistic reply frequencies */
+	const ratingBand = () => ({ new: '1100', u800: '1100', '800-1400': '1100', '1400-1800': '1500', '1800+': '1900' })[settings.profile?.rating ?? '800-1400'];
 	let phase = $state<'setup' | 'play' | 'done'>('setup');
 	let loading = $state(false);
 
 	const repChoices = $derived.by(() => {
 		const rep = settings.profile?.repertoire ?? [];
 		return (['white', 'black'] as Color[])
-			.map((side) => ({ side, slugs: rep.filter((s) => courseSummary(s)?.side === side) }))
+			.map((side) => ({ side, slugs: rep.filter((s) => courseSummary(s)?.side === side && !courseSummary(s)?.mixed) }))
 			.filter((r) => r.slugs.length > 1);
 	});
 
@@ -109,9 +117,9 @@
 		const slugs = choice.startsWith('rep:') ? (repChoices.find((r) => `rep:${r.side}` === choice)?.slugs ?? []) : [choice];
 		const loaded = (await Promise.all(slugs.map((s) => loadCourse(s)))).filter(Boolean) as Course[];
 		titles = new Map(loaded.flatMap((c) => c.chapters.flatMap((ch) => ch.variations.map((v) => [`${c.slug}/${v.id}`, v.title] as const))));
-		tree = buildTree(loaded);
+		tree = buildTree(loaded, chosenMixed ? sparSide : undefined);
 		color = tree.side;
-		game = new SparGame(tree, { mistakeBoost: BLUNDERS[blunders].boost });
+		game = new SparGame(tree, { mistakeBoost: BLUNDERS[blunders].boost, band: ratingBand() });
 		history = [];
 		deviation = undefined;
 		banner = { kind: 'info', text: color === 'white' ? 'You have White. Play your first move!' : 'You have Black. The bot moves first.' };
@@ -269,10 +277,19 @@
 						<option value={`rep:${r.side}`}>My {r.side === 'white' ? 'White' : 'Black'} repertoire ({r.slugs.map((s) => courseSummary(s)?.title).join(' + ')})</option>
 					{/each}
 					{#each courses as c (c.slug)}
-						<option value={c.slug}>{c.title} (as {c.side === 'white' ? 'White' : 'Black'})</option>
+						<option value={c.slug}>{c.title} ({c.mixed ? 'both colours' : `as ${c.side === 'white' ? 'White' : 'Black'}`})</option>
 					{/each}
 				</select>
 			</label>
+			{#if chosenMixed}
+				<div class="field">
+					<span>Your colour</span>
+					<div class="seg" role="radiogroup" aria-label="Your colour">
+						<button role="radio" aria-checked={sparSide === 'white'} class:on={sparSide === 'white'} onclick={() => (sparSide = 'white')}>White</button>
+						<button role="radio" aria-checked={sparSide === 'black'} class:on={sparSide === 'black'} onclick={() => (sparSide = 'black')}>Black</button>
+					</div>
+				</div>
+			{/if}
 			<div class="field">
 				<span>Opponent blunders</span>
 				<div class="seg" role="radiogroup" aria-label="Opponent blunders">

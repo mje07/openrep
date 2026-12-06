@@ -36,3 +36,11 @@
 [Kind "alternative"]
 
 1. e4 c6 2. Bc4 {Unusual. White hopes to set up Qh5 and Qxf7.} d5 {Hit the bishop at once.} 3. Bb3 dxe4 {Grab the pawn. Now White's queen sortie comes.} 4. Qh5 {Threatening Qxf7+. [%cal Gh5f7] [%csl Rf7]} g6 {Block the queen's line to f7. Simple and strong.} 5. Qe2 Nf6 {Develop and defend e4.} 6. Nc3 Bf5 {Another defender for e4, and our bishop is active.} 7. f3 exf3 {Take, so White can't play fxe4.} 8. Nxf3 Bg7 {Complete development. We are a pawn up with a great position.}
+
+[Title "Off-book: Hillbilly 7.d3?"]
+[Id "off-hillbilly-d3"]
+[Summary "White opens the d-file too early. Take twice and trade queens a pawn up."]
+[Kind "trap"]
+[Maia "1100=0.257,1500=0.127,1900=0.079"]
+
+1. e4 c6 2. Bc4 d5 3. Bb3 dxe4 4. Qh5 g6 5. Qe2 Nf6 6. Nc3 Bf5 7. d3? {White tries to open lines, but our e4-pawn simply takes, and the d-file opens for our queen.} exd3 {Take.} 8. cxd3 Qxd3 {And take again. The d3-pawn was only defended by the queen.} 9. Qxd3 Bxd3 {We are two pawns up in the endgame.}

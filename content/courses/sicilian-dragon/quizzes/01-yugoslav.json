@@ -41,5 +41,14 @@
 			}
 		],
 		"explanation": "With opposite-side castling, both sides throw pawns and pieces at the enemy king. Count tempi: the faster attack usually wins."
+	},
+	{
+		"id": "off-bh6",
+		"type": "punish",
+		"moves": "1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be3 Bg7 7. f3 O-O 8. Qd2 Nc6 9. Bh6",
+		"prompt": "White rushed Bh6. Trade, then find what's loose.",
+		"solution": "9... Bxh6 10. Qxh6 Nxd4",
+		"marks": "[%csl Rd4]",
+		"explanation": "Once the e3-bishop leaves, nothing protects d4 a second time. After the trade, ...Nxd4 wins a piece."
 	}
 ]

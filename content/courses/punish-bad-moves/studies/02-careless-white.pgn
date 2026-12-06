@@ -1,0 +1,9 @@
+[Title "When they forget to recapture"]
+
+{The most common mistake at club level isn't a fancy blunder. It's forgetting to take back. Maia says almost half of 1100-rated players make this exact error.}
+1. e4 e6 2. Nc3 Bb4 3. d3 Bxc3+ {We take the knight with check. [%theory]} 4. Bd2 {White blocks the check instead of recapturing with the pawn. But our bishop is still alive on c3. [%pause "Which pawn can the bishop grab, attacking the rook too?"]} Bxb2 {Grab the pawn and hit the rook on a1. [%cal Gb2a1]} 5. Rb1 Bf6 {Safe. We are a piece and a pawn up.}
+
+[Title "The long diagonal"]
+
+{Fianchettos have one big danger: until the bishop arrives on g2, the rook in the corner is exposed on the long diagonal.}
+1. c4 Nf6 2. g3 d5 3. cxd5 Qxd5 {Our queen recaptures on d5. Trace the diagonal: e4, f3, g2, h1. [%cal Gd5h1]} 4. Nc3 {White attacks our queen and forgets the corner. [%pause "Where can the queen go with a capture?"]} Qxh1 {The rook falls.} 5. d4 Qxg1 {Grab the knight too, before White can trap the queen.}

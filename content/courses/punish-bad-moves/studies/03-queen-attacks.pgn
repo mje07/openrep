@@ -1,0 +1,4 @@
+[Title "Stopping Scholar's Mate"]
+
+{Scholar's Mate is the first trick most players learn: queen and bishop gang up on f7. It loses games at every level below 1000. Here's the calm, complete defence.}
+1. e4 e5 2. Bc4 Nc6 3. Qh5 {Mate on f7 is threatened. [%cal Gh5f7,Gc4f7] [%pause "Block the queen's path to f7 and attack the queen at the same time."]} g6 {Block with tempo.} 4. Qf3 {The queen comes back for another try. [%pause "Defend f7 again with a developing move."]} Nf6 {The knight blocks and develops. f7 is safe for good.} 5. Ne2 Bg7 {We develop, and White's early queen will get chased around. Early queen attacks waste time: punish them by developing with tempo.}

@@ -30,7 +30,7 @@ try {
 	step = 'result';
 	await page.waitForSelector('.pick');
 	const titles = await page.locator('.pick h2').allInnerTexts();
-	check(titles.join(',') === 'Italian Game,Caro-Kann Defence,King’s Indian Defence' || titles.length === 3, `recommends three courses (${titles.join(', ')})`);
+	check(titles.length === 4 && titles.includes('Punish It!'), `recommends a repertoire plus Punish It! (${titles.join(', ')})`);
 	await page.locator('.pick').first().locator('select').selectOption('vienna');
 	check((await page.locator('.pick h2').first().innerText()).includes('Vienna'), 'a pick can be swapped');
 	if (shots) await page.screenshot({ path: `${shots}/welcome-${W}.png`, fullPage: true });
@@ -38,7 +38,7 @@ try {
 	step = 'dashboard';
 	await page.waitForSelector('.rep-card');
 	await page.waitForTimeout(800);
-	check((await page.locator('.rep-card').count()) === 3, 'home shows three repertoire cards');
+	check((await page.locator('.rep-card').count()) === 4, 'home shows four repertoire cards');
 	const firstAction = await page.locator('.rep-card .rep-actions .btn.primary').first().innerText();
 	check(/Watch the study|Learn the lines/.test(firstAction), `next step shown (${firstAction.trim()})`);
 	const settings = await page.evaluate(() => JSON.parse(localStorage.getItem('openrep:settings')));

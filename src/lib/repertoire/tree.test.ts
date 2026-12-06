@@ -62,3 +62,40 @@ describe('repertoire tree', () => {
 		expect(() => buildTree([italian, black])).toThrow();
 	});
 });
+
+describe('mixed courses and human frequencies', () => {
+	const blackLine = line('vs-e4', [e4, mv('e5', 'e7e5', 'black', AFTER_E5)]);
+	const mixed = {
+		slug: 'punish',
+		side: 'white',
+		mixed: true,
+		chapters: [
+			{ id: 'w', index: 1, title: 'w', summary: '', side: 'white', variations: [line('w1', [e4, mv('c5', 'c7c5', 'black', AFTER_C5, { mistake: true, humanFreq: { '1100': 0.3 } }), mv('Nf3', 'g1f3', 'white', AFTER_NF3_C5)])], study: null, quizzes: [] },
+			{ id: 'b', index: 2, title: 'b', summary: '', side: 'black', variations: [blackLine], study: null, quizzes: [] }
+		]
+	} as unknown as Course;
+
+	it('keeps only the chapters for the requested side', () => {
+		const w = buildTree([mixed], 'white');
+		expect(w.lines.map((l) => l.ref.variation)).toEqual(['w1']);
+		const b = buildTree([mixed], 'black');
+		expect(b.side).toBe('black');
+		expect(b.lines.map((l) => l.ref.variation)).toEqual(['vs-e4']);
+		expect(bookMoves(b, AFTER_E4).map((m) => m.san)).toEqual(['e5']);
+	});
+
+	it('refuses a mixed course without an explicit side', () => {
+		expect(() => buildTree([mixed])).toThrow();
+	});
+
+	it('weights replies by Maia frequency for the rating band', () => {
+		const t = buildTree([italian, mixed], 'white');
+		const c5 = opponentReplies(t, AFTER_E4).find((m) => m.san === 'c5')!;
+		expect(c5.humanFreq).toEqual({ '1100': 0.3 });
+		// e5 has 1 line, c5 has 2 lines x (1 + 5*0.3) = 5 -> with random 0.3 of total 6, c5 is picked
+		let picks = 0;
+		for (let i = 0; i < 100; i++) if (pickReply(t, AFTER_E4, { band: '1100', random: () => i / 100 })?.san === 'c5') picks++;
+		const plain = Array.from({ length: 100 }, (_, i) => pickReply(t, AFTER_E4, { random: () => i / 100 })?.san).filter((s) => s === 'c5').length;
+		expect(picks).toBeGreaterThan(plain);
+	});
+});

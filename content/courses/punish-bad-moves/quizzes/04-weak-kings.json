@@ -1,0 +1,54 @@
+[
+	{
+		"id": "damiano-sac",
+		"type": "punish",
+		"moves": "1. e4 e5 2. Nf3 f6 3. Nxe5 fxe5",
+		"prompt": "Black took our knight. Use the open diagonal!",
+		"solution": "4. Qh5+ g6 5. Qxe5+ Qe7 6. Qxh8",
+		"marks": "[%cal Gh5e8,Ge5h8]",
+		"explanation": "Qh5+ and Qxe5+ forks the king and the h8-rook. We win far more than the knight back."
+	},
+	{
+		"id": "reverse-fools",
+		"type": "find-move",
+		"moves": "1. e4 g5 2. d4 f6",
+		"prompt": "Black pushed two pawns in front of the king. Finish it!",
+		"solution": "Qh5#",
+		"marks": "[%cal Gd1h5]",
+		"explanation": "3.Qh5# is checkmate: the e8–h5 diagonal is completely open."
+	},
+	{
+		"id": "rook-h6",
+		"type": "find-move",
+		"moves": "1. e4 h5 2. d4 Rh6",
+		"prompt": "Black's rook came out early. Can you take it?",
+		"solution": "Bxh6",
+		"marks": "[%cal Gc1h6]",
+		"explanation": "The c1-bishop sees h6 now that d4 has opened its diagonal. Free rook."
+	},
+	{
+		"id": "why-f6-bad",
+		"type": "choice",
+		"moves": "1. e4 e5 2. Nf3 f6",
+		"prompt": "Why is 2...f6 a mistake?",
+		"marks": "[%cal Rh5e8]",
+		"options": [
+			{
+				"text": "It opens the e8–h5 diagonal and takes f6 from the knight.",
+				"correct": true,
+				"why": "Exactly. That is why Nxe5 followed by Qh5+ works."
+			},
+			{
+				"text": "It hangs the e5-pawn immediately.",
+				"correct": false,
+				"why": "e5 is defended, but taking it anyway works because of Qh5+."
+			},
+			{
+				"text": "It blocks the queen.",
+				"correct": false,
+				"why": "The queen isn't the problem. The king's diagonal is."
+			}
+		],
+		"explanation": "Pawn moves in front of your king create holes. Here the e8–h5 diagonal opens straight to Black's king."
+	}
+]

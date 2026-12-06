@@ -19,3 +19,11 @@
 [Kind "alternative"]
 
 1. e4 d5 2. d4 {The Blackmar-Diemer Gambit: White gives up e4 for fast development.} dxe4 {Accept.} 3. Nc3 Nf6 {Defend the e4-pawn.} 4. f3 exf3 {Take again, rather than let White open the f-file on our terms.} 5. Nxf3 Bf5 {Develop the bishop actively before ...e6.} 6. Bc4 e6 {Solid. f7 is covered and the bishop on f8 can come out.} 7. O-O c6 {Cover d5 and b5 so White's pieces have fewer targets.} 8. Ne5 Bg6 {Step out of the way of a knight jump to g6 or d7 and keep the bishop on its diagonal.} 9. Nxg6 hxg6 {Recapture toward the centre and open the h-file for our rook.} 10. g3 Nbd7 {Develop. We are a pawn up with a rock-solid position: the gambit has failed.}
+
+[Title "Off-book: 8.Ng5? instead of Ne5"]
+[Id "off-ng5"]
+[Summary "White's knight jumps to g5, where our queen on a5 can't see it, but the knight is still loose."]
+[Kind "trap"]
+[Maia "1100=0.115,1500=0.03,1900=0.002"]
+
+1. e4 d5 2. exd5 Qxd5 3. Nc3 Qa5 4. Bc4 Nf6 5. Nf3 Bg4 6. h3 Bh5 7. g4 Bg6 8. Ng5? {The knight eyes f7, but it is undefended on g5.} Qxg5 {Our queen takes it along the fifth rank.} 9. d4 {White hits the queen with tempo.} Qa5 {Back to a5, safely.} 10. Bd2 Qb6 {The queen is safe again. We are a full piece up.}

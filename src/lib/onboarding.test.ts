@@ -10,14 +10,15 @@ describe('onboarding recommendation', () => {
 			for (const whiteFirst of ['e4', 'd4'] as const)
 				for (const style of ['solid', 'sharp'] as const) {
 					const { picks, dailyGoal } = recommend({ rating, whiteFirst, style });
-					expect(picks.map((p) => p.role)).toEqual(['white', 'vs-e4', 'vs-d4']);
+					const roles = ['white', 'vs-e4', 'vs-d4', ...(rating === '1400-1800' || rating === '1800+' ? [] : ['skills'])];
+					expect(picks.map((p) => p.role)).toEqual(roles);
 					for (const p of picks) expect(slugs).toContain(p.slug);
 					expect(dailyGoal).toBeGreaterThan(0);
 				}
 	});
 
 	it('matches the answers', () => {
-		expect(recommend({ rating: 'u800', whiteFirst: 'e4', style: 'solid' }).picks.map((p) => p.slug)).toEqual(['italian', 'caro-kann', 'kings-indian']);
+		expect(recommend({ rating: 'u800', whiteFirst: 'e4', style: 'solid' }).picks.map((p) => p.slug)).toEqual(['italian', 'caro-kann', 'kings-indian', 'punish-bad-moves']);
 		expect(recommend({ rating: '1800+', whiteFirst: 'd4', style: 'sharp' }).picks.map((p) => p.slug)).toEqual(['queens-gambit', 'sicilian-dragon', 'kings-indian']);
 		expect(recommend({ rating: '800-1400', whiteFirst: 'e4', style: 'sharp' }).picks[1].slug).toBe('scandinavian');
 	});

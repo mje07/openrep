@@ -1,0 +1,23 @@
+{
+	"title": "Punish It!",
+	"side": "white",
+	"level": "beginner",
+	"elo": [0, 1500],
+	"eco": "Mixed",
+	"order": 9,
+	"accent": "#e0563b",
+	"tagline": "Your opponent left the book. Here's how to make them pay.",
+	"description": "Club players rarely play the main lines. They hang pawns, forget to recapture, launch early queen attacks and push pawns in front of their own king. This course is built from the mistakes real players actually make: we asked Maia, a neural network trained to play like humans at 1100, 1500 and 1900, which moves club players choose, and Stockfish which of those are mistakes. For each one you learn a simple, principled way to punish it, with both colours.",
+	"videos": [],
+	"sources": [
+		{ "title": "Maia Chess (CSSLab, University of Toronto): human-like move prediction used to find common mistakes", "url": "https://www.maiachess.com", "license": "GPL-3.0 (models)" },
+		{ "title": "Stockfish: used to verify every punishment", "url": "https://stockfishchess.org", "license": "GPL-3.0" }
+	],
+	"chapters": [
+		{ "file": "01-careless-black.pgn", "side": "white", "quizzes": "quizzes/01-careless-black.json", "study": "studies/01-careless-black.pgn", "title": "Take what's free (as White)", "summary": "Black grabs pawns with the wrong piece, leaves bishops undefended or walks into pins. Spot it, take it, and keep developing." },
+		{ "file": "02-careless-white.pgn", "side": "black", "quizzes": "quizzes/02-careless-white.json", "study": "studies/02-careless-white.pgn", "title": "Take what's free (as Black)", "summary": "White forgets to recapture, ignores your threats, or leaves the h1-rook on the long diagonal. The most common club mistakes, and how to cash in." },
+		{ "file": "03-queen-attacks.pgn", "side": "black", "quizzes": "quizzes/03-queen-attacks.json", "study": "studies/03-queen-attacks.pgn", "title": "Early queen and knight raids", "summary": "Scholar's Mate tries with Qh5 or Qf3, and knights that jump to g5 too soon. Defend calmly, then punish the wasted time." },
+		{ "file": "04-weak-kings.pgn", "side": "white", "quizzes": "quizzes/04-weak-kings.json", "study": "studies/04-weak-kings.pgn", "title": "Kings left in the open", "summary": "...f6, ...g5 and other pawn moves in front of the king. Open lines toward it and attack." },
+		{ "file": "05-weird-first-moves.pgn", "side": "black", "quizzes": "quizzes/05-weird-first-moves.json", "study": "studies/05-weird-first-moves.pgn", "title": "Weird first moves", "summary": "1.a4, 1.h4, 1.g4 and 1.f3: take the centre, develop, and watch for rooks and kings that come out too early." }
+	]
+}

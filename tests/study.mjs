@@ -32,7 +32,7 @@ async function sq(s) {
 	const w = box.width / 8;
 	let f = s.charCodeAt(0) - 97,
 		r = +s[1] - 1;
-	if (course.side === 'black') {
+	if ((chapter.side ?? course.side) === 'black') {
 		f = 7 - f;
 		r = 7 - r;
 	}

@@ -1,0 +1,30 @@
+[Title "1.a4 and the rook lift"]
+[Id "a4-ra3"]
+[Summary "White plays 1.a4 and brings the rook out to a3. Our f8-bishop takes it."]
+[Kind "trap"]
+[Maia "1100=0.018,1500=0.006,1900=0.008"]
+
+1. a4 {A strange first move. It does nothing for the centre.} e5 {Just take the centre: this also opens our f8-bishop's diagonal to a3. [%cal Gf8a3]} 2. Ra3? {The rook comes out onto that diagonal.} Bxa3 {Free rook.} 3. Nxa3 d5 {Take more of the centre. We are an exchange up with a great position.}
+
+[Title "1.h4 and the rook lift"]
+[Id "h4-rh3"]
+[Summary "The same idea on the other wing: our c8-bishop collects the rook on h3."]
+[Kind "trap"]
+[Maia "1100=0.02,1500=0.002,1900=0.001"]
+
+1. h4 {Another edge pawn.} d5 {Take the centre, opening our c8-bishop toward h3. [%cal Gc8h3]} 2. Rh3? {The rook steps onto the bishop's diagonal.} Bxh3 {Take it.} 3. Nxh3 e5 {Build a big centre. We are a full exchange up.}
+
+[Title "1.f3? and Fool's Mate"]
+[Id "fools"]
+[Summary "White weakens the king with f3 and g4. Queen to h4 is checkmate."]
+[Kind "trap"]
+[Maia "1100=0.03,1500=0.02,1900=0.008"]
+
+1. f3 {This weakens the e1–h4 diagonal next to White's king. [%cal Rh4e1]} e5 {Take the centre and open our queen's diagonal. [%cal Gd8h4]} 2. g4?? {The second pawn move opens the diagonal completely.} Qh4# {Fool's Mate: checkmate in two moves, the fastest checkmate in chess.}
+
+[Title "The Grob: 1.g4"]
+[Id "grob"]
+[Summary "White pushes g4 early. Grab the pawn with tempo, keep the centre, and don't panic about b7."]
+[Kind "alternative"]
+
+1. g4 {The Grob: aggressive, but it weakens White's kingside.} d5 {Take the centre, and attack the g4-pawn with our c8-bishop. [%cal Gc8g4]} 2. Bg2 {White counter-attacks d5.} Bxg4 {Take the pawn. White's g-pawn was a free gift.} 3. c4 {White hits d5 again.} c6 {Support d5 with a pawn.} 4. cxd5 cxd5 {Recapture: our centre stands.} 5. Qb3 {White attacks b7 and d5.} Nf6 {Defend d5 and develop.} 6. Nc3 e6 {Solid. If White takes on b7, we develop with tempo.} 7. Qxb7 Nbd7 {Develop, and next ...Rb8 or ...Bb4 hits White's queen. We are a pawn up with easy development.}

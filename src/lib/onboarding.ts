@@ -9,7 +9,7 @@ export interface Answers {
 
 export interface Pick {
 	slug: string;
-	role: 'white' | 'vs-e4' | 'vs-d4';
+	role: 'white' | 'vs-e4' | 'vs-d4' | 'skills';
 	why: string;
 }
 
@@ -53,7 +53,10 @@ export function recommend(a: Answers): { picks: Pick[]; dailyGoal: number } {
 
 	picks.push({ slug: 'kings-indian', role: 'vs-d4', why: 'One flexible setup against 1.d4, the London and most other quiet openings, with a kingside attack to look forward to.' });
 
+	if (!STRONG.includes(a.rating))
+		picks.push({ slug: 'punish-bad-moves', role: 'skills', why: "Your opponents won't always play the book. Learn to spot and punish the mistakes club players really make, found with Maia, an engine trained to play like humans at your level." });
+
 	return { picks, dailyGoal: DAILY_GOAL[a.rating] };
 }
 
-export const ROLE_LABEL: Record<Pick['role'], string> = { white: 'As White', 'vs-e4': 'Against 1.e4', 'vs-d4': 'Against 1.d4' };
+export const ROLE_LABEL: Record<Pick['role'], string> = { white: 'As White', 'vs-e4': 'Against 1.e4', 'vs-d4': 'Against 1.d4', skills: 'Skills' };

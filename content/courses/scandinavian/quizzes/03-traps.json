@@ -33,5 +33,14 @@
 		],
 		"marks": "[%csl Gf3]",
 		"explanation": "4...exf3 is the simplest: take and develop. White gets some activity for the pawn, but Black is objectively better."
+	},
+	{
+		"id": "off-qxg5",
+		"type": "find-move",
+		"moves": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qa5 4. Bc4 Nf6 5. Nf3 Bg4 6. h3 Bh5 7. g4 Bg6 8. Ng5",
+		"prompt": "White's knight went to g5 this time. Can our queen still reach it?",
+		"solution": "Qxg5",
+		"marks": "[%cal Ga5g5]",
+		"explanation": "The fifth rank is open all the way: 8...Qxg5 wins the knight."
 	}
 ]

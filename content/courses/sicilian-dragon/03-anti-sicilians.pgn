@@ -22,3 +22,19 @@
 [Kind "alternative"]
 
 1. e4 c5 2. Nc3 Nc6 3. f4 {The Grand Prix: White wants f5 and a kingside attack.} g6 {Fianchetto, Dragon-style.} 4. Nf3 Bg7 {The bishop eyes the long diagonal and e5.} 5. Bc4 e6 {Blunt the c4-bishop and stop f5 from opening lines easily.} 6. f5 Nge7 {Develop and add a defender to f5 and g6.} 7. fxe6 fxe6 {Recapture toward the centre: our pawns now cover d5 and f5.} 8. d3 d5 {Strike in the centre. Our pawns control the key squares and the c4-bishop is hit. [%cal Gd5c4]}
+
+[Title "Off-book: Moscow 9.O-O?"]
+[Id "off-moscow-oo"]
+[Summary "White castles and forgets the d4-knight is attacked by our bishop. Take it."]
+[Kind "trap"]
+[Maia "1100=0.169,1500=0.071,1900=0.005"]
+
+1. e4 c5 2. Nf3 d6 3. Bb5+ Bd7 4. Bxd7+ Qxd7 5. c4 Nc6 6. Nc3 g6 7. d4 cxd4 8. Nxd4 Bg7 9. O-O? {Castling leaves the d4-knight attacked twice and defended once.} Bxd4 {Take it.} 10. Nd5 {White threatens Nc7+.} Bg7 {Retreat to safety: the bishop returns to its long diagonal.} 11. Be3 Nh6 {Develop and defend. We are a piece up.}
+
+[Title "Off-book: Alapin 8.Ng5?"]
+[Id "off-alapin-ng5"]
+[Summary "White's knight leaves the defence of e5. Take the bishop, then the pawn."]
+[Kind "trap"]
+[Maia "1100=0.119,1500=0.044,1900=0.012"]
+
+1. e4 c5 2. c3 Nf6 3. e5 Nd5 4. d4 cxd4 5. Nf3 Nc6 6. cxd4 d6 7. Bc4 Nb6 8. Ng5? {White aims at f7, but the c4-bishop and e5-pawn are now loose.} Nxc4 {Take the bishop.} 9. Qf3 {Threatening Qxf7#!} N4xe5 {Take e5 with the knight, which also blocks the queen from f7. [%cal Ge5f7]} 10. dxe5 Nxe5 {We have won two pawns and a bishop for a knight. Black is winning.}

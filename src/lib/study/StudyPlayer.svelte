@@ -14,7 +14,7 @@
 
 	interface Props {
 		course: Pick<CourseMeta, 'slug' | 'title' | 'accent' | 'side'>;
-		chapter: Pick<Chapter, 'id' | 'index' | 'title'> & { study: Study };
+		chapter: Pick<Chapter, 'id' | 'index' | 'title'> & { study: Study; side?: Color };
 		/** links shown on the finish card */
 		next?: { label: string; href: string }[];
 	}
@@ -22,7 +22,7 @@
 	useFocusMode();
 
 	const study = untrack(() => chapter.study);
-	const orientation: Color = untrack(() => course.side);
+	const orientation: Color = untrack(() => chapter.side ?? course.side);
 	const steps = buildTimeline(study);
 	const starts = segmentStarts(steps);
 

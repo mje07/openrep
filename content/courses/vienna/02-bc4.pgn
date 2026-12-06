@@ -9,3 +9,11 @@
 [Summary "Black takes on e4. Hit f7 with Qh5 and enjoy the chaos."]
 
 1. e4 e5 2. Nc3 Nf6 3. Bc4 {The Bc4 Vienna.} Nxe4 {Black grabs the pawn with a fork trick in mind.} 4. Qh5 {Threaten mate on f7! [%cal Gh5f7,Gc4f7] [%csl Rf7]} Nd6 {Black blocks the bishop and attacks it.} 5. Bb3 {Keep the bishop on the a2–g8 diagonal.} Nc6 6. Nb5 {Hit the d6 knight and threaten Nxc7+. [%cal Gb5c7]} g6 7. Qf3 {Threaten mate on f7 again! [%cal Gf3f7]} f5 8. Qd5 {Threaten mate on f7 for the third time. Black must give up the exchange. [%cal Gd5f7]} Qe7 9. Nxc7+ {Fork!} Kd8 10. Nxa8 {We win the rook. Our knight may get trapped on a8, so the game stays wild, but we're up material.} b6 11. d3 {[%theory] Open the c1-bishop and get the queen some support. This is the famous Frankenstein-Dracula variation.}
+
+[Title "Off-book: 4...g6? against Qh5"]
+[Id "off-fd-g6"]
+[Summary "Black blocks the mate threat with ...g6 but leaves e5 hanging. Take it with check."]
+[Kind "trap"]
+[Maia "1100=0.288,1500=0.131,1900=0.083"]
+
+1. e4 e5 2. Nc3 Nf6 3. Bc4 Nxe4 4. Qh5 g6? {Blocks the mate, but e5 is undefended. [%csl Re5]} 5. Qxe5+ {Check, and the e4-knight and h8-rook are both attacked.} Qe7 6. Qxe7+ {Trade queens.} Bxe7 7. Nxe4 {Win the knight back. We are a piece up.}

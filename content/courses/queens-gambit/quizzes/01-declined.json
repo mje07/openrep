@@ -63,5 +63,14 @@
 			}
 		],
 		"explanation": "An isolated pawn can only be defended by pieces. The g2-bishop attacks it for the whole game."
+	},
+	{
+		"id": "off-bb4-fork",
+		"type": "find-move",
+		"moves": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 Bb4",
+		"prompt": "Black pinned before recapturing. Find the fork!",
+		"solution": "Qa4+",
+		"marks": "[%cal Ga4e8,Ga4b4]",
+		"explanation": "5.Qa4+ checks the king and attacks the undefended b4-bishop."
 	}
 ]

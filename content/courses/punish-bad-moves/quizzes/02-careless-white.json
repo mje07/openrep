@@ -1,0 +1,47 @@
+[
+	{
+		"id": "bd2-grab",
+		"type": "find-move",
+		"moves": "1. e4 e6 2. Nc3 Bb4 3. d3 Bxc3+ 4. Bd2",
+		"prompt": "White blocked the check instead of taking back. Cash in!",
+		"solution": "Bxb2",
+		"marks": "[%cal Gc3b2,Gb2a1]",
+		"explanation": "4...Bxb2 grabs a pawn and attacks the a1-rook. We keep the extra piece."
+	},
+	{
+		"id": "free-knight",
+		"type": "find-move",
+		"moves": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 d6 4. Bc4",
+		"prompt": "White developed, but missed something. What's attacked?",
+		"solution": "dxe5",
+		"marks": "[%cal Gd6e5]",
+		"explanation": "The knight on e5 was attacked by our d6-pawn. 4...dxe5 wins a piece."
+	},
+	{
+		"id": "h6-bishop",
+		"type": "find-move",
+		"moves": "1. d4 Nf6 2. Bg5 d5 3. Nf3 h6 4. e3",
+		"prompt": "White ignored our threat. Collect!",
+		"solution": "hxg5",
+		"marks": "[%cal Gh6g5]",
+		"explanation": "4...hxg5 wins the bishop. When you make a threat, always check whether your opponent answered it."
+	},
+	{
+		"id": "long-diagonal",
+		"type": "find-move",
+		"moves": "1. c4 Nf6 2. g3 d5 3. cxd5 Qxd5 4. Nc3",
+		"prompt": "White attacked our queen. Where can it go with a capture?",
+		"solution": "Qxh1",
+		"marks": "[%cal Gd5h1]",
+		"explanation": "The g2-square is empty, so 4...Qxh1 takes the rook in the corner."
+	},
+	{
+		"id": "check-ignores-threat",
+		"type": "punish",
+		"moves": "1. e4 e6 2. Nf3 d5 3. Nc3 d4 4. Bb5+",
+		"prompt": "White answered our threat with a check. Deal with it, then collect.",
+		"solution": "4... c6 5. Be2 dxc3",
+		"marks": "[%cal Gd4c3]",
+		"explanation": "4...c6 blocks with tempo on the bishop, and after it moves, 5...dxc3 wins the knight."
+	}
+]

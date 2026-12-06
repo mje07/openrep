@@ -1,0 +1,5360 @@
+[
+ {
+  "san": "Bh3",
+  "uci": "c8h3",
+  "p": {
+   "1100": 0.273,
+   "1500": 0.624,
+   "1900": 0.108
+  },
+  "loss": 334,
+  "evalAfter": 386,
+  "refutation": [
+   "Qf3",
+   "Be6",
+   "dxe5",
+   "Qxe5",
+   "Bc6",
+   "Bd6",
+   "g3",
+   "Ke7"
+  ],
+  "best": "Rb8",
+  "fen": "r1bk1b1r/p1p2ppp/8/1B1np1q1/3P4/8/PP1P1PPP/RNBQ1RK1 b - - 2 10",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Nf6",
+   "Ng5",
+   "d5",
+   "exd5",
+   "Nd4",
+   "c3",
+   "b5",
+   "Bf1",
+   "Nxd5",
+   "cxd4",
+   "Qxg5",
+   "Bxb5+",
+   "Kd8",
+   "O-O"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Nd4 6.c3 b5 7.Bf1 Nxd5 8.cxd4 Qxg5 9.Bxb5+ Kd8 10.O-O",
+  "learner": "white",
+  "lines": [
+   "fritz"
+  ]
+ },
+ {
+  "san": "Qf6",
+  "uci": "d8f6",
+  "p": {
+   "1100": 0.246,
+   "1500": 0.144,
+   "1900": 0.071
+  },
+  "loss": 609,
+  "evalAfter": 584,
+  "refutation": [
+   "Ne4",
+   "Qe7",
+   "Bg5",
+   "Bxf2+",
+   "Kxf2",
+   "Qd7",
+   "g4",
+   "Bg6"
+  ],
+  "best": "Qxd3",
+  "fen": "r2q1rk1/ppp2ppp/1nn5/2b1p2b/8/1BPP1N1P/PP1N1PP1/R1BQR1K1 b - - 4 11",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Bc5",
+   "c3",
+   "Nf6",
+   "d3",
+   "O-O",
+   "O-O",
+   "d5",
+   "exd5",
+   "Nxd5",
+   "Re1",
+   "Bg4",
+   "h3",
+   "Bh5",
+   "Nbd2",
+   "Nb6",
+   "Bb3"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.c3 Nf6 5.d3 O-O 6.O-O d5 7.exd5 Nxd5 8.Re1 Bg4 9.h3 Bh5 10.Nbd2 Nb6 11.Bb3",
+  "learner": "white",
+  "lines": [
+   "pianissimo-d5"
+  ]
+ },
+ {
+  "san": "Nxe4",
+  "uci": "f6e4",
+  "p": {
+   "1100": 0.484,
+   "1500": 0.415,
+   "1900": 0.348
+  },
+  "loss": 252,
+  "evalAfter": 847,
+  "refutation": [
+   "Qh5+",
+   "Kd8",
+   "Nf7+",
+   "Ke8",
+   "Nxh6+",
+   "Kd8",
+   "Nf7+",
+   "Ke8"
+  ],
+  "best": "d5",
+  "fen": "r1b1kb1N/ppppq1p1/2n2n1p/4p3/2B1P3/8/PPPP1PPP/RNBQK2R b KQq - 0 6",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Nf6",
+   "Ng5",
+   "h6",
+   "Nxf7",
+   "Qe7",
+   "Nxh8"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 h6 5.Nxf7 Qe7 6.Nxh8",
+  "learner": "white",
+  "lines": [
+   "h6-trap"
+  ]
+ },
+ {
+  "san": "Qxd5",
+  "uci": "d8d5",
+  "p": {
+   "1100": 0.447,
+   "1500": 0.491,
+   "1900": 0.429
+  },
+  "loss": 236,
+  "evalAfter": 360,
+  "refutation": [
+   "Nxh8",
+   "b4",
+   "Nc3",
+   "bxc3",
+   "dxc3",
+   "Qxd1+",
+   "Kxd1",
+   "Bc5"
+  ],
+  "best": "Kxf7",
+  "fen": "r1bqkb1r/p1p2Np1/2n2n1p/1p1Pp3/8/8/PPPP1PPP/RNBQKB1R b KQkq - 0 7",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Nf6",
+   "Ng5",
+   "d5",
+   "exd5",
+   "b5",
+   "Bf1",
+   "h6",
+   "Nxf7"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 b5 6.Bf1 h6 7.Nxf7",
+  "learner": "white",
+  "lines": [
+   "ulvestad"
+  ]
+ },
+ {
+  "san": "Be6",
+  "uci": "c8e6",
+  "p": {
+   "1100": 0.297,
+   "1500": 0.286,
+   "1900": 0.057
+  },
+  "loss": 384,
+  "evalAfter": 458,
+  "refutation": [
+   "d5",
+   "Rad8",
+   "dxc6",
+   "bxc6",
+   "Be3",
+   "d5",
+   "exd5",
+   "e4"
+  ],
+  "best": "Qd8",
+  "fen": "r1b2rk1/ppp1qppp/1bnp1n2/4p3/2BPP3/N1P2N1P/PP3PP1/R1BQR1K1 b - - 4 9",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Bc5",
+   "c3",
+   "Qe7",
+   "d4",
+   "Bb6",
+   "O-O",
+   "d6",
+   "h3",
+   "Nf6",
+   "Re1",
+   "O-O",
+   "Na3"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.c3 Qe7 5.d4 Bb6 6.O-O d6 7.h3 Nf6 8.Re1 O-O 9.Na3",
+  "learner": "white",
+  "lines": [
+   "piano-qe7"
+  ]
+ },
+ {
+  "san": "Qf6",
+  "uci": "d8f6",
+  "p": {
+   "1100": 0.182,
+   "1500": 0.071,
+   "1900": 0.019
+  },
+  "loss": 609,
+  "evalAfter": 638,
+  "refutation": [
+   "Bxd5",
+   "Qd6",
+   "Bc4",
+   "Na5",
+   "Ne4",
+   "Bxf2+",
+   "Nxf2",
+   "Nxc4"
+  ],
+  "best": "Nb6",
+  "fen": "r2q1rk1/ppp2ppp/2n5/2bnp2b/2B5/2PP1N1P/PP1N1PP1/R1BQR1K1 b - - 2 10",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Bc5",
+   "c3",
+   "Nf6",
+   "d3",
+   "O-O",
+   "O-O",
+   "d5",
+   "exd5",
+   "Nxd5",
+   "Re1",
+   "Bg4",
+   "h3",
+   "Bh5",
+   "Nbd2"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.c3 Nf6 5.d3 O-O 6.O-O d5 7.exd5 Nxd5 8.Re1 Bg4 9.h3 Bh5 10.Nbd2",
+  "learner": "white",
+  "lines": [
+   "pianissimo-d5"
+  ]
+ },
+ {
+  "san": "Be6",
+  "uci": "c8e6",
+  "p": {
+   "1100": 0.323,
+   "1500": 0.259,
+   "1900": 0.025
+  },
+  "loss": 334,
+  "evalAfter": 427,
+  "refutation": [
+   "d5",
+   "Bxh3",
+   "gxh3",
+   "Qd7",
+   "Bf1",
+   "Ne7",
+   "a4",
+   "g5"
+  ],
+  "best": "O-O",
+  "fen": "r1b1k2r/ppp1qppp/1bnp1n2/4p3/2BPP3/2P2N1P/PP3PP1/RNBQR1K1 b kq - 2 8",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Bc5",
+   "c3",
+   "Qe7",
+   "d4",
+   "Bb6",
+   "O-O",
+   "d6",
+   "h3",
+   "Nf6",
+   "Re1"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.c3 Qe7 5.d4 Bb6 6.O-O d6 7.h3 Nf6 8.Re1",
+  "learner": "white",
+  "lines": [
+   "piano-qe7"
+  ]
+ },
+ {
+  "san": "Bd7",
+  "uci": "c8d7",
+  "p": {
+   "1100": 0.876,
+   "1500": 0.886,
+   "1900": 0.779
+  },
+  "loss": 117,
+  "evalAfter": 158,
+  "refutation": [
+   "Bxd7+",
+   "Kxd7",
+   "O-O",
+   "exd4",
+   "d3",
+   "Qf5",
+   "Nd2",
+   "Bd6"
+  ],
+  "best": "Kd8",
+  "fen": "r1b1kb1r/p1p2ppp/8/1B1np1q1/3P4/8/PP1P1PPP/RNBQK2R b KQkq - 0 9",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Nf6",
+   "Ng5",
+   "d5",
+   "exd5",
+   "Nd4",
+   "c3",
+   "b5",
+   "Bf1",
+   "Nxd5",
+   "cxd4",
+   "Qxg5",
+   "Bxb5+"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Nd4 6.c3 b5 7.Bf1 Nxd5 8.cxd4 Qxg5 9.Bxb5+",
+  "learner": "white",
+  "lines": [
+   "fritz"
+  ]
+ },
+ {
+  "san": "Nxd5",
+  "uci": "f6d5",
+  "p": {
+   "1100": 0.496,
+   "1500": 0.24,
+   "1900": 0.099
+  },
+  "loss": 206,
+  "evalAfter": 223,
+  "refutation": [
+   "Qxe5+",
+   "Qe7",
+   "Qxe7+",
+   "Bxe7",
+   "Bxd7+",
+   "Kxd7",
+   "Nxf7",
+   "Rhe8"
+  ],
+  "best": "Be7",
+  "fen": "r2qkb1r/pppb1ppp/5n2/nB1Pp1N1/8/8/PPPPQPPP/RNB1K2R b KQkq - 4 7",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Nf6",
+   "Ng5",
+   "d5",
+   "exd5",
+   "Na5",
+   "Bb5+",
+   "Bd7",
+   "Qe2"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Na5 6.Bb5+ Bd7 7.Qe2",
+  "learner": "white",
+  "lines": [
+   "two-knights-bd7"
+  ]
+ },
+ {
+  "san": "h6",
+  "uci": "h7h6",
+  "p": {
+   "1100": 0.248,
+   "1500": 0.288,
+   "1900": 0.171
+  },
+  "loss": 340,
+  "evalAfter": 427,
+  "refutation": [
+   "Nf7",
+   "Qe8",
+   "Nxh8",
+   "d6",
+   "Nc3",
+   "Qxh8",
+   "d3",
+   "Qh7"
+  ],
+  "best": "Qe8",
+  "fen": "r1bq3r/ppppk1pp/2n2n2/2b1p1N1/4P3/1B6/PPPP1PPP/RNBQK2R b KQ - 2 6",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Nf6",
+   "Ng5",
+   "Bc5",
+   "Bxf7+",
+   "Ke7",
+   "Bb3"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 Bc5 5.Bxf7+ Ke7 6.Bb3",
+  "learner": "white",
+  "lines": [
+   "traxler"
+  ]
+ },
+ {
+  "san": "Nxd5",
+  "uci": "f6d5",
+  "p": {
+   "1100": 0.264,
+   "1500": 0.285,
+   "1900": 0.048
+  },
+  "loss": 342,
+  "evalAfter": 387,
+  "refutation": [
+   "cxd4",
+   "Nf4",
+   "Bxf7+",
+   "Ke7",
+   "d3",
+   "Nxg2+",
+   "Kf1",
+   "h6"
+  ],
+  "best": "b5",
+  "fen": "r1bqkb1r/ppp2ppp/5n2/3Pp1N1/2Bn4/2P5/PP1P1PPP/RNBQK2R b KQkq - 0 6",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Nf6",
+   "Ng5",
+   "d5",
+   "exd5",
+   "Nd4",
+   "c3"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Nd4 6.c3",
+  "learner": "white",
+  "lines": [
+   "fritz"
+  ]
+ },
+ {
+  "san": "Kg8",
+  "uci": "f7g8",
+  "p": {
+   "1100": 0.162,
+   "1500": 0.067,
+   "1900": 0.087
+  },
+  "loss": 9877,
+  "evalAfter": 9970,
+  "refutation": [
+   "Qxd5+",
+   "Qxd5",
+   "Bxd5+",
+   "Be6",
+   "Bxe6#"
+  ],
+  "best": "Ke6",
+  "fen": "r1bq1b1r/ppp2kpp/2n5/3np3/2B5/5Q2/PPPP1PPP/RNB1K2R b KQ - 1 7",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Nf6",
+   "Ng5",
+   "d5",
+   "exd5",
+   "Nxd5",
+   "Nxf7",
+   "Kxf7",
+   "Qf3+"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Nxd5 6.Nxf7 Kxf7 7.Qf3+",
+  "learner": "white",
+  "lines": [
+   "fried-liver"
+  ]
+ },
+ {
+  "san": "Ne7",
+  "uci": "c6e7",
+  "p": {
+   "1100": 0.07,
+   "1500": 0.173,
+   "1900": 0.608
+  },
+  "loss": 156,
+  "evalAfter": 256,
+  "refutation": [
+   "d4",
+   "c6",
+   "dxe5",
+   "h6",
+   "Be3",
+   "Kd7",
+   "O-O-O",
+   "Ke8"
+  ],
+  "best": "Nb4",
+  "fen": "r1bq1b1r/ppp3pp/2n1k3/3np3/2B5/2N2Q2/PPPP1PPP/R1B1K2R b KQ - 3 8",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Nf6",
+   "Ng5",
+   "d5",
+   "exd5",
+   "Nxd5",
+   "Nxf7",
+   "Kxf7",
+   "Qf3+",
+   "Ke6",
+   "Nc3"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Nxd5 6.Nxf7 Kxf7 7.Qf3+ Ke6 8.Nc3",
+  "learner": "white",
+  "lines": [
+   "fried-liver"
+  ]
+ },
+ {
+  "san": "Nxc2",
+  "uci": "b4c2",
+  "p": {
+   "1100": 0.342,
+   "1500": 0.233,
+   "1900": 0.018
+  },
+  "loss": 275,
+  "evalAfter": 369,
+  "refutation": [
+   "Bxd5+",
+   "Kd6",
+   "d4",
+   "Nxd4",
+   "Qg3",
+   "c6",
+   "Bg5",
+   "Qe8"
+  ],
+  "best": "c6",
+  "fen": "r1bq1b1r/ppp3pp/4k3/3np3/1nB5/2N2Q2/PPPP1PPP/R1B2RK1 b - - 5 9",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Nf6",
+   "Ng5",
+   "d5",
+   "exd5",
+   "Nxd5",
+   "Nxf7",
+   "Kxf7",
+   "Qf3+",
+   "Ke6",
+   "Nc3",
+   "Nb4",
+   "O-O"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Nxd5 6.Nxf7 Kxf7 7.Qf3+ Ke6 8.Nc3 Nb4 9.O-O",
+  "learner": "white",
+  "lines": [
+   "fried-liver"
+  ]
+ },
+ {
+  "san": "Qd7",
+  "uci": "d8d7",
+  "p": {
+   "1100": 0.172,
+   "1500": 0.031,
+   "1900": 0.049
+  },
+  "loss": 545,
+  "evalAfter": 584,
+  "refutation": [
+   "Nd4",
+   "Nxe4",
+   "Bd5",
+   "Nf6",
+   "Bf3",
+   "d5",
+   "O-O",
+   "Be7"
+  ],
+  "best": "bxc6",
+  "fen": "r1bqkb1r/ppp2ppp/2Np1n2/8/2B1P3/8/PPP2PPP/RNBQK2R b KQkq - 0 6",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "d6",
+   "d4",
+   "exd4",
+   "Nxd4",
+   "Nf6",
+   "Nxc6"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 d6 4.d4 exd4 5.Nxd4 Nf6 6.Nxc6",
+  "learner": "white",
+  "lines": [
+   "semi-italian"
+  ]
+ },
+ {
+  "san": "Bg4",
+  "uci": "c8g4",
+  "p": {
+   "1100": 0.152,
+   "1500": 0.113,
+   "1900": 0.203
+  },
+  "loss": 399,
+  "evalAfter": 475,
+  "refutation": [
+   "Nd5+",
+   "Nxd5",
+   "Qxg4",
+   "Qc8",
+   "Qxc8",
+   "Raxc8",
+   "exd5",
+   "Rxf2"
+  ],
+  "best": "Qe8",
+  "fen": "r1bq1r2/ppp1k1pp/2np1n2/2b1p1N1/4P3/1BN5/PPPP1PPP/R1BQ1RK1 b - - 1 8",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Nf6",
+   "Ng5",
+   "Bc5",
+   "Bxf7+",
+   "Ke7",
+   "Bb3",
+   "Rf8",
+   "O-O",
+   "d6",
+   "Nc3"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 Bc5 5.Bxf7+ Ke7 6.Bb3 Rf8 7.O-O d6 8.Nc3",
+  "learner": "white",
+  "lines": [
+   "traxler"
+  ]
+ },
+ {
+  "san": "Ng4",
+  "uci": "f6g4",
+  "p": {
+   "1100": 0.204,
+   "1500": 0.025,
+   "1900": 0.06
+  },
+  "loss": 366,
+  "evalAfter": 655,
+  "refutation": [
+   "Qxg4",
+   "Qf6",
+   "Bxc5",
+   "Qh6",
+   "Bxf7+",
+   "Ke7",
+   "fxg3",
+   "dxc5"
+  ],
+  "best": "Bxe3",
+  "fen": "r2qk2r/ppp2pp1/2np1n2/2b1p1N1/2B1P3/2PPB1p1/PP3PP1/RN1Q1RK1 b kq - 1 10",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Bc5",
+   "c3",
+   "Nf6",
+   "d3",
+   "d6",
+   "O-O",
+   "Bg4",
+   "h3",
+   "h5",
+   "hxg4",
+   "hxg4",
+   "Ng5",
+   "g3",
+   "Be3"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.c3 Nf6 5.d3 d6 6.O-O Bg4 7.h3 h5 8.hxg4 hxg4 9.Ng5 g3 10.Be3",
+  "learner": "white",
+  "lines": [
+   "h5-trap"
+  ]
+ },
+ {
+  "san": "Nxg4",
+  "uci": "f6g4",
+  "p": {
+   "1100": 0.29,
+   "1500": 0.234,
+   "1900": 0.048
+  },
+  "loss": 253,
+  "evalAfter": 449,
+  "refutation": [
+   "Bd5",
+   "Ne7",
+   "Bb3",
+   "Bb6",
+   "Nbd2",
+   "Ng6",
+   "Nc4",
+   "Qf6"
+  ],
+  "best": "hxg4",
+  "fen": "r2qk2r/ppp2pp1/2np1n2/2b1p2p/2B1P1P1/2PP1N2/PP3PP1/RNBQ1RK1 b kq - 0 8",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Bc5",
+   "c3",
+   "Nf6",
+   "d3",
+   "d6",
+   "O-O",
+   "Bg4",
+   "h3",
+   "h5",
+   "hxg4"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.c3 Nf6 5.d3 d6 6.O-O Bg4 7.h3 h5 8.hxg4",
+  "learner": "white",
+  "lines": [
+   "h5-trap"
+  ]
+ },
+ {
+  "san": "exd4",
+  "uci": "e5d4",
+  "p": {
+   "1100": 0.143,
+   "1500": 0.135,
+   "1900": 0.076
+  },
+  "loss": 497,
+  "evalAfter": 533,
+  "refutation": [
+   "Bxb5+",
+   "Bd7",
+   "Bxd7+",
+   "Qxd7",
+   "O-O",
+   "Bd6",
+   "d3",
+   "Bxh2+"
+  ],
+  "best": "Qxg5",
+  "fen": "r1bqkb1r/p1p2ppp/8/1p1np1N1/3P4/8/PP1P1PPP/RNBQKB1R b KQkq - 0 8",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Nf6",
+   "Ng5",
+   "d5",
+   "exd5",
+   "Nd4",
+   "c3",
+   "b5",
+   "Bf1",
+   "Nxd5",
+   "cxd4"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Nd4 6.c3 b5 7.Bf1 Nxd5 8.cxd4",
+  "learner": "white",
+  "lines": [
+   "fritz"
+  ]
+ },
+ {
+  "san": "O-O",
+  "uci": "e8g8",
+  "p": {
+   "1100": 0.149,
+   "1500": 0.049,
+   "1900": 0.044
+  },
+  "loss": 462,
+  "evalAfter": 515,
+  "refutation": [
+   "hxg4",
+   "Nxg4",
+   "b4",
+   "Bb6",
+   "Ng5",
+   "h5",
+   "Qf3",
+   "Qe7"
+  ],
+  "best": "Be6",
+  "fen": "r2qk2r/ppp2ppp/2np1n2/2b1p3/2B1P1b1/2PP1N1P/PP3PP1/RNBQ1RK1 b kq - 0 7",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Bc5",
+   "c3",
+   "Nf6",
+   "d3",
+   "d6",
+   "O-O",
+   "Bg4",
+   "h3"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.c3 Nf6 5.d3 d6 6.O-O Bg4 7.h3",
+  "learner": "white",
+  "lines": [
+   "piano-bg4",
+   "h5-trap"
+  ]
+ },
+ {
+  "san": "Nf6",
+  "uci": "g8f6",
+  "p": {
+   "1100": 0.243,
+   "1500": 0.218,
+   "1900": 0.109
+  },
+  "loss": 270,
+  "evalAfter": 324,
+  "refutation": [
+   "dxe5",
+   "Ng4",
+   "Qd5",
+   "O-O",
+   "h3",
+   "Nh6",
+   "Nc3",
+   "d6"
+  ],
+  "best": "exd4",
+  "fen": "r1bqk1nr/ppppbppp/2n5/4p3/2BPP3/5N2/PPP2PPP/RNBQK2R b KQkq - 0 4",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Be7",
+   "d4"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Be7 4.d4",
+  "learner": "white",
+  "lines": [
+   "hungarian"
+  ]
+ },
+ {
+  "san": "Be6",
+  "uci": "c8e6",
+  "p": {
+   "1100": 0.199,
+   "1500": 0.192,
+   "1900": 0.008
+  },
+  "loss": 327,
+  "evalAfter": 413,
+  "refutation": [
+   "d5",
+   "f5",
+   "dxe6",
+   "fxe4",
+   "Ng5",
+   "Nf6",
+   "Nf7",
+   "O-O"
+  ],
+  "best": "a5",
+  "fen": "r1b1k1nr/ppp1qppp/1bnp4/4p3/2BPP3/2P2N1P/PP3PP1/RNBQ1RK1 b kq - 0 7",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Bc5",
+   "c3",
+   "Qe7",
+   "d4",
+   "Bb6",
+   "O-O",
+   "d6",
+   "h3"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.c3 Qe7 5.d4 Bb6 6.O-O d6 7.h3",
+  "learner": "white",
+  "lines": [
+   "piano-qe7"
+  ]
+ },
+ {
+  "san": "h6",
+  "uci": "h7h6",
+  "p": {
+   "1100": 0.124,
+   "1500": 0.033,
+   "1900": 0.01
+  },
+  "loss": 500,
+  "evalAfter": 616,
+  "refutation": [
+   "Nxf7",
+   "Bg4",
+   "f3",
+   "Qd7",
+   "Nxh8",
+   "Bh5",
+   "g4",
+   "d5"
+  ],
+  "best": "d5",
+  "fen": "r1bqkb1r/ppp2ppp/2np1n2/4p1N1/2B1P3/2P5/PP1P1PPP/RNBQK2R b KQkq - 2 5",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "d6",
+   "c3",
+   "Nf6",
+   "Ng5"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 d6 4.c3 Nf6 5.Ng5",
+  "learner": "white",
+  "lines": [
+   "semi-italian-ng5"
+  ]
+ },
+ {
+  "san": "Bg4",
+  "uci": "c8g4",
+  "p": {
+   "1100": 0.113,
+   "1500": 0.068,
+   "1900": 0.029
+  },
+  "loss": 546,
+  "evalAfter": 624,
+  "refutation": [
+   "dxc5",
+   "Nf6",
+   "Nbd2",
+   "d5",
+   "exd5",
+   "e4",
+   "Nxe4",
+   "Nxe4"
+  ],
+  "best": "Bb6",
+  "fen": "r1bqk1nr/ppp2ppp/2np4/2b1p3/2BPP3/2P2N2/PP3PPP/RNBQK2R b KQkq - 0 5",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Bc5",
+   "c3",
+   "d6",
+   "d4"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.c3 d6 5.d4",
+  "learner": "white",
+  "lines": [
+   "piano-d6"
+  ]
+ },
+ {
+  "san": "Bg4",
+  "uci": "c8g4",
+  "p": {
+   "1100": 0.193,
+   "1500": 0.107,
+   "1900": 0.077
+  },
+  "loss": 315,
+  "evalAfter": 360,
+  "refutation": [
+   "f3",
+   "Nxf3+",
+   "gxf3",
+   "Bh5",
+   "Bb5+",
+   "Nd7",
+   "d4",
+   "a6"
+  ],
+  "best": "b5",
+  "fen": "r1bqkb1r/ppp2ppp/5n2/3Pp1N1/2Bn4/2P5/PP1P1PPP/RNBQK2R b KQkq - 0 6",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Nf6",
+   "Ng5",
+   "d5",
+   "exd5",
+   "Nd4",
+   "c3"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Nd4 6.c3",
+  "learner": "white",
+  "lines": [
+   "fritz"
+  ]
+ },
+ {
+  "san": "Qf6",
+  "uci": "d8f6",
+  "p": {
+   "1100": 0.143,
+   "1500": 0.075,
+   "1900": 0.022
+  },
+  "loss": 397,
+  "evalAfter": 504,
+  "refutation": [
+   "Bxd5",
+   "Bc5",
+   "O-O",
+   "Rf8",
+   "d3",
+   "Rxf7",
+   "Bxf7+",
+   "Qxf7"
+  ],
+  "best": "Kxf7",
+  "fen": "r1bqkb1r/ppp2Npp/2n5/3np3/2B5/8/PPPP1PPP/RNBQK2R b KQkq - 0 6",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Nf6",
+   "Ng5",
+   "d5",
+   "exd5",
+   "Nxd5",
+   "Nxf7"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Nxd5 6.Nxf7",
+  "learner": "white",
+  "lines": [
+   "fried-liver"
+  ]
+ },
+ {
+  "san": "Bc5",
+  "uci": "f8c5",
+  "p": {
+   "1100": 0.031,
+   "1500": 0.019,
+   "1900": 0.091
+  },
+  "loss": 785,
+  "evalAfter": 788,
+  "refutation": [
+   "cxb7+",
+   "Bd7",
+   "Bxd7+",
+   "Ke7",
+   "bxa8=Q",
+   "Qxa8",
+   "Bh3",
+   "h6"
+  ],
+  "best": "bxc6",
+  "fen": "r1bqkb1r/pp3ppp/2P2n2/nB2p1N1/8/8/PPPP1PPP/RNBQK2R b KQkq - 0 7",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Nf6",
+   "Ng5",
+   "d5",
+   "exd5",
+   "Na5",
+   "Bb5+",
+   "c6",
+   "dxc6"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Na5 6.Bb5+ c6 7.dxc6",
+  "learner": "white",
+  "lines": [
+   "two-knights-na5"
+  ]
+ },
+ {
+  "san": "Nf6",
+  "uci": "g8f6",
+  "p": {
+   "1100": 0.123,
+   "1500": 0.019,
+   "1900": 0.008
+  },
+  "loss": 438,
+  "evalAfter": 519,
+  "refutation": [
+   "dxc5",
+   "Nxe4",
+   "Qd5",
+   "Be6",
+   "Qxe4",
+   "d5",
+   "Bxd5",
+   "Qxd5"
+  ],
+  "best": "exd4",
+  "fen": "r1bqk1nr/ppp2ppp/2np4/2b1p3/2BPP3/2P2N2/PP3PPP/RNBQK2R b KQkq - 0 5",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Bc5",
+   "c3",
+   "d6",
+   "d4"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.c3 d6 5.d4",
+  "learner": "white",
+  "lines": [
+   "piano-d6"
+  ]
+ },
+ {
+  "san": "Qe7",
+  "uci": "d8e7",
+  "p": {
+   "1100": 0.11,
+   "1500": 0.056,
+   "1900": 0.03
+  },
+  "loss": 488,
+  "evalAfter": 595,
+  "refutation": [
+   "Bxd5",
+   "Nd4",
+   "Nxh8",
+   "Qh4",
+   "g3",
+   "Qh3",
+   "Nf7",
+   "Be7"
+  ],
+  "best": "Kxf7",
+  "fen": "r1bqkb1r/ppp2Npp/2n5/3np3/2B5/8/PPPP1PPP/RNBQK2R b KQkq - 0 6",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Nf6",
+   "Ng5",
+   "d5",
+   "exd5",
+   "Nxd5",
+   "Nxf7"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Nxd5 6.Nxf7",
+  "learner": "white",
+  "lines": [
+   "fried-liver"
+  ]
+ },
+ {
+  "san": "Qd7",
+  "uci": "d8d7",
+  "p": {
+   "1100": 0.087,
+   "1500": 0.035,
+   "1900": 0.008
+  },
+  "loss": 635,
+  "evalAfter": 737,
+  "refutation": [
+   "Nxh8",
+   "Nf6",
+   "O-O",
+   "exd4",
+   "Bf4",
+   "Kf8",
+   "Re1",
+   "Qg4"
+  ],
+  "best": "Kxf7",
+  "fen": "r1bqk2r/ppp1bNpp/2n5/3np3/2BP4/2P5/PP3PPP/RNBQK2R b KQkq - 0 8",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "d6",
+   "c3",
+   "Nf6",
+   "Ng5",
+   "d5",
+   "exd5",
+   "Nxd5",
+   "d4",
+   "Be7",
+   "Nxf7"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 d6 4.c3 Nf6 5.Ng5 d5 6.exd5 Nxd5 7.d4 Be7 8.Nxf7",
+  "learner": "white",
+  "lines": [
+   "semi-italian-ng5"
+  ]
+ },
+ {
+  "san": "h6",
+  "uci": "h7h6",
+  "p": {
+   "1100": 0.091,
+   "1500": 0.06,
+   "1900": 0.068
+  },
+  "loss": 567,
+  "evalAfter": 643,
+  "refutation": [
+   "Nf7",
+   "d5",
+   "Nxd8",
+   "Nd4",
+   "Nf7",
+   "Kxf7",
+   "Bxd5+",
+   "Ke8"
+  ],
+  "best": "d5",
+  "fen": "r1bqkb1r/pppp2pp/2n2n2/4ppN1/2B1P3/3P4/PPP2PPP/RNBQK2R b KQkq - 2 5",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "f5",
+   "d3",
+   "Nf6",
+   "Ng5"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 f5 4.d3 Nf6 5.Ng5",
+  "learner": "white",
+  "lines": [
+   "rousseau"
+  ]
+ },
+ {
+  "san": "Bg4",
+  "uci": "c8g4",
+  "p": {
+   "1100": 0.113,
+   "1500": 0.04,
+   "1900": 0.038
+  },
+  "loss": 456,
+  "evalAfter": 499,
+  "refutation": [
+   "dxc6",
+   "e4",
+   "dxe4",
+   "Nxe4",
+   "Be3",
+   "Bxe3",
+   "fxe3",
+   "Qxd1"
+  ],
+  "best": "Nxd5",
+  "fen": "r1bq1rk1/ppp2ppp/2n2n2/2bPp3/2B5/2PP1N2/PP3PPP/RNBQ1RK1 b - - 0 7",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Bc5",
+   "c3",
+   "Nf6",
+   "d3",
+   "O-O",
+   "O-O",
+   "d5",
+   "exd5"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.c3 Nf6 5.d3 O-O 6.O-O d5 7.exd5",
+  "learner": "white",
+  "lines": [
+   "pianissimo-d5"
+  ]
+ },
+ {
+  "san": "Nd4",
+  "uci": "c6d4",
+  "p": {
+   "1100": 0.382,
+   "1500": 0.436,
+   "1900": 0.041
+  },
+  "loss": 118,
+  "evalAfter": 212,
+  "refutation": [
+   "Bxd5+",
+   "Kd6",
+   "Qd1",
+   "Qh4",
+   "h3",
+   "c6",
+   "Be4",
+   "Kc7"
+  ],
+  "best": "Nb4",
+  "fen": "r1bq1b1r/ppp3pp/2n1k3/3np3/2B5/2N2Q2/PPPP1PPP/R1B1K2R b KQ - 3 8",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Nf6",
+   "Ng5",
+   "d5",
+   "exd5",
+   "Nxd5",
+   "Nxf7",
+   "Kxf7",
+   "Qf3+",
+   "Ke6",
+   "Nc3"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Nxd5 6.Nxf7 Kxf7 7.Qf3+ Ke6 8.Nc3",
+  "learner": "white",
+  "lines": [
+   "fried-liver"
+  ]
+ },
+ {
+  "san": "Nf6",
+  "uci": "g8f6",
+  "p": {
+   "1100": 0.115,
+   "1500": 0.05,
+   "1900": 0.003
+  },
+  "loss": 437,
+  "evalAfter": 526,
+  "refutation": [
+   "dxc6",
+   "bxc6",
+   "Nc3",
+   "Rb8",
+   "O-O",
+   "O-O",
+   "Re1",
+   "Bg4"
+  ],
+  "best": "Nb4",
+  "fen": "r1bqk1nr/ppp1bppp/2np4/3Pp3/2B1P3/5N2/PPP2PPP/RNBQK2R b KQkq - 0 5",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Be7",
+   "d4",
+   "d6",
+   "d5"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Be7 4.d4 d6 5.d5",
+  "learner": "white",
+  "lines": [
+   "hungarian"
+  ]
+ },
+ {
+  "san": "Qe7",
+  "uci": "d8e7",
+  "p": {
+   "1100": 0.268,
+   "1500": 0.271,
+   "1900": 0.26
+  },
+  "loss": 185,
+  "evalAfter": 312,
+  "refutation": [
+   "Bxf7+",
+   "Kd7",
+   "g3",
+   "Raf8",
+   "Be6+",
+   "Qxe6",
+   "Nxe6",
+   "Kxe6"
+  ],
+  "best": "Ke7",
+  "fen": "r2qk2r/ppp2pp1/2np1n2/2b1p1N1/2B1P1p1/2PP4/PP3PP1/RNBQ1RK1 b kq - 1 9",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Bc5",
+   "c3",
+   "Nf6",
+   "d3",
+   "d6",
+   "O-O",
+   "Bg4",
+   "h3",
+   "h5",
+   "hxg4",
+   "hxg4",
+   "Ng5"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.c3 Nf6 5.d3 d6 6.O-O Bg4 7.h3 h5 8.hxg4 hxg4 9.Ng5",
+  "learner": "white",
+  "lines": [
+   "h5-trap"
+  ]
+ },
+ {
+  "san": "Nxe4",
+  "uci": "f6e4",
+  "p": {
+   "1100": 0.083,
+   "1500": 0.018,
+   "1900": 0.002
+  },
+  "loss": 624,
+  "evalAfter": 715,
+  "refutation": [
+   "Nxe4",
+   "Bb6",
+   "d3",
+   "Ke8",
+   "Nbc3",
+   "Qh4",
+   "O-O",
+   "d5"
+  ],
+  "best": "Rf8",
+  "fen": "r1bq3r/ppppk1pp/2n2n2/2b1p1N1/4P3/1B6/PPPP1PPP/RNBQK2R b KQ - 2 6",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Nf6",
+   "Ng5",
+   "Bc5",
+   "Bxf7+",
+   "Ke7",
+   "Bb3"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 Bc5 5.Bxf7+ Ke7 6.Bb3",
+  "learner": "white",
+  "lines": [
+   "traxler"
+  ]
+ },
+ {
+  "san": "Nxe4",
+  "uci": "f6e4",
+  "p": {
+   "1100": 0.081,
+   "1500": 0.021,
+   "1900": 0.003
+  },
+  "loss": 764,
+  "evalAfter": 803,
+  "refutation": [
+   "Nxd8",
+   "Kxd8",
+   "Na3",
+   "c6",
+   "c3",
+   "d5",
+   "Bb3",
+   "Bxa3"
+  ],
+  "best": "bxc6",
+  "fen": "r1bqkb1r/ppp2ppp/2Np1n2/8/2B1P3/8/PPP2PPP/RNBQK2R b KQkq - 0 6",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "d6",
+   "d4",
+   "exd4",
+   "Nxd4",
+   "Nf6",
+   "Nxc6"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 d6 4.d4 exd4 5.Nxd4 Nf6 6.Nxc6",
+  "learner": "white",
+  "lines": [
+   "semi-italian"
+  ]
+ },
+ {
+  "san": "Kg8",
+  "uci": "f7g8",
+  "p": {
+   "1100": 0.089,
+   "1500": 0.089,
+   "1900": 0.057
+  },
+  "loss": 541,
+  "evalAfter": 759,
+  "refutation": [
+   "Bxd5+",
+   "Qxd5",
+   "Qxd5+",
+   "Kf8",
+   "Qb3",
+   "d3",
+   "Be3",
+   "Na5"
+  ],
+  "best": "Bf6",
+  "fen": "r1bq3r/ppp1bkpp/2n5/3n4/2Bp4/5Q2/PPP2PPP/RNB2RK1 b - - 1 9",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Nf6",
+   "Ng5",
+   "d5",
+   "exd5",
+   "Nxd5",
+   "d4",
+   "exd4",
+   "O-O",
+   "Be7",
+   "Nxf7",
+   "Kxf7",
+   "Qf3+"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Nxd5 6.d4 exd4 7.O-O Be7 8.Nxf7 Kxf7 9.Qf3+",
+  "learner": "white",
+  "lines": [
+   "lolli"
+  ]
+ },
+ {
+  "san": "Nf6",
+  "uci": "g8f6",
+  "p": {
+   "1100": 0.099,
+   "1500": 0.016,
+   "1900": 0.013
+  },
+  "loss": 463,
+  "evalAfter": 546,
+  "refutation": [
+   "dxc5",
+   "Nxe4",
+   "b4",
+   "O-O",
+   "O-O",
+   "a5",
+   "Re1",
+   "d5"
+  ],
+  "best": "Bb6",
+  "fen": "r1b1k1nr/ppppqppp/2n5/2b1p3/2BPP3/2P2N2/PP3PPP/RNBQK2R b KQkq - 0 5",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Bc5",
+   "c3",
+   "Qe7",
+   "d4"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.c3 Qe7 5.d4",
+  "learner": "white",
+  "lines": [
+   "piano-qe7"
+  ]
+ },
+ {
+  "san": "Ne7",
+  "uci": "c6e7",
+  "p": {
+   "1100": 0.134,
+   "1500": 0.339,
+   "1900": 0.063
+  },
+  "loss": 135,
+  "evalAfter": 183,
+  "refutation": [
+   "Nxe5",
+   "Nexd5",
+   "Bg5",
+   "Bd6",
+   "d4",
+   "c5",
+   "Nd2",
+   "cxd4"
+  ],
+  "best": "Nxd5",
+  "fen": "r1bq1rk1/ppp2ppp/2n2n2/2bPp3/2B5/2PP1N2/PP3PPP/RNBQ1RK1 b - - 0 7",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Bc5",
+   "c3",
+   "Nf6",
+   "d3",
+   "O-O",
+   "O-O",
+   "d5",
+   "exd5"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.c3 Nf6 5.d3 O-O 6.O-O d5 7.exd5",
+  "learner": "white",
+  "lines": [
+   "pianissimo-d5"
+  ]
+ },
+ {
+  "san": "a6",
+  "uci": "a7a6",
+  "p": {
+   "1100": 0.073,
+   "1500": 0.021,
+   "1900": 0.045
+  },
+  "loss": 853,
+  "evalAfter": 856,
+  "refutation": [
+   "cxb7+",
+   "axb5",
+   "bxa8=Q",
+   "Bd6",
+   "d4",
+   "O-O",
+   "dxe5",
+   "Bb4+"
+  ],
+  "best": "bxc6",
+  "fen": "r1bqkb1r/pp3ppp/2P2n2/nB2p1N1/8/8/PPPP1PPP/RNBQK2R b KQkq - 0 7",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Nf6",
+   "Ng5",
+   "d5",
+   "exd5",
+   "Na5",
+   "Bb5+",
+   "c6",
+   "dxc6"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Na5 6.Bb5+ c6 7.dxc6",
+  "learner": "white",
+  "lines": [
+   "two-knights-na5"
+  ]
+ },
+ {
+  "san": "Bxb5",
+  "uci": "d7b5",
+  "p": {
+   "1100": 0.119,
+   "1500": 0.131,
+   "1900": 0.184
+  },
+  "loss": 236,
+  "evalAfter": 256,
+  "refutation": [
+   "Qxb5+",
+   "c6",
+   "dxc6",
+   "bxc6",
+   "Qxe5+",
+   "Be7",
+   "O-O",
+   "O-O"
+  ],
+  "best": "Be7",
+  "fen": "r2qkb1r/pppb1ppp/5n2/nB1Pp1N1/8/8/PPPPQPPP/RNB1K2R b KQkq - 4 7",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Nf6",
+   "Ng5",
+   "d5",
+   "exd5",
+   "Na5",
+   "Bb5+",
+   "Bd7",
+   "Qe2"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Na5 6.Bb5+ Bd7 7.Qe2",
+  "learner": "white",
+  "lines": [
+   "two-knights-bd7"
+  ]
+ },
+ {
+  "san": "Qd7",
+  "uci": "d8d7",
+  "p": {
+   "1100": 0.177,
+   "1500": 0.29,
+   "1900": 0.417
+  },
+  "loss": 104,
+  "evalAfter": 254,
+  "refutation": [
+   "Bxf7+",
+   "Ke7",
+   "Be6",
+   "Qxe6",
+   "Nxe6",
+   "Kxe6",
+   "d4",
+   "Rh7"
+  ],
+  "best": "Ke7",
+  "fen": "r2qk2r/ppp2pp1/2np1n2/2b1p1N1/2B1P1p1/2PP4/PP3PP1/RNBQ1RK1 b kq - 1 9",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Bc5",
+   "c3",
+   "Nf6",
+   "d3",
+   "d6",
+   "O-O",
+   "Bg4",
+   "h3",
+   "h5",
+   "hxg4",
+   "hxg4",
+   "Ng5"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.c3 Nf6 5.d3 d6 6.O-O Bg4 7.h3 h5 8.hxg4 hxg4 9.Ng5",
+  "learner": "white",
+  "lines": [
+   "h5-trap"
+  ]
+ },
+ {
+  "san": "d5",
+  "uci": "d6d5",
+  "p": {
+   "1100": 0.247,
+   "1500": 0.081,
+   "1900": 0.018
+  },
+  "loss": 175,
+  "evalAfter": 214,
+  "refutation": [
+   "exd5",
+   "Qe7+",
+   "Be3",
+   "Ng4",
+   "Qe2",
+   "Nxe3",
+   "fxe3",
+   "Qh4+"
+  ],
+  "best": "Be7",
+  "fen": "r1bqkb1r/p1p2ppp/2pp1n2/8/2B1P3/2N5/PPP2PPP/R1BQK2R b KQkq - 1 7",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "d6",
+   "d4",
+   "exd4",
+   "Nxd4",
+   "Nf6",
+   "Nxc6",
+   "bxc6",
+   "Nc3"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 d6 4.d4 exd4 5.Nxd4 Nf6 6.Nxc6 bxc6 7.Nc3",
+  "learner": "white",
+  "lines": [
+   "semi-italian"
+  ]
+ },
+ {
+  "san": "Qf6",
+  "uci": "d8f6",
+  "p": {
+   "1100": 0.246,
+   "1500": 0.331,
+   "1900": 0.164
+  },
+  "loss": 128,
+  "evalAfter": 221,
+  "refutation": [
+   "Bxd5+",
+   "Ke8",
+   "Qh5+",
+   "Kd7",
+   "Bxc6+",
+   "Kxc6",
+   "d3",
+   "Bb4+"
+  ],
+  "best": "Ke6",
+  "fen": "r1bq1b1r/ppp2kpp/2n5/3np3/2B5/5Q2/PPPP1PPP/RNB1K2R b KQ - 1 7",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Nf6",
+   "Ng5",
+   "d5",
+   "exd5",
+   "Nxd5",
+   "Nxf7",
+   "Kxf7",
+   "Qf3+"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Nxd5 6.Nxf7 Kxf7 7.Qf3+",
+  "learner": "white",
+  "lines": [
+   "fried-liver"
+  ]
+ },
+ {
+  "san": "Qd7",
+  "uci": "d8d7",
+  "p": {
+   "1100": 0.08,
+   "1500": 0.032,
+   "1900": 0.011
+  },
+  "loss": 494,
+  "evalAfter": 708,
+  "refutation": [
+   "Nxh8",
+   "Qf5",
+   "Bd3",
+   "Qg4",
+   "Bxh7",
+   "Qh4",
+   "Bg6+",
+   "Kf8"
+  ],
+  "best": "Kxf7",
+  "fen": "r1bqk2r/ppp1bNpp/2n5/3n4/2Bp4/8/PPP2PPP/RNBQ1RK1 b kq - 0 8",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Nf6",
+   "Ng5",
+   "d5",
+   "exd5",
+   "Nxd5",
+   "d4",
+   "exd4",
+   "O-O",
+   "Be7",
+   "Nxf7"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Nxd5 6.d4 exd4 7.O-O Be7 8.Nxf7",
+  "learner": "white",
+  "lines": [
+   "lolli"
+  ]
+ },
+ {
+  "san": "Be6",
+  "uci": "c8e6",
+  "p": {
+   "1100": 0.075,
+   "1500": 0.058,
+   "1900": 0.011
+  },
+  "loss": 524,
+  "evalAfter": 529,
+  "refutation": [
+   "d5",
+   "Qe7",
+   "dxe6",
+   "fxe6",
+   "O-O",
+   "O-O",
+   "Bb3",
+   "Kh8"
+  ],
+  "best": "Nxe4",
+  "fen": "r1bqk2r/ppp2ppp/1bnp1n2/8/2BPP3/2N2N1P/PP3PP1/R1BQK2R b KQkq - 0 8",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Bc5",
+   "c3",
+   "d6",
+   "d4",
+   "exd4",
+   "cxd4",
+   "Bb6",
+   "Nc3",
+   "Nf6",
+   "h3"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.c3 d6 5.d4 exd4 6.cxd4 Bb6 7.Nc3 Nf6 8.h3",
+  "learner": "white",
+  "lines": [
+   "piano-d6"
+  ]
+ },
+ {
+  "san": "Kd6",
+  "uci": "e6d6",
+  "p": {
+   "1100": 0.065,
+   "1500": 0.006,
+   "1900": 0.002
+  },
+  "loss": 9870,
+  "evalAfter": 9970,
+  "refutation": [
+   "Qxd5+",
+   "Ke7",
+   "Qf7+",
+   "Kd6",
+   "Ne4#"
+  ],
+  "best": "Nb4",
+  "fen": "r1bq1b1r/ppp3pp/2n1k3/3np3/2B5/2N2Q2/PPPP1PPP/R1B1K2R b KQ - 3 8",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Nf6",
+   "Ng5",
+   "d5",
+   "exd5",
+   "Nxd5",
+   "Nxf7",
+   "Kxf7",
+   "Qf3+",
+   "Ke6",
+   "Nc3"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Nxd5 6.Nxf7 Kxf7 7.Qf3+ Ke6 8.Nc3",
+  "learner": "white",
+  "lines": [
+   "fried-liver"
+  ]
+ },
+ {
+  "san": "c6",
+  "uci": "c7c6",
+  "p": {
+   "1100": 0.028,
+   "1500": 0.042,
+   "1900": 0.075
+  },
+  "loss": 517,
+  "evalAfter": 562,
+  "refutation": [
+   "Bxc6+",
+   "Bd7",
+   "Bxd5",
+   "Rc8",
+   "O-O",
+   "Bd6",
+   "d3",
+   "Rxc1"
+  ],
+  "best": "Kd8",
+  "fen": "r1b1kb1r/p1p2ppp/8/1B1np1q1/3P4/8/PP1P1PPP/RNBQK2R b KQkq - 0 9",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Nf6",
+   "Ng5",
+   "d5",
+   "exd5",
+   "Nd4",
+   "c3",
+   "b5",
+   "Bf1",
+   "Nxd5",
+   "cxd4",
+   "Qxg5",
+   "Bxb5+"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Nd4 6.c3 b5 7.Bf1 Nxd5 8.cxd4 Qxg5 9.Bxb5+",
+  "learner": "white",
+  "lines": [
+   "fritz"
+  ]
+ },
+ {
+  "san": "Qxd5",
+  "uci": "d8d5",
+  "p": {
+   "1100": 0.242,
+   "1500": 0.167,
+   "1900": 0.155
+  },
+  "loss": 160,
+  "evalAfter": 205,
+  "refutation": [
+   "cxd4",
+   "exd4",
+   "Qf3",
+   "Qxg5",
+   "Qxa8",
+   "Kd8",
+   "Kd1",
+   "Nd5"
+  ],
+  "best": "Nxd5",
+  "fen": "r1bqkb1r/p1p2ppp/5n2/1p1Pp1N1/3n4/2P5/PP1P1PPP/RNBQKB1R b KQkq - 1 7",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Nf6",
+   "Ng5",
+   "d5",
+   "exd5",
+   "Nd4",
+   "c3",
+   "b5",
+   "Bf1"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Nd4 6.c3 b5 7.Bf1",
+  "learner": "white",
+  "lines": [
+   "fritz"
+  ]
+ },
+ {
+  "san": "Ke8",
+  "uci": "f7e8",
+  "p": {
+   "1100": 0.273,
+   "1500": 0.237,
+   "1900": 0.242
+  },
+  "loss": 137,
+  "evalAfter": 230,
+  "refutation": [
+   "Bxd5",
+   "Qf6",
+   "Bxc6+",
+   "bxc6",
+   "Qh5+",
+   "Qf7",
+   "Qxf7+",
+   "Kxf7"
+  ],
+  "best": "Ke6",
+  "fen": "r1bq1b1r/ppp2kpp/2n5/3np3/2B5/5Q2/PPPP1PPP/RNB1K2R b KQ - 1 7",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Nf6",
+   "Ng5",
+   "d5",
+   "exd5",
+   "Nxd5",
+   "Nxf7",
+   "Kxf7",
+   "Qf3+"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Nxd5 6.Nxf7 Kxf7 7.Qf3+",
+  "learner": "white",
+  "lines": [
+   "fried-liver"
+  ]
+ },
+ {
+  "san": "h6",
+  "uci": "h7h6",
+  "p": {
+   "1100": 0.039,
+   "1500": 0.021,
+   "1900": 0.061
+  },
+  "loss": 839,
+  "evalAfter": 842,
+  "refutation": [
+   "cxb7+",
+   "Bd7",
+   "Bxd7+",
+   "Kxd7",
+   "bxa8=R",
+   "Qxa8",
+   "Nf3",
+   "Qe4+"
+  ],
+  "best": "bxc6",
+  "fen": "r1bqkb1r/pp3ppp/2P2n2/nB2p1N1/8/8/PPPP1PPP/RNBQK2R b KQkq - 0 7",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Nf6",
+   "Ng5",
+   "d5",
+   "exd5",
+   "Na5",
+   "Bb5+",
+   "c6",
+   "dxc6"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Na5 6.Bb5+ c6 7.dxc6",
+  "learner": "white",
+  "lines": [
+   "two-knights-na5"
+  ]
+ },
+ {
+  "san": "Nxe4",
+  "uci": "f6e4",
+  "p": {
+   "1100": 0.06,
+   "1500": 0.017,
+   "1900": 0.002
+  },
+  "loss": 693,
+  "evalAfter": 777,
+  "refutation": [
+   "Nxe4",
+   "Nd4",
+   "Nxc5",
+   "d5",
+   "d3",
+   "Nf3+",
+   "Kh1",
+   "Ke8"
+  ],
+  "best": "Qe8",
+  "fen": "r1bq1r2/ppppk1pp/2n2n2/2b1p1N1/4P3/1B6/PPPP1PPP/RNBQ1RK1 b - - 4 7",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Nf6",
+   "Ng5",
+   "Bc5",
+   "Bxf7+",
+   "Ke7",
+   "Bb3",
+   "Rf8",
+   "O-O"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 Bc5 5.Bxf7+ Ke7 6.Bb3 Rf8 7.O-O",
+  "learner": "white",
+  "lines": [
+   "traxler"
+  ]
+ },
+ {
+  "san": "Nh5",
+  "uci": "f6h5",
+  "p": {
+   "1100": 0.099,
+   "1500": 0.028,
+   "1900": 0.037
+  },
+  "loss": 363,
+  "evalAfter": 513,
+  "refutation": [
+   "Bxf7+",
+   "Ke7",
+   "Bxh5",
+   "Rxh5",
+   "Qxg4",
+   "Qe8",
+   "Qe6+",
+   "Kf8"
+  ],
+  "best": "Ke7",
+  "fen": "r2qk2r/ppp2pp1/2np1n2/2b1p1N1/2B1P1p1/2PP4/PP3PP1/RNBQ1RK1 b kq - 1 9",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Bc5",
+   "c3",
+   "Nf6",
+   "d3",
+   "d6",
+   "O-O",
+   "Bg4",
+   "h3",
+   "h5",
+   "hxg4",
+   "hxg4",
+   "Ng5"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.c3 Nf6 5.d3 d6 6.O-O Bg4 7.h3 h5 8.hxg4 hxg4 9.Ng5",
+  "learner": "white",
+  "lines": [
+   "h5-trap"
+  ]
+ },
+ {
+  "san": "Qd7",
+  "uci": "d8d7",
+  "p": {
+   "1100": 0.211,
+   "1500": 0.154,
+   "1900": 0.092
+  },
+  "loss": 166,
+  "evalAfter": 190,
+  "refutation": [
+   "d4",
+   "Ba7",
+   "d5",
+   "Bxh3",
+   "Nh2",
+   "Ng4",
+   "Nxg4",
+   "Bxg4"
+  ],
+  "best": "Qb8",
+  "fen": "r2q1rk1/1pp2pp1/2npbn1p/pBb1p3/4P3/2PP1N1P/PP1N1PP1/R1BQR1K1 b - - 3 10",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Bc5",
+   "c3",
+   "Nf6",
+   "d3",
+   "O-O",
+   "O-O",
+   "d6",
+   "Re1",
+   "a5",
+   "h3",
+   "h6",
+   "Nbd2",
+   "Be6",
+   "Bb5"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.c3 Nf6 5.d3 O-O 6.O-O d6 7.Re1 a5 8.h3 h6 9.Nbd2 Be6 10.Bb5",
+  "learner": "white",
+  "lines": [
+   "piano-a5"
+  ]
+ },
+ {
+  "san": "Bg4",
+  "uci": "c8g4",
+  "p": {
+   "1100": 0.069,
+   "1500": 0.03,
+   "1900": 0.006
+  },
+  "loss": 496,
+  "evalAfter": 573,
+  "refutation": [
+   "dxc6",
+   "bxc6",
+   "Be2",
+   "Bh5",
+   "Nfd2",
+   "Bg6",
+   "Nc3",
+   "Nf6"
+  ],
+  "best": "Nb8",
+  "fen": "r1bqk1nr/ppp1bppp/2np4/3Pp3/2B1P3/5N2/PPP2PPP/RNBQK2R b KQkq - 0 5",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Be7",
+   "d4",
+   "d6",
+   "d5"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Be7 4.d4 d6 5.d5",
+  "learner": "white",
+  "lines": [
+   "hungarian"
+  ]
+ },
+ {
+  "san": "d5",
+  "uci": "d6d5",
+  "p": {
+   "1100": 0.122,
+   "1500": 0.029,
+   "1900": 0.006
+  },
+  "loss": 273,
+  "evalAfter": 312,
+  "refutation": [
+   "exd5",
+   "Bg4",
+   "Qd2",
+   "Bd7",
+   "dxc6",
+   "Bxc6",
+   "Qxd8+",
+   "Rxd8"
+  ],
+  "best": "O-O",
+  "fen": "r1bqk2r/p1p1bppp/2pp1n2/8/2B1P3/2N5/PPP2PPP/R1BQ1RK1 b kq - 3 8",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "d6",
+   "d4",
+   "exd4",
+   "Nxd4",
+   "Nf6",
+   "Nxc6",
+   "bxc6",
+   "Nc3",
+   "Be7",
+   "O-O"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 d6 4.d4 exd4 5.Nxd4 Nf6 6.Nxc6 bxc6 7.Nc3 Be7 8.O-O",
+  "learner": "white",
+  "lines": [
+   "semi-italian"
+  ]
+ },
+ {
+  "san": "Bc5",
+  "uci": "f8c5",
+  "p": {
+   "1100": 0.054,
+   "1500": 0.071,
+   "1900": 0.031
+  },
+  "loss": 467,
+  "evalAfter": 508,
+  "refutation": [
+   "cxd4",
+   "Bxd4",
+   "O-O",
+   "Bg4",
+   "Qb3",
+   "h6",
+   "Nf3",
+   "O-O"
+  ],
+  "best": "b5",
+  "fen": "r1bqkb1r/ppp2ppp/5n2/3Pp1N1/2Bn4/2P5/PP1P1PPP/RNBQK2R b KQkq - 0 6",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Nf6",
+   "Ng5",
+   "d5",
+   "exd5",
+   "Nd4",
+   "c3"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Nd4 6.c3",
+  "learner": "white",
+  "lines": [
+   "fritz"
+  ]
+ },
+ {
+  "san": "d5",
+  "uci": "d7d5",
+  "p": {
+   "1100": 0.156,
+   "1500": 0.135,
+   "1900": 0.086
+  },
+  "loss": 203,
+  "evalAfter": 271,
+  "refutation": [
+   "exd5",
+   "Nd4",
+   "Nc3",
+   "h6",
+   "Nge4",
+   "Nxe4",
+   "Nxe4",
+   "Nxb3"
+  ],
+  "best": "Qe8",
+  "fen": "r1bq1r2/ppppk1pp/2n2n2/2b1p1N1/4P3/1B6/PPPP1PPP/RNBQ1RK1 b - - 4 7",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Nf6",
+   "Ng5",
+   "Bc5",
+   "Bxf7+",
+   "Ke7",
+   "Bb3",
+   "Rf8",
+   "O-O"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 Bc5 5.Bxf7+ Ke7 6.Bb3 Rf8 7.O-O",
+  "learner": "white",
+  "lines": [
+   "traxler"
+  ]
+ },
+ {
+  "san": "Qf6",
+  "uci": "d8f6",
+  "p": {
+   "1100": 0.051,
+   "1500": 0.034,
+   "1900": 0.015
+  },
+  "loss": 608,
+  "evalAfter": 645,
+  "refutation": [
+   "Bxd5",
+   "Bg4",
+   "Nbd2",
+   "Rfd8",
+   "Be4",
+   "h6",
+   "b4",
+   "Bxf3"
+  ],
+  "best": "Be6",
+  "fen": "r1bq1rk1/ppp2ppp/2n5/2bnp3/2B5/2PP1N2/PP3PPP/RNBQR1K1 b - - 1 8",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Bc5",
+   "c3",
+   "Nf6",
+   "d3",
+   "O-O",
+   "O-O",
+   "d5",
+   "exd5",
+   "Nxd5",
+   "Re1"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.c3 Nf6 5.d3 O-O 6.O-O d5 7.exd5 Nxd5 8.Re1",
+  "learner": "white",
+  "lines": [
+   "pianissimo-d5"
+  ]
+ },
+ {
+  "san": "f6",
+  "uci": "f7f6",
+  "p": {
+   "1100": 0.034,
+   "1500": 0.078,
+   "1900": 0.042
+  },
+  "loss": 390,
+  "evalAfter": 429,
+  "refutation": [
+   "d4",
+   "Bb6",
+   "dxe5",
+   "Be6",
+   "exf6",
+   "Na5",
+   "fxg7",
+   "Rf6"
+  ],
+  "best": "Be6",
+  "fen": "r1bq1rk1/ppp2ppp/2n5/2bnp3/2B5/2PP1N2/PP3PPP/RNBQR1K1 b - - 1 8",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Bc5",
+   "c3",
+   "Nf6",
+   "d3",
+   "O-O",
+   "O-O",
+   "d5",
+   "exd5",
+   "Nxd5",
+   "Re1"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.c3 Nf6 5.d3 O-O 6.O-O d5 7.exd5 Nxd5 8.Re1",
+  "learner": "white",
+  "lines": [
+   "pianissimo-d5"
+  ]
+ },
+ {
+  "san": "Bc5",
+  "uci": "f8c5",
+  "p": {
+   "1100": 0.067,
+   "1500": 0.035,
+   "1900": 0.03
+  },
+  "loss": 448,
+  "evalAfter": 565,
+  "refutation": [
+   "Nb3",
+   "d5",
+   "Be2",
+   "Bb6",
+   "exd5",
+   "Qh4",
+   "g3",
+   "Qh3"
+  ],
+  "best": "exd4",
+  "fen": "r1bqkbnr/pppp1ppp/8/4p3/2BNP3/8/PPPP1PPP/RNBQK2R b KQkq - 0 4",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Nd4",
+   "Nxd4"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nd4 4.Nxd4",
+  "learner": "white",
+  "lines": [
+   "blackburne-shilling"
+  ]
+ },
+ {
+  "san": "Na5",
+  "uci": "c6a5",
+  "p": {
+   "1100": 0.198,
+   "1500": 0.271,
+   "1900": 0.106
+  },
+  "loss": 110,
+  "evalAfter": 158,
+  "refutation": [
+   "b4",
+   "Nxc4",
+   "bxc5",
+   "Na5",
+   "c4",
+   "c6",
+   "d6",
+   "Nd7"
+  ],
+  "best": "Nxd5",
+  "fen": "r1bq1rk1/ppp2ppp/2n2n2/2bPp3/2B5/2PP1N2/PP3PPP/RNBQ1RK1 b - - 0 7",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Bc5",
+   "c3",
+   "Nf6",
+   "d3",
+   "O-O",
+   "O-O",
+   "d5",
+   "exd5"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.c3 Nf6 5.d3 O-O 6.O-O d5 7.exd5",
+  "learner": "white",
+  "lines": [
+   "pianissimo-d5"
+  ]
+ },
+ {
+  "san": "Be6",
+  "uci": "c8e6",
+  "p": {
+   "1100": 0.056,
+   "1500": 0.004,
+   "1900": 0.009
+  },
+  "loss": 511,
+  "evalAfter": 606,
+  "refutation": [
+   "Nxd8",
+   "Rxd8",
+   "d3",
+   "Na5",
+   "Bb5+",
+   "c6",
+   "Bxc6+",
+   "Nxc6"
+  ],
+  "best": "Kxf7",
+  "fen": "r1bqkb1r/ppp2Npp/2n5/3np3/2B5/8/PPPP1PPP/RNBQK2R b KQkq - 0 6",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Nf6",
+   "Ng5",
+   "d5",
+   "exd5",
+   "Nxd5",
+   "Nxf7"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Nxd5 6.Nxf7",
+  "learner": "white",
+  "lines": [
+   "fried-liver"
+  ]
+ },
+ {
+  "san": "Be6",
+  "uci": "c8e6",
+  "p": {
+   "1100": 0.056,
+   "1500": 0.035,
+   "1900": 0.005
+  },
+  "loss": 507,
+  "evalAfter": 549,
+  "refutation": [
+   "d5",
+   "Bd7",
+   "dxc6",
+   "Bxc6",
+   "Bd5",
+   "Bxd5",
+   "Qxd5",
+   "Be7"
+  ],
+  "best": "exd4",
+  "fen": "r1bqkbnr/ppp2ppp/2np4/4p3/2BPP3/5N2/PPP2PPP/RNBQK2R b KQkq - 0 4",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "d6",
+   "d4"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 d6 4.d4",
+  "learner": "white",
+  "lines": [
+   "semi-italian"
+  ]
+ },
+ {
+  "san": "Be7",
+  "uci": "f8e7",
+  "p": {
+   "1100": 0.054,
+   "1500": 0.043,
+   "1900": 0.017
+  },
+  "loss": 525,
+  "evalAfter": 604,
+  "refutation": [
+   "Nxf7",
+   "Na5",
+   "Nxd8",
+   "Nxc4",
+   "Nc6",
+   "Nxb2",
+   "Bxb2",
+   "bxc6"
+  ],
+  "best": "d5",
+  "fen": "r1bqkb1r/ppp2ppp/2np1n2/4p1N1/2B1P3/2P5/PP1P1PPP/RNBQK2R b KQkq - 2 5",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "d6",
+   "c3",
+   "Nf6",
+   "Ng5"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 d6 4.c3 Nf6 5.Ng5",
+  "learner": "white",
+  "lines": [
+   "semi-italian-ng5"
+  ]
+ },
+ {
+  "san": "Qd7",
+  "uci": "d8d7",
+  "p": {
+   "1100": 0.059,
+   "1500": 0.04,
+   "1900": 0.021
+  },
+  "loss": 475,
+  "evalAfter": 582,
+  "refutation": [
+   "Nxh8",
+   "Nf4",
+   "O-O",
+   "Nd4",
+   "d3",
+   "Nxg2",
+   "Qh5+",
+   "g6"
+  ],
+  "best": "Kxf7",
+  "fen": "r1bqkb1r/ppp2Npp/2n5/3np3/2B5/8/PPPP1PPP/RNBQK2R b KQkq - 0 6",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Nf6",
+   "Ng5",
+   "d5",
+   "exd5",
+   "Nxd5",
+   "Nxf7"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Nxd5 6.Nxf7",
+  "learner": "white",
+  "lines": [
+   "fried-liver"
+  ]
+ },
+ {
+  "san": "Kg8",
+  "uci": "f7g8",
+  "p": {
+   "1100": 0.057,
+   "1500": 0.048,
+   "1900": 0.052
+  },
+  "loss": 470,
+  "evalAfter": 642,
+  "refutation": [
+   "Bxd5+",
+   "Qxd5",
+   "Qxd5+",
+   "Kf8",
+   "Qe4",
+   "Be6",
+   "d5",
+   "Rd8"
+  ],
+  "best": "Ke6",
+  "fen": "r1bq3r/ppp1bkpp/2n5/3np3/2BP4/2P2Q2/PP3PPP/RNB1K2R b KQ - 1 9",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "d6",
+   "c3",
+   "Nf6",
+   "Ng5",
+   "d5",
+   "exd5",
+   "Nxd5",
+   "d4",
+   "Be7",
+   "Nxf7",
+   "Kxf7",
+   "Qf3+"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 d6 4.c3 Nf6 5.Ng5 d5 6.exd5 Nxd5 7.d4 Be7 8.Nxf7 Kxf7 9.Qf3+",
+  "learner": "white",
+  "lines": [
+   "semi-italian-ng5"
+  ]
+ },
+ {
+  "san": "Ng4",
+  "uci": "f6g4",
+  "p": {
+   "1100": 0.205,
+   "1500": 0.074,
+   "1900": 0.003
+  },
+  "loss": 130,
+  "evalAfter": 141,
+  "refutation": [
+   "d4",
+   "exd4",
+   "cxd4",
+   "Nxd4",
+   "Nxd4",
+   "d5",
+   "exd5",
+   "Qe7+"
+  ],
+  "best": "d6",
+  "fen": "r1bqk2r/pppp1ppp/2n2n2/2b1p3/2B1P3/2PP1N2/PP3PPP/RNBQK2R b KQkq - 0 5",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Bc5",
+   "c3",
+   "Nf6",
+   "d3"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.c3 Nf6 5.d3",
+  "learner": "white",
+  "lines": [
+   "pianissimo-main",
+   "pianissimo-d5",
+   "piano-a5",
+   "piano-bb6",
+   "piano-bg4",
+   "h5-trap"
+  ]
+ },
+ {
+  "san": "Qc5",
+  "uci": "e7c5",
+  "p": {
+   "1100": 0.077,
+   "1500": 0.036,
+   "1900": 0.093
+  },
+  "loss": 281,
+  "evalAfter": 829,
+  "refutation": [
+   "Bf7+",
+   "Kd8",
+   "d3",
+   "d5",
+   "h3",
+   "Nd4",
+   "c3",
+   "dxe4"
+  ],
+  "best": "d5",
+  "fen": "r1b1kb1N/ppppq1p1/2n2n1p/4p3/2B1P3/8/PPPP1PPP/RNBQK2R b KQq - 0 6",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Nf6",
+   "Ng5",
+   "h6",
+   "Nxf7",
+   "Qe7",
+   "Nxh8"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 h6 5.Nxf7 Qe7 6.Nxh8",
+  "learner": "white",
+  "lines": [
+   "h6-trap"
+  ]
+ },
+ {
+  "san": "Bc5",
+  "uci": "f8c5",
+  "p": {
+   "1100": 0.027,
+   "1500": 0.035,
+   "1900": 0.064
+  },
+  "loss": 408,
+  "evalAfter": 453,
+  "refutation": [
+   "cxd4",
+   "exd4",
+   "Bxb5+",
+   "Kf8",
+   "O-O",
+   "Qxd5",
+   "d3",
+   "Bb7"
+  ],
+  "best": "Nxd5",
+  "fen": "r1bqkb1r/p1p2ppp/5n2/1p1Pp1N1/3n4/2P5/PP1P1PPP/RNBQKB1R b KQkq - 1 7",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Nf6",
+   "Ng5",
+   "d5",
+   "exd5",
+   "Nd4",
+   "c3",
+   "b5",
+   "Bf1"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Nd4 6.c3 b5 7.Bf1",
+  "learner": "white",
+  "lines": [
+   "fritz"
+  ]
+ },
+ {
+  "san": "Nge7",
+  "uci": "g8e7",
+  "p": {
+   "1100": 0.038,
+   "1500": 0.084,
+   "1900": 0.181
+  },
+  "loss": 140,
+  "evalAfter": 184,
+  "refutation": [
+   "Ng5",
+   "d5",
+   "Nxd5",
+   "Nxd5",
+   "Bxd5",
+   "Qf6",
+   "Bxf7+",
+   "Ke7"
+  ],
+  "best": "Nf6",
+  "fen": "r1bqk1nr/ppp2ppp/1bnp4/8/2BPP3/2N2N2/PP3PPP/R1BQK2R b KQkq - 2 7",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Bc5",
+   "c3",
+   "d6",
+   "d4",
+   "exd4",
+   "cxd4",
+   "Bb6",
+   "Nc3"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.c3 d6 5.d4 exd4 6.cxd4 Bb6 7.Nc3",
+  "learner": "white",
+  "lines": [
+   "piano-d6"
+  ]
+ },
+ {
+  "san": "h6",
+  "uci": "h7h6",
+  "p": {
+   "1100": 0.067,
+   "1500": 0.096,
+   "1900": 0.164
+  },
+  "loss": 153,
+  "evalAfter": 198,
+  "refutation": [
+   "cxd4",
+   "hxg5",
+   "Bxb5+",
+   "Bd7",
+   "Bxd7+",
+   "Qxd7",
+   "dxe5",
+   "Nxd5"
+  ],
+  "best": "Nxd5",
+  "fen": "r1bqkb1r/p1p2ppp/5n2/1p1Pp1N1/3n4/2P5/PP1P1PPP/RNBQKB1R b KQkq - 1 7",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Nf6",
+   "Ng5",
+   "d5",
+   "exd5",
+   "Nd4",
+   "c3",
+   "b5",
+   "Bf1"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Nd4 6.c3 b5 7.Bf1",
+  "learner": "white",
+  "lines": [
+   "fritz"
+  ]
+ },
+ {
+  "san": "Nf6",
+  "uci": "g8f6",
+  "p": {
+   "1100": 0.061,
+   "1500": 0.05,
+   "1900": 0.045
+  },
+  "loss": 400,
+  "evalAfter": 520,
+  "refutation": [
+   "Nf3",
+   "d5",
+   "exd5",
+   "e4",
+   "Ne5",
+   "c6",
+   "dxc6",
+   "Bd6"
+  ],
+  "best": "exd4",
+  "fen": "r1bqkbnr/pppp1ppp/8/4p3/2BNP3/8/PPPP1PPP/RNBQK2R b KQkq - 0 4",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Nd4",
+   "Nxd4"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nd4 4.Nxd4",
+  "learner": "white",
+  "lines": [
+   "blackburne-shilling"
+  ]
+ },
+ {
+  "san": "Qd7",
+  "uci": "d8d7",
+  "p": {
+   "1100": 0.056,
+   "1500": 0.044,
+   "1900": 0.05
+  },
+  "loss": 435,
+  "evalAfter": 487,
+  "refutation": [
+   "hxg4",
+   "Nxg4",
+   "d4",
+   "Bb6",
+   "a4",
+   "O-O-O",
+   "Bb5",
+   "exd4"
+  ],
+  "best": "Be6",
+  "fen": "r2qk2r/ppp2ppp/2np1n2/2b1p3/2B1P1b1/2PP1N1P/PP3PP1/RNBQ1RK1 b kq - 0 7",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Bc5",
+   "c3",
+   "Nf6",
+   "d3",
+   "d6",
+   "O-O",
+   "Bg4",
+   "h3"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.c3 Nf6 5.d3 d6 6.O-O Bg4 7.h3",
+  "learner": "white",
+  "lines": [
+   "piano-bg4",
+   "h5-trap"
+  ]
+ },
+ {
+  "san": "Bc5",
+  "uci": "f8c5",
+  "p": {
+   "1100": 0.203,
+   "1500": 0.075,
+   "1900": 0.049
+  },
+  "loss": 117,
+  "evalAfter": 88,
+  "refutation": [
+   "d3",
+   "O-O",
+   "O-O",
+   "Re8",
+   "Nc3",
+   "Bb6",
+   "b3",
+   "Nd5"
+  ],
+  "best": "e4",
+  "fen": "r1bqkb1r/p4pp1/2p2n1p/n3p3/8/5N2/PPPPBPPP/RNBQK2R b KQkq - 1 9",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Nf6",
+   "Ng5",
+   "d5",
+   "exd5",
+   "Na5",
+   "Bb5+",
+   "c6",
+   "dxc6",
+   "bxc6",
+   "Be2",
+   "h6",
+   "Nf3"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Na5 6.Bb5+ c6 7.dxc6 bxc6 8.Be2 h6 9.Nf3",
+  "learner": "white",
+  "lines": [
+   "two-knights-na5"
+  ]
+ },
+ {
+  "san": "Bc5",
+  "uci": "f8c5",
+  "p": {
+   "1100": 0.06,
+   "1500": 0.03,
+   "1900": 0.066
+  },
+  "loss": 350,
+  "evalAfter": 444,
+  "refutation": [
+   "a3",
+   "Rf8",
+   "Qg3",
+   "Rf4",
+   "Bb3",
+   "Nxc2",
+   "Bxd5+",
+   "Kd6"
+  ],
+  "best": "c6",
+  "fen": "r1bq1b1r/ppp3pp/4k3/3np3/1nB5/2N2Q2/PPPP1PPP/R1B2RK1 b - - 5 9",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Nf6",
+   "Ng5",
+   "d5",
+   "exd5",
+   "Nxd5",
+   "Nxf7",
+   "Kxf7",
+   "Qf3+",
+   "Ke6",
+   "Nc3",
+   "Nb4",
+   "O-O"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Nxd5 6.Nxf7 Kxf7 7.Qf3+ Ke6 8.Nc3 Nb4 9.O-O",
+  "learner": "white",
+  "lines": [
+   "fried-liver"
+  ]
+ },
+ {
+  "san": "Bg4",
+  "uci": "c8g4",
+  "p": {
+   "1100": 0.056,
+   "1500": 0.046,
+   "1900": 0.012
+  },
+  "loss": 405,
+  "evalAfter": 486,
+  "refutation": [
+   "dxc5",
+   "dxc5",
+   "Qxd8+",
+   "Rxd8",
+   "Nfd2",
+   "Nf6",
+   "f3",
+   "Be6"
+  ],
+  "best": "Bb6",
+  "fen": "r1bqk1nr/ppp2ppp/2np4/2b5/2BPP3/5N2/PP3PPP/RNBQK2R b KQkq - 0 6",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Bc5",
+   "c3",
+   "d6",
+   "d4",
+   "exd4",
+   "cxd4"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.c3 d6 5.d4 exd4 6.cxd4",
+  "learner": "white",
+  "lines": [
+   "piano-d6"
+  ]
+ },
+ {
+  "san": "d5",
+  "uci": "d7d5",
+  "p": {
+   "1100": 0.14,
+   "1500": 0.116,
+   "1900": 0.081
+  },
+  "loss": 157,
+  "evalAfter": 161,
+  "refutation": [
+   "exd5",
+   "Nxd5",
+   "Qb3",
+   "Nf6",
+   "Bxf7+",
+   "Ke7",
+   "Bc4",
+   "Qd6"
+  ],
+  "best": "d6",
+  "fen": "r1bqk2r/pppp1ppp/2n2n2/2b1p3/2B1P3/2PP1N2/PP3PPP/RNBQK2R b KQkq - 0 5",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Bc5",
+   "c3",
+   "Nf6",
+   "d3"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.c3 Nf6 5.d3",
+  "learner": "white",
+  "lines": [
+   "pianissimo-main",
+   "pianissimo-d5",
+   "piano-a5",
+   "piano-bb6",
+   "piano-bg4",
+   "h5-trap"
+  ]
+ },
+ {
+  "san": "d6",
+  "uci": "d7d6",
+  "p": {
+   "1100": 0.149,
+   "1500": 0.179,
+   "1900": 0.177
+  },
+  "loss": 115,
+  "evalAfter": 718,
+  "refutation": [
+   "Ng6",
+   "Qd8",
+   "O-O",
+   "Bg4",
+   "f3",
+   "d5",
+   "Bb5",
+   "Bh5"
+  ],
+  "best": "d5",
+  "fen": "r1b1kb1N/ppppq1p1/2n2n1p/4p3/2B1P3/8/PPPP1PPP/RNBQK2R b KQq - 0 6",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Nf6",
+   "Ng5",
+   "h6",
+   "Nxf7",
+   "Qe7",
+   "Nxh8"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 h6 5.Nxf7 Qe7 6.Nxh8",
+  "learner": "white",
+  "lines": [
+   "h6-trap"
+  ]
+ },
+ {
+  "san": "Bc5",
+  "uci": "f8c5",
+  "p": {
+   "1100": 0.196,
+   "1500": 0.121,
+   "1900": 0.157
+  },
+  "loss": 105,
+  "evalAfter": 99,
+  "refutation": [
+   "d3",
+   "Bb6",
+   "O-O",
+   "O-O",
+   "Ne4",
+   "Nd5",
+   "c4",
+   "Nf4"
+  ],
+  "best": "h6",
+  "fen": "r1bqkb1r/p4ppp/2p2n2/n3p1N1/8/8/PPPPBPPP/RNBQK2R b KQkq - 1 8",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Nf6",
+   "Ng5",
+   "d5",
+   "exd5",
+   "Na5",
+   "Bb5+",
+   "c6",
+   "dxc6",
+   "bxc6",
+   "Be2"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Na5 6.Bb5+ c6 7.dxc6 bxc6 8.Be2",
+  "learner": "white",
+  "lines": [
+   "two-knights-na5"
+  ]
+ },
+ {
+  "san": "Qh4",
+  "uci": "d8h4",
+  "p": {
+   "1100": 0.061,
+   "1500": 0.017,
+   "1900": 0.022
+  },
+  "loss": 319,
+  "evalAfter": 428,
+  "refutation": [
+   "Bxd5",
+   "Ne7",
+   "Nxh8",
+   "Nxd5",
+   "Qf3",
+   "Be6",
+   "Nc3",
+   "O-O-O"
+  ],
+  "best": "Kxf7",
+  "fen": "r1bqkb1r/ppp2Npp/2n5/3np3/2B5/8/PPPP1PPP/RNBQK2R b KQkq - 0 6",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Nf6",
+   "Ng5",
+   "d5",
+   "exd5",
+   "Nxd5",
+   "Nxf7"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Nxd5 6.Nxf7",
+  "learner": "white",
+  "lines": [
+   "fried-liver"
+  ]
+ },
+ {
+  "san": "Bg4",
+  "uci": "c8g4",
+  "p": {
+   "1100": 0.055,
+   "1500": 0.017,
+   "1900": 0.002
+  },
+  "loss": 349,
+  "evalAfter": 327,
+  "refutation": [
+   "Nxe5",
+   "Bf5",
+   "O-O",
+   "Bd6",
+   "d4",
+   "O-O",
+   "Bd3",
+   "Bxe5"
+  ],
+  "best": "e4",
+  "fen": "r1bqkb1r/p4pp1/2p2n1p/n3p3/8/5N2/PPPPBPPP/RNBQK2R b KQkq - 1 9",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Nf6",
+   "Ng5",
+   "d5",
+   "exd5",
+   "Na5",
+   "Bb5+",
+   "c6",
+   "dxc6",
+   "bxc6",
+   "Be2",
+   "h6",
+   "Nf3"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Na5 6.Bb5+ c6 7.dxc6 bxc6 8.Be2 h6 9.Nf3",
+  "learner": "white",
+  "lines": [
+   "two-knights-na5"
+  ]
+ },
+ {
+  "san": "Qe7",
+  "uci": "d8e7",
+  "p": {
+   "1100": 0.107,
+   "1500": 0.028,
+   "1900": 0.016
+  },
+  "loss": 177,
+  "evalAfter": 189,
+  "refutation": [
+   "Bxf7+",
+   "Kd8",
+   "Bb3",
+   "Ke8",
+   "Nc3",
+   "Nd4",
+   "Bf7+",
+   "Kd8"
+  ],
+  "best": "d5",
+  "fen": "r1bqkb1r/pppp1ppp/2n2n2/4p1N1/2B1P3/8/PPPP1PPP/RNBQK2R b KQkq - 5 4",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Nf6",
+   "Ng5"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5",
+  "learner": "white",
+  "lines": [
+   "two-knights-na5",
+   "fried-liver",
+   "traxler",
+   "two-knights-bd7",
+   "lolli",
+   "ulvestad",
+   "fritz",
+   "h6-trap"
+  ]
+ },
+ {
+  "san": "Qd7",
+  "uci": "d8d7",
+  "p": {
+   "1100": 0.105,
+   "1500": 0.139,
+   "1900": 0.181
+  },
+  "loss": 101,
+  "evalAfter": 390,
+  "refutation": [
+   "Bxc5",
+   "dxc5",
+   "fxg3",
+   "O-O-O",
+   "Nd2",
+   "Na5",
+   "Rf5",
+   "Nxe4"
+  ],
+  "best": "Bxe3",
+  "fen": "r2qk2r/ppp2pp1/2np1n2/2b1p1N1/2B1P3/2PPB1p1/PP3PP1/RN1Q1RK1 b kq - 1 10",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Bc5",
+   "c3",
+   "Nf6",
+   "d3",
+   "d6",
+   "O-O",
+   "Bg4",
+   "h3",
+   "h5",
+   "hxg4",
+   "hxg4",
+   "Ng5",
+   "g3",
+   "Be3"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.c3 Nf6 5.d3 d6 6.O-O Bg4 7.h3 h5 8.hxg4 hxg4 9.Ng5 g3 10.Be3",
+  "learner": "white",
+  "lines": [
+   "h5-trap"
+  ]
+ },
+ {
+  "san": "e4",
+  "uci": "e5e4",
+  "p": {
+   "1100": 0.063,
+   "1500": 0.039,
+   "1900": 0.017
+  },
+  "loss": 290,
+  "evalAfter": 328,
+  "refutation": [
+   "dxe4",
+   "Ne7",
+   "Nbd2",
+   "Ng6",
+   "h3",
+   "c6",
+   "Re1",
+   "cxd5"
+  ],
+  "best": "Nxd5",
+  "fen": "r1bq1rk1/ppp2ppp/2n2n2/2bPp3/2B5/2PP1N2/PP3PPP/RNBQ1RK1 b - - 0 7",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Bc5",
+   "c3",
+   "Nf6",
+   "d3",
+   "O-O",
+   "O-O",
+   "d5",
+   "exd5"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.c3 Nf6 5.d3 O-O 6.O-O d5 7.exd5",
+  "learner": "white",
+  "lines": [
+   "pianissimo-d5"
+  ]
+ },
+ {
+  "san": "Qe7",
+  "uci": "d8e7",
+  "p": {
+   "1100": 0.123,
+   "1500": 0.085,
+   "1900": 0.18
+  },
+  "loss": 100,
+  "evalAfter": 389,
+  "refutation": [
+   "Bxf7+",
+   "Kd8",
+   "Nd2",
+   "Bxe3",
+   "fxe3",
+   "Rh6",
+   "Qf3",
+   "Nh7"
+  ],
+  "best": "Bxe3",
+  "fen": "r2qk2r/ppp2pp1/2np1n2/2b1p1N1/2B1P3/2PPB1p1/PP3PP1/RN1Q1RK1 b kq - 1 10",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Bc5",
+   "c3",
+   "Nf6",
+   "d3",
+   "d6",
+   "O-O",
+   "Bg4",
+   "h3",
+   "h5",
+   "hxg4",
+   "hxg4",
+   "Ng5",
+   "g3",
+   "Be3"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.c3 Nf6 5.d3 d6 6.O-O Bg4 7.h3 h5 8.hxg4 hxg4 9.Ng5 g3 10.Be3",
+  "learner": "white",
+  "lines": [
+   "h5-trap"
+  ]
+ },
+ {
+  "san": "O-O",
+  "uci": "e8g8",
+  "p": {
+   "1100": 0.052,
+   "1500": 0.028,
+   "1900": 0.016
+  },
+  "loss": 344,
+  "evalAfter": 528,
+  "refutation": [
+   "g3",
+   "Qd7",
+   "Bb3",
+   "a5",
+   "Kg2",
+   "Ne7",
+   "Rh1",
+   "a4"
+  ],
+  "best": "Ke7",
+  "fen": "r2qk2r/ppp2pp1/2np1n2/2b1p1N1/2B1P1p1/2PP4/PP3PP1/RNBQ1RK1 b kq - 1 9",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Bc5",
+   "c3",
+   "Nf6",
+   "d3",
+   "d6",
+   "O-O",
+   "Bg4",
+   "h3",
+   "h5",
+   "hxg4",
+   "hxg4",
+   "Ng5"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.c3 Nf6 5.d3 d6 6.O-O Bg4 7.h3 h5 8.hxg4 hxg4 9.Ng5",
+  "learner": "white",
+  "lines": [
+   "h5-trap"
+  ]
+ },
+ {
+  "san": "Bxh3",
+  "uci": "g4h3",
+  "p": {
+   "1100": 0.056,
+   "1500": 0.012,
+   "1900": 0.011
+  },
+  "loss": 314,
+  "evalAfter": 364,
+  "refutation": [
+   "gxh3",
+   "Qd7",
+   "Kh2",
+   "a6",
+   "Ng1",
+   "Ba7",
+   "b4",
+   "O-O-O"
+  ],
+  "best": "Bh5",
+  "fen": "r2qk2r/ppp2ppp/2np1n2/2b1p3/2B1P1b1/2PP1N1P/PP3PP1/RNBQ1RK1 b kq - 0 7",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Bc5",
+   "c3",
+   "Nf6",
+   "d3",
+   "d6",
+   "O-O",
+   "Bg4",
+   "h3"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.c3 Nf6 5.d3 d6 6.O-O Bg4 7.h3",
+  "learner": "white",
+  "lines": [
+   "piano-bg4",
+   "h5-trap"
+  ]
+ },
+ {
+  "san": "Nd4",
+  "uci": "c6d4",
+  "p": {
+   "1100": 0.103,
+   "1500": 0.12,
+   "1900": 0.108
+  },
+  "loss": 143,
+  "evalAfter": 211,
+  "refutation": [
+   "c3",
+   "Nxb3",
+   "axb3",
+   "Bb6",
+   "d4",
+   "d6",
+   "Nd2",
+   "Bg4"
+  ],
+  "best": "Qe8",
+  "fen": "r1bq1r2/ppppk1pp/2n2n2/2b1p1N1/4P3/1B6/PPPP1PPP/RNBQ1RK1 b - - 4 7",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Nf6",
+   "Ng5",
+   "Bc5",
+   "Bxf7+",
+   "Ke7",
+   "Bb3",
+   "Rf8",
+   "O-O"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 Bc5 5.Bxf7+ Ke7 6.Bb3 Rf8 7.O-O",
+  "learner": "white",
+  "lines": [
+   "traxler"
+  ]
+ },
+ {
+  "san": "Bc5",
+  "uci": "f8c5",
+  "p": {
+   "1100": 0.053,
+   "1500": 0.017,
+   "1900": 0.009
+  },
+  "loss": 322,
+  "evalAfter": 422,
+  "refutation": [
+   "Bxd5+",
+   "Kd7",
+   "Bxc6+",
+   "bxc6",
+   "Qf5+",
+   "Ke8",
+   "Qxe5+",
+   "Qe7"
+  ],
+  "best": "Nb4",
+  "fen": "r1bq1b1r/ppp3pp/2n1k3/3np3/2B5/2N2Q2/PPPP1PPP/R1B1K2R b KQ - 3 8",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Nf6",
+   "Ng5",
+   "d5",
+   "exd5",
+   "Nxd5",
+   "Nxf7",
+   "Kxf7",
+   "Qf3+",
+   "Ke6",
+   "Nc3"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Nxd5 6.Nxf7 Kxf7 7.Qf3+ Ke6 8.Nc3",
+  "learner": "white",
+  "lines": [
+   "fried-liver"
+  ]
+ },
+ {
+  "san": "Bc5",
+  "uci": "f8c5",
+  "p": {
+   "1100": 0.106,
+   "1500": 0.071,
+   "1900": 0.101
+  },
+  "loss": 158,
+  "evalAfter": 238,
+  "refutation": [
+   "Nf7",
+   "Qe7",
+   "Nxh8",
+   "Ng4",
+   "g3",
+   "d5",
+   "Bxd5",
+   "Bxf2+"
+  ],
+  "best": "d5",
+  "fen": "r1bqkb1r/pppp2pp/2n2n2/4ppN1/2B1P3/3P4/PPP2PPP/RNBQK2R b KQkq - 2 5",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "f5",
+   "d3",
+   "Nf6",
+   "Ng5"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 f5 4.d3 Nf6 5.Ng5",
+  "learner": "white",
+  "lines": [
+   "rousseau"
+  ]
+ },
+ {
+  "san": "h6",
+  "uci": "h7h6",
+  "p": {
+   "1100": 0.097,
+   "1500": 0.132,
+   "1900": 0.156
+  },
+  "loss": 106,
+  "evalAfter": 188,
+  "refutation": [
+   "Nxf7",
+   "Kxf7",
+   "Qf3+",
+   "Qf6",
+   "Bxd5+",
+   "Ke7",
+   "Bxc6",
+   "bxc6"
+  ],
+  "best": "Nxd4",
+  "fen": "r1bqkb1r/ppp2ppp/2n5/3np1N1/2BP4/8/PPP2PPP/RNBQK2R b KQkq - 0 6",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Nf6",
+   "Ng5",
+   "d5",
+   "exd5",
+   "Nxd5",
+   "d4"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Nxd5 6.d4",
+  "learner": "white",
+  "lines": [
+   "lolli"
+  ]
+ },
+ {
+  "san": "Na5",
+  "uci": "c6a5",
+  "p": {
+   "1100": 0.054,
+   "1500": 0.025,
+   "1900": 0.015
+  },
+  "loss": 296,
+  "evalAfter": 389,
+  "refutation": [
+   "Nxe5",
+   "f6",
+   "Qh5+",
+   "Kf8",
+   "Qf3",
+   "Ke8",
+   "Bf7+",
+   "Kf8"
+  ],
+  "best": "d6",
+  "fen": "r1b1k1nr/ppppqppp/1bn5/4p3/2BPP3/2P2N2/PP3PPP/RNBQ1RK1 b kq - 2 6",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Bc5",
+   "c3",
+   "Qe7",
+   "d4",
+   "Bb6",
+   "O-O"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.c3 Qe7 5.d4 Bb6 6.O-O",
+  "learner": "white",
+  "lines": [
+   "piano-qe7"
+  ]
+ },
+ {
+  "san": "Nxd5",
+  "uci": "f6d5",
+  "p": {
+   "1100": 0.079,
+   "1500": 0.075,
+   "1900": 0.034
+  },
+  "loss": 202,
+  "evalAfter": 212,
+  "refutation": [
+   "Nxd5",
+   "Bxb5",
+   "Qxe5",
+   "Rc8",
+   "Nxe7",
+   "Qxe7",
+   "Qxe7+",
+   "Kxe7"
+  ],
+  "best": "Bxb5",
+  "fen": "r2qk2r/pppbbppp/5n2/nB1Pp1N1/8/2N5/PPPPQPPP/R1B1K2R b KQkq - 6 8",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Nf6",
+   "Ng5",
+   "d5",
+   "exd5",
+   "Na5",
+   "Bb5+",
+   "Bd7",
+   "Qe2",
+   "Be7",
+   "Nc3"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Na5 6.Bb5+ Bd7 7.Qe2 Be7 8.Nc3",
+  "learner": "white",
+  "lines": [
+   "two-knights-bd7"
+  ]
+ },
+ {
+  "san": "Bg4",
+  "uci": "c8g4",
+  "p": {
+   "1100": 0.146,
+   "1500": 0.072,
+   "1900": 0.052
+  },
+  "loss": 109,
+  "evalAfter": 154,
+  "refutation": [
+   "f3",
+   "Bd7",
+   "cxd4",
+   "exd4",
+   "Qb3",
+   "Bd6",
+   "d3",
+   "a5"
+  ],
+  "best": "Nxd5",
+  "fen": "r1bqkb1r/p1p2ppp/5n2/1p1Pp1N1/3n4/2P5/PP1P1PPP/RNBQKB1R b KQkq - 1 7",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Nf6",
+   "Ng5",
+   "d5",
+   "exd5",
+   "Nd4",
+   "c3",
+   "b5",
+   "Bf1"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Nd4 6.c3 b5 7.Bf1",
+  "learner": "white",
+  "lines": [
+   "fritz"
+  ]
+ },
+ {
+  "san": "Qe7",
+  "uci": "d8e7",
+  "p": {
+   "1100": 0.082,
+   "1500": 0.082,
+   "1900": 0.042
+  },
+  "loss": 193,
+  "evalAfter": 198,
+  "refutation": [
+   "O-O",
+   "Qd8",
+   "Re1",
+   "h6",
+   "Bf4",
+   "O-O",
+   "Qd2",
+   "Kh8"
+  ],
+  "best": "Nxe4",
+  "fen": "r1bqk2r/ppp2ppp/1bnp1n2/8/2BPP3/2N2N1P/PP3PP1/R1BQK2R b KQkq - 0 8",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Bc5",
+   "c3",
+   "d6",
+   "d4",
+   "exd4",
+   "cxd4",
+   "Bb6",
+   "Nc3",
+   "Nf6",
+   "h3"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.c3 d6 5.d4 exd4 6.cxd4 Bb6 7.Nc3 Nf6 8.h3",
+  "learner": "white",
+  "lines": [
+   "piano-d6"
+  ]
+ },
+ {
+  "san": "Ng4",
+  "uci": "f6g4",
+  "p": {
+   "1100": 0.085,
+   "1500": 0.034,
+   "1900": 0.013
+  },
+  "loss": 172,
+  "evalAfter": 242,
+  "refutation": [
+   "d4",
+   "exd4",
+   "Nd5+",
+   "Ke8",
+   "h3",
+   "h6",
+   "Nh7",
+   "Rh8"
+  ],
+  "best": "Qe8",
+  "fen": "r1bq1r2/ppp1k1pp/2np1n2/2b1p1N1/4P3/1BN5/PPPP1PPP/R1BQ1RK1 b - - 1 8",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Nf6",
+   "Ng5",
+   "Bc5",
+   "Bxf7+",
+   "Ke7",
+   "Bb3",
+   "Rf8",
+   "O-O",
+   "d6",
+   "Nc3"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 Bc5 5.Bxf7+ Ke7 6.Bb3 Rf8 7.O-O d6 8.Nc3",
+  "learner": "white",
+  "lines": [
+   "traxler"
+  ]
+ },
+ {
+  "san": "f6",
+  "uci": "f7f6",
+  "p": {
+   "1100": 0.099,
+   "1500": 0.034,
+   "1900": 0.029
+  },
+  "loss": 145,
+  "evalAfter": 322,
+  "refutation": [
+   "Re1+",
+   "Be7",
+   "Nc3",
+   "dxc3",
+   "Bxd5",
+   "fxg5",
+   "Bxg5",
+   "cxb2"
+  ],
+  "best": "Ne5",
+  "fen": "r1bqkb1r/ppp2ppp/2n5/3n2N1/2Bp4/8/PPP2PPP/RNBQ1RK1 b kq - 1 7",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Nf6",
+   "Ng5",
+   "d5",
+   "exd5",
+   "Nxd5",
+   "d4",
+   "exd4",
+   "O-O"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Nxd5 6.d4 exd4 7.O-O",
+  "learner": "white",
+  "lines": [
+   "lolli"
+  ]
+ },
+ {
+  "san": "d5",
+  "uci": "d6d5",
+  "p": {
+   "1100": 0.142,
+   "1500": 0.029,
+   "1900": 0.023
+  },
+  "loss": 100,
+  "evalAfter": 120,
+  "refutation": [
+   "exd5",
+   "Nxd5",
+   "Nxe5",
+   "Nxe5",
+   "Rxe5",
+   "c6",
+   "d4",
+   "Bd6"
+  ],
+  "best": "Ba7",
+  "fen": "r1bq1rk1/1pp2ppp/2np1n2/p1b1p3/2B1P3/2PP1N1P/PP3PP1/RNBQR1K1 b - - 0 8",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Bc5",
+   "c3",
+   "Nf6",
+   "d3",
+   "O-O",
+   "O-O",
+   "d6",
+   "Re1",
+   "a5",
+   "h3"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.c3 Nf6 5.d3 O-O 6.O-O d6 7.Re1 a5 8.h3",
+  "learner": "white",
+  "lines": [
+   "piano-a5"
+  ]
+ },
+ {
+  "san": "Bg4",
+  "uci": "c8g4",
+  "p": {
+   "1100": 0.08,
+   "1500": 0.017,
+   "1900": 0.009
+  },
+  "loss": 176,
+  "evalAfter": 224,
+  "refutation": [
+   "Bxf7+",
+   "Ke7",
+   "f3",
+   "h6",
+   "fxg4",
+   "hxg5",
+   "Bc4",
+   "Qd7"
+  ],
+  "best": "d5",
+  "fen": "r1bqkb1r/ppp2ppp/2np1n2/4p1N1/2B1P3/2P5/PP1P1PPP/RNBQK2R b KQkq - 2 5",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "d6",
+   "c3",
+   "Nf6",
+   "Ng5"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 d6 4.c3 Nf6 5.Ng5",
+  "learner": "white",
+  "lines": [
+   "semi-italian-ng5"
+  ]
+ },
+ {
+  "san": "d5",
+  "uci": "d6d5",
+  "p": {
+   "1100": 0.091,
+   "1500": 0.026,
+   "1900": 0.014
+  },
+  "loss": 154,
+  "evalAfter": 168,
+  "refutation": [
+   "exd5",
+   "Nxd5",
+   "Nxe5",
+   "Nxe5",
+   "Rxe5",
+   "Be6",
+   "d4",
+   "c6"
+  ],
+  "best": "Be6",
+  "fen": "r1bq1rk1/bpp2pp1/p1np1n1p/4p3/P1B1P3/2PP1N1P/1P1N1PP1/R1BQR1K1 b - - 1 10",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Bc5",
+   "c3",
+   "Nf6",
+   "d3",
+   "d6",
+   "O-O",
+   "O-O",
+   "Re1",
+   "a6",
+   "a4",
+   "Ba7",
+   "h3",
+   "h6",
+   "Nbd2"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.c3 Nf6 5.d3 d6 6.O-O O-O 7.Re1 a6 8.a4 Ba7 9.h3 h6 10.Nbd2",
+  "learner": "white",
+  "lines": [
+   "pianissimo-main"
+  ]
+ },
+ {
+  "san": "Qd5",
+  "uci": "d8d5",
+  "p": {
+   "1100": 0.081,
+   "1500": 0.074,
+   "1900": 0.033
+  },
+  "loss": 171,
+  "evalAfter": 145,
+  "refutation": [
+   "d4",
+   "exd3",
+   "Nxd3",
+   "Bd6",
+   "O-O",
+   "O-O",
+   "b3",
+   "Ba6"
+  ],
+  "best": "Bc5",
+  "fen": "r1bqkb1r/p4pp1/2p2n1p/n3N3/4p3/8/PPPPBPPP/RNBQK2R b KQkq - 1 10",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Nf6",
+   "Ng5",
+   "d5",
+   "exd5",
+   "Na5",
+   "Bb5+",
+   "c6",
+   "dxc6",
+   "bxc6",
+   "Be2",
+   "h6",
+   "Nf3",
+   "e4",
+   "Ne5"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Na5 6.Bb5+ c6 7.dxc6 bxc6 8.Be2 h6 9.Nf3 e4 10.Ne5",
+  "learner": "white",
+  "lines": [
+   "two-knights-na5"
+  ]
+ },
+ {
+  "san": "Nd4",
+  "uci": "c6d4",
+  "p": {
+   "1100": 0.051,
+   "1500": 0.01,
+   "1900": 0
+  },
+  "loss": 267,
+  "evalAfter": 347,
+  "refutation": [
+   "Nxe5",
+   "Qf6",
+   "Nf7",
+   "b5",
+   "Bd5",
+   "c6",
+   "Nxh8",
+   "cxd5"
+  ],
+  "best": "Nf6",
+  "fen": "r1bqkbnr/pppp2pp/2n5/4pp2/2B1P3/3P1N2/PPP2PPP/RNBQK2R b KQkq - 0 4",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "f5",
+   "d3"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 f5 4.d3",
+  "learner": "white",
+  "lines": [
+   "rousseau"
+  ]
+ },
+ {
+  "san": "Be6",
+  "uci": "c8e6",
+  "p": {
+   "1100": 0.099,
+   "1500": 0.127,
+   "1900": 0.047
+  },
+  "loss": 105,
+  "evalAfter": 291,
+  "refutation": [
+   "Re1",
+   "Qd6",
+   "Nxf7",
+   "Kxf7",
+   "Qf3+",
+   "Ke7",
+   "Bxd5",
+   "Ne5"
+  ],
+  "best": "Ne5",
+  "fen": "r1bqkb1r/ppp2ppp/2n5/3n2N1/2Bp4/8/PPP2PPP/RNBQ1RK1 b kq - 1 7",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Nf6",
+   "Ng5",
+   "d5",
+   "exd5",
+   "Nxd5",
+   "d4",
+   "exd4",
+   "O-O"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Nxd5 6.d4 exd4 7.O-O",
+  "learner": "white",
+  "lines": [
+   "lolli"
+  ]
+ },
+ {
+  "san": "d5",
+  "uci": "d6d5",
+  "p": {
+   "1100": 0.125,
+   "1500": 0.031,
+   "1900": 0.022
+  },
+  "loss": 105,
+  "evalAfter": 131,
+  "refutation": [
+   "exd5",
+   "Nxd5",
+   "Nxe5",
+   "Nxe5",
+   "Rxe5",
+   "c6",
+   "d4",
+   "Bd6"
+  ],
+  "best": "Bd7",
+  "fen": "r1bq1rk1/1pp2pp1/2np1n1p/p1b1p3/2B1P3/2PP1N1P/PP1N1PP1/R1BQR1K1 b - - 1 9",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Bc5",
+   "c3",
+   "Nf6",
+   "d3",
+   "O-O",
+   "O-O",
+   "d6",
+   "Re1",
+   "a5",
+   "h3",
+   "h6",
+   "Nbd2"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.c3 Nf6 5.d3 O-O 6.O-O d6 7.Re1 a5 8.h3 h6 9.Nbd2",
+  "learner": "white",
+  "lines": [
+   "piano-a5"
+  ]
+ },
+ {
+  "san": "d5",
+  "uci": "d6d5",
+  "p": {
+   "1100": 0.103,
+   "1500": 0.023,
+   "1900": 0.016
+  },
+  "loss": 120,
+  "evalAfter": 133,
+  "refutation": [
+   "exd5",
+   "Nxd5",
+   "Nxe5",
+   "Nxe5",
+   "Rxe5",
+   "c6",
+   "Nd2",
+   "Nb6"
+  ],
+  "best": "h6",
+  "fen": "r1bq1rk1/bpp2ppp/p1np1n2/4p3/P1B1P3/2PP1N1P/1P3PP1/RNBQR1K1 b - - 0 9",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Bc5",
+   "c3",
+   "Nf6",
+   "d3",
+   "d6",
+   "O-O",
+   "O-O",
+   "Re1",
+   "a6",
+   "a4",
+   "Ba7",
+   "h3"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.c3 Nf6 5.d3 d6 6.O-O O-O 7.Re1 a6 8.a4 Ba7 9.h3",
+  "learner": "white",
+  "lines": [
+   "pianissimo-main"
+  ]
+ },
+ {
+  "san": "Bd6",
+  "uci": "f8d6",
+  "p": {
+   "1100": 0.031,
+   "1500": 0.038,
+   "1900": 0.081
+  },
+  "loss": 149,
+  "evalAfter": 197,
+  "refutation": [
+   "Bc6",
+   "Bg4",
+   "f3",
+   "e4",
+   "fxg4",
+   "h5",
+   "h3",
+   "hxg4"
+  ],
+  "best": "Rb8",
+  "fen": "r1bk1b1r/p1p2ppp/8/1B1np1q1/3P4/8/PP1P1PPP/RNBQ1RK1 b - - 2 10",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Nf6",
+   "Ng5",
+   "d5",
+   "exd5",
+   "Nd4",
+   "c3",
+   "b5",
+   "Bf1",
+   "Nxd5",
+   "cxd4",
+   "Qxg5",
+   "Bxb5+",
+   "Kd8",
+   "O-O"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Nd4 6.c3 b5 7.Bf1 Nxd5 8.cxd4 Qxg5 9.Bxb5+ Kd8 10.O-O",
+  "learner": "white",
+  "lines": [
+   "fritz"
+  ]
+ },
+ {
+  "san": "Nh5",
+  "uci": "f6h5",
+  "p": {
+   "1100": 0.055,
+   "1500": 0.065,
+   "1900": 0.032
+  },
+  "loss": 184,
+  "evalAfter": 206,
+  "refutation": [
+   "d4",
+   "Bb6",
+   "d5",
+   "Na7",
+   "Bf1",
+   "Bd7",
+   "Nc4",
+   "Nf6"
+  ],
+  "best": "Qb8",
+  "fen": "r2q1rk1/1pp2pp1/2npbn1p/pBb1p3/4P3/2PP1N1P/PP1N1PP1/R1BQR1K1 b - - 3 10",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Bc5",
+   "c3",
+   "Nf6",
+   "d3",
+   "O-O",
+   "O-O",
+   "d6",
+   "Re1",
+   "a5",
+   "h3",
+   "h6",
+   "Nbd2",
+   "Be6",
+   "Bb5"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.c3 Nf6 5.d3 O-O 6.O-O d6 7.Re1 a5 8.h3 h6 9.Nbd2 Be6 10.Bb5",
+  "learner": "white",
+  "lines": [
+   "piano-a5"
+  ]
+ },
+ {
+  "san": "Nd4",
+  "uci": "c6d4",
+  "p": {
+   "1100": 0.072,
+   "1500": 0.092,
+   "1900": 0.068
+  },
+  "loss": 128,
+  "evalAfter": 745,
+  "refutation": [
+   "Bf7+",
+   "Kd8",
+   "O-O",
+   "d5",
+   "d3",
+   "Bg4",
+   "f3",
+   "Nxc2"
+  ],
+  "best": "d5",
+  "fen": "r1b1kb1N/ppppq1p1/2n2n1p/4p3/2B1P3/8/PPPP1PPP/RNBQK2R b KQq - 0 6",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Nf6",
+   "Ng5",
+   "h6",
+   "Nxf7",
+   "Qe7",
+   "Nxh8"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 h6 5.Nxf7 Qe7 6.Nxh8",
+  "learner": "white",
+  "lines": [
+   "h6-trap"
+  ]
+ },
+ {
+  "san": "b5",
+  "uci": "b7b5",
+  "p": {
+   "1100": 0.085,
+   "1500": 0.008,
+   "1900": 0.001
+  },
+  "loss": 127,
+  "evalAfter": 141,
+  "refutation": [
+   "axb5",
+   "axb5",
+   "Bxb5",
+   "Ne7",
+   "Ra3",
+   "Bb7",
+   "b4",
+   "Ng6"
+  ],
+  "best": "Be6",
+  "fen": "r1bq1rk1/bpp2pp1/p1np1n1p/4p3/P1B1P3/2PP1N1P/1P1N1PP1/R1BQR1K1 b - - 1 10",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Bc5",
+   "c3",
+   "Nf6",
+   "d3",
+   "d6",
+   "O-O",
+   "O-O",
+   "Re1",
+   "a6",
+   "a4",
+   "Ba7",
+   "h3",
+   "h6",
+   "Nbd2"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.c3 Nf6 5.d3 d6 6.O-O O-O 7.Re1 a6 8.a4 Ba7 9.h3 h6 10.Nbd2",
+  "learner": "white",
+  "lines": [
+   "pianissimo-main"
+  ]
+ },
+ {
+  "san": "h6",
+  "uci": "h7h6",
+  "p": {
+   "1100": 0.051,
+   "1500": 0.077,
+   "1900": 0.015
+  },
+  "loss": 140,
+  "evalAfter": 166,
+  "refutation": [
+   "d4",
+   "exd4",
+   "cxd4",
+   "Bb6",
+   "d5",
+   "Nce7",
+   "a4",
+   "a5"
+  ],
+  "best": "Nf6",
+  "fen": "r1bqk1nr/pppp1ppp/2n5/2b1p3/2B1P3/2P2N2/PP1P1PPP/RNBQK2R b KQkq - 0 4",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Bc5",
+   "c3"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.c3",
+  "learner": "white",
+  "lines": [
+   "pianissimo-main",
+   "pianissimo-d5",
+   "piano-qe7",
+   "piano-d6",
+   "piano-a5",
+   "piano-bb6",
+   "piano-bg4",
+   "h5-trap"
+  ]
+ },
+ {
+  "san": "Bd6",
+  "uci": "c5d6",
+  "p": {
+   "1100": 0.066,
+   "1500": 0.054,
+   "1900": 0.012
+  },
+  "loss": 156,
+  "evalAfter": 239,
+  "refutation": [
+   "O-O",
+   "b6",
+   "b4",
+   "Nf6",
+   "Nh4",
+   "g6",
+   "Re1",
+   "Bb7"
+  ],
+  "best": "Bb6",
+  "fen": "r1b1k1nr/ppppqppp/2n5/2b1p3/2BPP3/2P2N2/PP3PPP/RNBQK2R b KQkq - 0 5",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Bc5",
+   "c3",
+   "Qe7",
+   "d4"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.c3 Qe7 5.d4",
+  "learner": "white",
+  "lines": [
+   "piano-qe7"
+  ]
+ },
+ {
+  "san": "b6",
+  "uci": "b7b6",
+  "p": {
+   "1100": 0.085,
+   "1500": 0.012,
+   "1900": 0.002
+  },
+  "loss": 116,
+  "evalAfter": 144,
+  "refutation": [
+   "d4",
+   "exd4",
+   "cxd4",
+   "Bb4",
+   "Nc3",
+   "h6",
+   "Bd3",
+   "Ba6"
+  ],
+  "best": "Ba7",
+  "fen": "r1bq1rk1/1pp2ppp/2np1n2/p1b1p3/2B1P3/2PP1N1P/PP3PP1/RNBQR1K1 b - - 0 8",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Bc5",
+   "c3",
+   "Nf6",
+   "d3",
+   "O-O",
+   "O-O",
+   "d6",
+   "Re1",
+   "a5",
+   "h3"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.c3 Nf6 5.d3 O-O 6.O-O d6 7.Re1 a5 8.h3",
+  "learner": "white",
+  "lines": [
+   "piano-a5"
+  ]
+ },
+ {
+  "san": "Nxe4",
+  "uci": "f6e4",
+  "p": {
+   "1100": 0.061,
+   "1500": 0.009,
+   "1900": 0.008
+  },
+  "loss": 159,
+  "evalAfter": 238,
+  "refutation": [
+   "Nxf7",
+   "Qh4",
+   "Qe2",
+   "Nf6",
+   "g3",
+   "Qh3",
+   "Nxh8",
+   "d5"
+  ],
+  "best": "d5",
+  "fen": "r1bqkb1r/ppp2ppp/2np1n2/4p1N1/2B1P3/2P5/PP1P1PPP/RNBQK2R b KQkq - 2 5",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "d6",
+   "c3",
+   "Nf6",
+   "Ng5"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 d6 4.c3 Nf6 5.Ng5",
+  "learner": "white",
+  "lines": [
+   "semi-italian-ng5"
+  ]
+ },
+ {
+  "san": "Qf6",
+  "uci": "d8f6",
+  "p": {
+   "1100": 0.061,
+   "1500": 0.041,
+   "1900": 0.009
+  },
+  "loss": 147,
+  "evalAfter": 192,
+  "refutation": [
+   "Nd5",
+   "Qd8",
+   "Nxb6",
+   "axb6",
+   "Ng5",
+   "Nh6",
+   "O-O",
+   "O-O"
+  ],
+  "best": "Nf6",
+  "fen": "r1bqk1nr/ppp2ppp/1bnp4/8/2BPP3/2N2N2/PP3PPP/R1BQK2R b KQkq - 2 7",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Bc5",
+   "c3",
+   "d6",
+   "d4",
+   "exd4",
+   "cxd4",
+   "Bb6",
+   "Nc3"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.c3 d6 5.d4 exd4 6.cxd4 Bb6 7.Nc3",
+  "learner": "white",
+  "lines": [
+   "piano-d6"
+  ]
+ },
+ {
+  "san": "Nxe4",
+  "uci": "f6e4",
+  "p": {
+   "1100": 0.072,
+   "1500": 0.037,
+   "1900": 0.039
+  },
+  "loss": 120,
+  "evalAfter": 134,
+  "refutation": [
+   "Bxf7+",
+   "Ke7",
+   "d4",
+   "h6",
+   "Nxe4",
+   "Kxf7",
+   "dxe5",
+   "d6"
+  ],
+  "best": "d5",
+  "fen": "r1bqkb1r/pppp1ppp/2n2n2/4p1N1/2B1P3/8/PPPP1PPP/RNBQK2R b KQkq - 5 4",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Nf6",
+   "Ng5"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5",
+  "learner": "white",
+  "lines": [
+   "two-knights-na5",
+   "fried-liver",
+   "traxler",
+   "two-knights-bd7",
+   "lolli",
+   "ulvestad",
+   "fritz",
+   "h6-trap"
+  ]
+ },
+ {
+  "san": "b5",
+  "uci": "b7b5",
+  "p": {
+   "1100": 0.073,
+   "1500": 0.008,
+   "1900": 0.001
+  },
+  "loss": 113,
+  "evalAfter": 136,
+  "refutation": [
+   "axb5",
+   "axb5",
+   "Bxb5",
+   "Bd7",
+   "Be3",
+   "Bxe3",
+   "Nxe3",
+   "Rxa1"
+  ],
+  "best": "Be6",
+  "fen": "r1bqr1k1/bpp2pp1/p1np1n1p/4p3/P1B1P3/2PP1N1P/1P3PP1/R1BQRNK1 b - - 3 11",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Bc5",
+   "c3",
+   "Nf6",
+   "d3",
+   "d6",
+   "O-O",
+   "O-O",
+   "Re1",
+   "a6",
+   "a4",
+   "Ba7",
+   "h3",
+   "h6",
+   "Nbd2",
+   "Re8",
+   "Nf1"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.c3 Nf6 5.d3 d6 6.O-O O-O 7.Re1 a6 8.a4 Ba7 9.h3 h6 10.Nbd2 Re8 11.Nf1",
+  "learner": "white",
+  "lines": [
+   "pianissimo-main"
+  ]
+ },
+ {
+  "san": "Ke7",
+  "uci": "f7e7",
+  "p": {
+   "1100": 0.06,
+   "1500": 0.045,
+   "1900": 0.024
+  },
+  "loss": 137,
+  "evalAfter": 243,
+  "refutation": [
+   "Bxd5",
+   "Nd4",
+   "Qf7+",
+   "Kd6",
+   "Na3",
+   "Qe7",
+   "Nc4+",
+   "Kd7"
+  ],
+  "best": "Ke6",
+  "fen": "r1bq1b1r/ppp2kpp/2n5/3np3/2B5/5Q2/PPPP1PPP/RNB1K2R b KQ - 1 7",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Nf6",
+   "Ng5",
+   "d5",
+   "exd5",
+   "Nxd5",
+   "Nxf7",
+   "Kxf7",
+   "Qf3+"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Nxd5 6.Nxf7 Kxf7 7.Qf3+",
+  "learner": "white",
+  "lines": [
+   "fried-liver"
+  ]
+ },
+ {
+  "san": "fxe4",
+  "uci": "f5e4",
+  "p": {
+   "1100": 0.054,
+   "1500": 0.037,
+   "1900": 0.04
+  },
+  "loss": 143,
+  "evalAfter": 185,
+  "refutation": [
+   "Nf7",
+   "Qe7",
+   "Bg5",
+   "d5",
+   "Bxd5",
+   "Qb4+",
+   "c3",
+   "Qxb2"
+  ],
+  "best": "d5",
+  "fen": "r1bqkb1r/pppp2pp/2n2n2/4ppN1/2B1P3/3P4/PPP2PPP/RNBQK2R b KQkq - 2 5",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "f5",
+   "d3",
+   "Nf6",
+   "Ng5"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 f5 4.d3 Nf6 5.Ng5",
+  "learner": "white",
+  "lines": [
+   "rousseau"
+  ]
+ },
+ {
+  "san": "f6",
+  "uci": "f7f6",
+  "p": {
+   "1100": 0.052,
+   "1500": 0.01,
+   "1900": 0.003
+  },
+  "loss": 147,
+  "evalAfter": 168,
+  "refutation": [
+   "d4",
+   "d6",
+   "a4",
+   "Be6",
+   "d5",
+   "Bf7",
+   "a5",
+   "Nd7"
+  ],
+  "best": "Nc6",
+  "fen": "rnbqkbnr/pppp1ppp/8/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R b KQkq - 1 2",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3"
+  ],
+  "moves": "1.e4 e5 2.Nf3",
+  "learner": "white",
+  "lines": [
+   "pianissimo-main",
+   "pianissimo-d5",
+   "piano-qe7",
+   "piano-d6",
+   "piano-a5",
+   "piano-bb6",
+   "piano-bg4",
+   "two-knights-na5",
+   "fried-liver",
+   "traxler",
+   "two-knights-bd7",
+   "lolli",
+   "ulvestad",
+   "fritz",
+   "hungarian",
+   "semi-italian",
+   "semi-italian-ng5",
+   "blackburne-shilling",
+   "legal-trap",
+   "h5-trap",
+   "h6-trap",
+   "rousseau"
+  ]
+ },
+ {
+  "san": "Na5",
+  "uci": "c6a5",
+  "p": {
+   "1100": 0.055,
+   "1500": 0.027,
+   "1900": 0.013
+  },
+  "loss": 123,
+  "evalAfter": 206,
+  "refutation": [
+   "Bb5+",
+   "Bd7",
+   "Bxd7+",
+   "Qxd7",
+   "dxe5",
+   "O-O-O",
+   "exd6",
+   "Qxd6"
+  ],
+  "best": "Nf6",
+  "fen": "r1b1k1nr/ppp1qppp/1bnp4/4p3/2BPP3/2P2N1P/PP3PP1/RNBQ1RK1 b kq - 0 7",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Bc5",
+   "c3",
+   "Qe7",
+   "d4",
+   "Bb6",
+   "O-O",
+   "d6",
+   "h3"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.c3 Qe7 5.d4 Bb6 6.O-O d6 7.h3",
+  "learner": "white",
+  "lines": [
+   "piano-qe7"
+  ]
+ },
+ {
+  "san": "Nxd4",
+  "uci": "c6d4",
+  "p": {
+   "1100": 0.055,
+   "1500": 0.018,
+   "1900": 0.015
+  },
+  "loss": 120,
+  "evalAfter": 176,
+  "refutation": [
+   "Bxf7+",
+   "Kxf7",
+   "Nxe5+",
+   "Kf8",
+   "Qxd4",
+   "Bf6",
+   "Qd5",
+   "Qe7"
+  ],
+  "best": "exd4",
+  "fen": "r1bqk1nr/ppppbppp/2n5/4p3/2BPP3/5N2/PPP2PPP/RNBQK2R b KQkq - 0 4",
+  "path": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Be7",
+   "d4"
+  ],
+  "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Be7 4.d4",
+  "learner": "white",
+  "lines": [
+   "hungarian"
+  ]
+ }
+]

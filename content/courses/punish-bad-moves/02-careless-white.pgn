@@ -1,0 +1,47 @@
+[Title "Forgetting to recapture: 4.Bd2??"]
+[Id "bd2-recapture"]
+[Summary "After ...Bxc3+, White blocks the check instead of taking back. Grab a pawn and attack the rook."]
+[Kind "trap"]
+[Maia "1100=0.446,1500=0.101,1900=0.014"]
+
+1. e4 e6 {A solid French-style move.} 2. Nc3 Bb4 {Pin the knight.} 3. d3 Bxc3+ {[%theory] Take the knight with check, doubling White's pawns. (3...d5 is objectively a little better, but this sets up a very common mistake.)} 4. Bd2?? {Almost half of 1100 players block the check here instead of recapturing with bxc3. But the bishop on c3 is still there, and it's attacking b2!} Bxb2 {Grab the pawn, and now the a1-rook is attacked too. [%cal Gb2a1]} 5. Rb1 {The rook escapes and attacks our bishop.} Bf6 {Retreat to safety. We are a whole piece and a pawn up. Lesson: when your opponent gives check, check whether you can simply take the checking piece.}
+
+[Title "Petrov: the knight left hanging"]
+[Id "petrov-bc4"]
+[Summary "White grabs e5, then forgets the knight is attacked after ...d6. Take it!"]
+[Kind "trap"]
+[Maia "1100=0.107,1500=0.009,1900=0.002"]
+
+1. e4 e5 {Take our share of the centre.} 2. Nf3 Nf6 {We play the Petrov ourselves this time.} 3. Nxe5 d6 {The right way: kick the knight before winning back the pawn. [%cal Gd6e5]} 4. Bc4? {White develops and aims at f7, but forgets the knight on e5 is attacked.} dxe5 {A free knight. Before every move, check: what is attacked?} 5. d3 Be7 {Calm development. We are a piece up for a pawn.}
+
+[Title "Ignoring the attack: Bg5 and ...h6"]
+[Id "bg5-ignored"]
+[Summary "White's bishop pins our knight, we kick it with ...h6, and White just carries on. Take the bishop."]
+[Kind "trap"]
+[Maia "1100=0.06,1500=0.027,1900=0.016"]
+
+1. d4 Nf6 {Develop and control e4.} 2. Bg5 {The bishop pins our knight to the queen.} d5 {Take the centre.} 3. Nf3 h6 {Ask the bishop where it's going. [%cal Gh6g5]} 4. e3?? {White makes a natural move and ignores the threat.} hxg5 {A free bishop. The pawn takes and opens the h-file for our rook too.} 5. Nxg5 e5 {Grab the centre. We are a piece for a pawn up.}
+
+[Title "The pawn pushed too far: 3.e5?"]
+[Id "d6-e5"]
+[Summary "White pushes e5 without support. Trade queens, then win the pawn with ...Ng4."]
+[Kind "trap"]
+[Maia "1100=0.124,1500=0.03,1900=0.009"]
+
+1. e4 d6 {A flexible start: we prepare ...Nf6.} 2. d4 Nf6 {Hit e4.} 3. e5? {White pushes past our knight, but the pawn on e5 has no proper support.} dxe5 {Take.} 4. dxe5 Qxd1+ {Trade queens with check. White's king can't castle any more.} 5. Kxd1 Ng4 {The knight attacks e5 and f2 at once. [%cal Gg4e5,Gg4f2]} 6. Ke1 Nxe5 {We win the pawn and White's king has lost the right to castle.}
+
+[Title "The check that loses a knight: 4.Bb5+?"]
+[Id "bb5-d4"]
+[Summary "Our pawn on d4 attacks the c3-knight. White gives a check instead of moving it. Block, then take."]
+[Kind "trap"]
+[Maia "1100=0.072,1500=0.005,1900=0.009"]
+
+1. e4 e6 {Solid.} 2. Nf3 d5 {Challenge e4.} 3. Nc3 d4 {Our pawn attacks the knight on c3. [%cal Gd4c3]} 4. Bb5+? {Checks are tempting, but this one doesn't deal with the threat.} c6 {Block the check, and now the bishop is attacked as well.} 5. Be2 dxc3 {The knight falls. Always answer the threat first: "Patzer sees a check, patzer gives a check."}
+
+[Title "The long diagonal: ...Qxh1"]
+[Id "qxh1"]
+[Summary "White plays g3 but hasn't put the bishop on g2 yet. Our queen on d5 sees all the way to h1."]
+[Kind "trap"]
+[Maia "1100=0.19,1500=0.113,1900=0.015"]
+
+1. c4 Nf6 {Develop.} 2. g3 {White prepares a fianchetto.} d5 {Take the centre.} 3. cxd5 Qxd5 {Our queen recaptures. Look at the long diagonal: d5, e4, f3, g2, h1. [%cal Gd5h1]} 4. Nc3? {White attacks our queen but forgets that g2 is empty. Nearly 1 in 5 players at 1100 do this.} Qxh1 {Take the rook in the corner.} 5. d4 {White tries to trap our queen.} Qxg1 {Take the knight too, before the queen gets caught.} 6. Be3 e6 {Open a path for the queen to escape via f8's bishop if needed. We are a rook and a knight up.}

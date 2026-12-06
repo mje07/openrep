@@ -32,3 +32,19 @@
 [Kind "trap"]
 
 1. e4 e5 2. Nf3 Nc6 3. Bc4 f5? {The Rousseau Gambit. It weakens Black's king, especially the e6 and g6 squares and the a2–g8 diagonal.} 4. d3 {Simply protect e4 and keep the position under control.} Nf6 5. Ng5 {Aim at the weakened light squares: f7 and e6. [%cal Gg5f7,Gg5e6]} Qe7? {Black protects f7 the clumsy way.} 6. Nf7 {The knight jumps to f7, protected by our bishop, and attacks the h8-rook. Black can't take it without losing the queen to Bxf7+, so Black will lose the exchange. [%cal Gf7h8,Gc4f7]}
+
+[Title "Off-book: Traxler 6...h6?"]
+[Id "off-traxler-h6"]
+[Summary "After 5.Bxf7+ Ke7 6.Bb3, Black kicks the knight. It jumps to f7 with a fork instead."]
+[Kind "trap"]
+[Maia "1100=0.248,1500=0.288,1900=0.171"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. Ng5 Bc5 5. Bxf7+ Ke7 6. Bb3 h6? {About 1 in 4 club players kick the knight here. But it doesn't have to retreat.} 7. Nf7 {Fork! The knight hits the queen on d8 and the rook on h8. [%cal Gf7d8,Gf7h8]} Qe8 8. Nxh8 {Take the rook.} d6 9. Nc3 {Develop. The knight on h8 may be trapped eventually, but we've already won the exchange and a pawn.}
+
+[Title "Off-book: Fritz 6...Nxd5?"]
+[Id "off-fritz-nxd5"]
+[Summary "In the Fritz, Black recaptures on d5 instead of playing ...b5. Take the knight on d4."]
+[Kind "trap"]
+[Maia "1100=0.264,1500=0.285,1900=0.048"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. Ng5 d5 5. exd5 Nd4 6. c3 Nxd5? {Natural, but it leaves the d4-knight hanging.} 7. cxd4 {A free knight.} Nf4 {Black tries to create threats around g2 and d3.} 8. Bxf7+ {Grab another pawn with check, using the g5-knight's support.} Ke7 9. d3 {Open the c1-bishop to hit the f4-knight and shut out Black's threats. We are a piece and two pawns up.}

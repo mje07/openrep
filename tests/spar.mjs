@@ -8,11 +8,11 @@ import { Chess } from 'chess.js';
 const base = (process.argv[2] ?? 'http://localhost:4173').replace(/\/$/, '');
 const slug = process.argv[3] ?? 'italian';
 const course = JSON.parse(fs.readFileSync(`src/lib/generated/courses/${slug}.json`, 'utf8'));
-const side = course.side;
+const side = process.env.SIDE ?? course.side;
 const epd = (f) => f.split(' ').slice(0, 4).join(' ');
 // book: position -> learner moves
 const book = new Map();
-for (const v of course.chapters.flatMap((c) => c.variations)) {
+for (const v of course.chapters.filter((c) => (c.side ?? course.side) === side).flatMap((c) => c.variations)) {
 	let f = v.startFen;
 	for (const m of v.moves) {
 		if (m.color === side) book.set(epd(f), [...new Set([...(book.get(epd(f)) ?? []), m.uci])]);
@@ -63,6 +63,7 @@ async function waitMyTurn() {
 
 try {
 	await page.goto(`${base}/spar?course=${slug}`, { waitUntil: 'networkidle' });
+	if (course.mixed) await page.getByRole('radio', { name: side === 'white' ? 'White' : 'Black' }).click();
 	await page.getByRole('radio', { name: 'Often' }).click();
 	await page.getByRole('button', { name: /start game/i }).click();
 	await page.waitForSelector('cg-board');

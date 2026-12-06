@@ -40,5 +40,14 @@
 		"solution": "Qb3",
 		"marks": "[%cal Gb3b7,Gb3b4]",
 		"explanation": "6.Qb3 attacks b7 and the b4-bishop at the same time. Black's light-squared bishop has left the queenside undefended."
+	},
+	{
+		"id": "off-na6",
+		"type": "find-move",
+		"moves": "1. d4 d5 2. Bf4 c5 3. e3 Qb6 4. Nc3 Qxb2 5. Nxd5 Na6",
+		"prompt": "Black covered c7 with the knight. Is it safe on a6?",
+		"solution": "Bxa6",
+		"marks": "[%cal Gf1a6]",
+		"explanation": "6.Bxa6 takes the loose knight. After ...bxa6 or ...cxd4, Black's queenside falls apart."
 	}
 ]

@@ -16,3 +16,19 @@
 [Kind "alternative"]
 
 1. d4 Nf6 2. Bg5 {The Trompowsky: White wants to double our pawns with Bxf6.} Ne4 {Sidestep and hit the bishop.} 3. Bf4 c5 {Strike at d4 straight away.} 4. f3 Qa5+ {Check, and our queen eyes b2.} 5. c3 Nf6 {The knight retreats now that f3 has weakened White's kingside.} 6. d5 Qb6 {Hit b2 again. White has to spend time defending it, and we have easy development.}
+
+[Title "Off-book: Trompowsky 3.f3?"]
+[Id "off-tromp-f3"]
+[Summary "White kicks our knight with f3 but forgets the g5-bishop is hanging. Take it."]
+[Kind "trap"]
+[Maia "1100=0.126,1500=0.02,1900=0.012"]
+
+1. d4 Nf6 2. Bg5 Ne4 3. f3? {White attacks the knight, but leaves the bishop on g5 en prise.} Nxg5 {Free bishop.} 4. h4 Ne6 {The knight retreats safely.} 5. Nc3 d6 {Develop calmly. We are a piece up.}
+
+[Title "Off-book: Trompowsky 5.Nc3?"]
+[Id "off-tromp-nc3"]
+[Summary "White blocks the check with the knight. Take it and keep grabbing pawns."]
+[Kind "trap"]
+[Maia "1100=0.13,1500=0.062,1900=0.059"]
+
+1. d4 Nf6 2. Bg5 Ne4 3. Bf4 c5 4. f3 Qa5+ 5. Nc3? {Blocking with the knight lets our e4-knight take it.} Nxc3 {Take.} 6. bxc3 Qxc3+ {Win a pawn with check, forking king and rook.} 7. Bd2 Qxd4 {And take d4 too. We are two pawns up.}

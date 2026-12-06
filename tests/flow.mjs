@@ -8,7 +8,7 @@ const base = (process.argv[2] ?? 'http://localhost:4173').replace(/\/$/, '');
 const slug = process.argv[3] ?? 'italian';
 const course = JSON.parse(fs.readFileSync(`src/lib/generated/courses/${slug}.json`, 'utf8'));
 const flat = course.chapters.flatMap((c) => c.variations);
-const side = course.side;
+const side = course.chapters[0].side ?? course.side;
 
 const browser = await chromium.launch({ channel: 'msedge' });
 const ctx = await browser.newContext({ viewport: { width: Number(process.env.W ?? 1280), height: Number(process.env.H ?? 860) } });

@@ -37,3 +37,19 @@
 [Kind "alternative"]
 
 1. d4 d5 2. c4 Bf5 {The Baltic: Black develops the bishop before ...e6.} 3. cxd5 {Take, and b7 becomes a target.} Bxb1 {Black gives up the bishop to avoid losing a pawn.} 4. Qa4+ {Check! We recover the material with tempo.} c6 5. Rxb1 {Take back the bishop.} Qxd5 6. Nf3 {Develop. We have the bishop pair and a lead in development.}
+
+[Title "Off-book: Baltic 3...Qxd5?"]
+[Id "off-baltic-qxd5"]
+[Summary "Black recaptures with the queen instead of trading on b1. Gain time on it and take the centre."]
+[Kind "trap"]
+[Maia "1100=0.594,1500=0.5,1900=0.563"]
+
+1. d4 d5 2. c4 Bf5 3. cxd5 Qxd5? {More than half of club players take back with the queen. It walks into a tempo-gaining Nc3.} 4. Nc3 {Develop with tempo.} Qd7 5. e4 {Grab the centre, hitting the f5-bishop.} Bg6 6. Nf3 {Develop. We have a big centre and a big lead in development.}
+
+[Title "Off-book: Chigorin 4...Nb4?"]
+[Id "off-chigorin-nb4"]
+[Summary "Black's knight jumps to b4 hoping for ...Nc2+. Check on a4 and win it."]
+[Kind "trap"]
+[Maia "1100=0.119,1500=0.024,1900=0.033"]
+
+1. d4 d5 2. c4 Nc6 3. Nf3 Bg4 4. cxd5 Nb4? {Black eyes c2, but the knight is loose.} 5. Qa4+ {Check, and the queen attacks b4 at the same time. A fork!} c6 6. Qxb4 {Win the knight.} e5 7. Qxb7 {Grab a pawn too. We are a piece up.}

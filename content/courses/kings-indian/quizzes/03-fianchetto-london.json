@@ -20,5 +20,14 @@
 		],
 		"marks": "[%cal Gf6e4]",
 		"explanation": "2...Ne4 attacks the g5-bishop and avoids Bxf6. Then ...c5 and ...Qa5+ hit b2."
+	},
+	{
+		"id": "off-nxg5",
+		"type": "find-move",
+		"moves": "1. d4 Nf6 2. Bg5 Ne4 3. f3",
+		"prompt": "White kicked our knight. Where can it go with a capture?",
+		"solution": "Nxg5",
+		"marks": "[%cal Ge4g5]",
+		"explanation": "3...Nxg5 takes the bishop that White forgot about."
 	}
 ]

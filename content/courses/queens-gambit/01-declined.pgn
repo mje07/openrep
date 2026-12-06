@@ -30,3 +30,11 @@
 [Kind "alternative"]
 
 1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Nf3 {Develop the knight first.} Bb4 {The Ragozin: Black pins our knight, a mix of QGD and Nimzo-Indian ideas.} 5. cxd5 {Clarify the centre so Black can't take on c4 later.} exd5 6. Bg5 {Pin back! Black's knight on f6 is now under pressure too.} Nbd7 7. e3 {Support d4 and open the f1-bishop.} c5 8. Bd3 {Develop toward Black's king. We'll castle next and keep a nice, healthy position. [%cal Gd3h7]}
+
+[Title "Off-book: Exchange 4...Bb4?"]
+[Id "off-exchange-bb4"]
+[Summary "In the Exchange, Black pins with ...Bb4 before recapturing. Check on a4 and the bishop falls."]
+[Kind "trap"]
+[Maia "1100=0.152,1500=0.106,1900=0.083"]
+
+1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 Bb4? {Black pins instead of recapturing. The b4-bishop has no defender.} 5. Qa4+ {Fork: check and attack on b4. [%cal Ga4e8,Ga4b4]} c6 6. Qxb4 {Win the bishop.} a5 7. Qb3 {Keep the queen safe. We are a piece up.}

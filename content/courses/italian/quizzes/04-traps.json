@@ -49,5 +49,14 @@
 		"solution": "5. Nxf7 Qe7 6. Nxh8",
 		"marks": "[%cal Gf7h8,Gf7d8]",
 		"explanation": "5.Nxf7 forks the queen and the h8-rook. After the queen moves, 6.Nxh8 wins a full rook."
+	},
+	{
+		"id": "off-traxler-fork",
+		"type": "find-move",
+		"moves": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. Ng5 Bc5 5. Bxf7+ Ke7 6. Bb3 h6",
+		"prompt": "Black kicked the knight. Does it have to retreat?",
+		"solution": "Nf7",
+		"marks": "[%cal Gf7d8,Gf7h8]",
+		"explanation": "7.Nf7 forks the queen and the h8-rook. About 1 in 4 club players fall for ...h6 here."
 	}
 ]

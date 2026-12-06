@@ -1,0 +1,71 @@
+[
+	{
+		"id": "petrov-pin",
+		"type": "find-move",
+		"moves": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nxe4",
+		"prompt": "Black copied us with ...Nxe4. Pin the knight to the king!",
+		"solution": "Qe2",
+		"marks": "[%cal Ge2e8] [%csl Re4]",
+		"explanation": "4.Qe2 attacks the knight, and it can't move without exposing Black's king to check on the e-file."
+	},
+	{
+		"id": "petrov-discovered",
+		"type": "find-move",
+		"moves": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nxe4 4. Qe2 Nf6",
+		"prompt": "Black unpinned the knight. Find the discovered check!",
+		"solution": "Nc6+",
+		"marks": "[%cal Ge2e8,Gc6d8]",
+		"explanation": "5.Nc6+ uncovers check from the queen while the knight attacks d8. Black loses the queen."
+	},
+	{
+		"id": "philidor-double",
+		"type": "find-move",
+		"moves": "1. e4 e5 2. Nf3 d6 3. d4 Bg4 4. dxe5 Bxf3 5. Qxf3 dxe5 6. Bc4 Nf6",
+		"prompt": "Black blocked the attack on f7. Find a double attack.",
+		"solution": "Qb3",
+		"marks": "[%cal Gb3b7,Gb3f7]",
+		"explanation": "7.Qb3 hits f7 and b7 at the same time. Black can't defend both."
+	},
+	{
+		"id": "free-bishop",
+		"type": "find-move",
+		"moves": "1. d4 d5 2. e3 Bf5 3. Bd3 Nf6",
+		"prompt": "What did Black's last move leave undefended?",
+		"solution": "Bxf5",
+		"marks": "[%csl Rf5]",
+		"explanation": "Nothing protects the f5-bishop. 4.Bxf5 wins a piece. Always check what your opponent's move left behind."
+	},
+	{
+		"id": "tromp-queen",
+		"type": "find-move",
+		"moves": "1. d4 Nf6 2. Bg5 e6 3. e4 Nxe4",
+		"prompt": "The knight grabbed e4. What was it protecting?",
+		"solution": "Bxd8",
+		"marks": "[%cal Gg5d8]",
+		"explanation": "The knight was blocking our bishop's path to d8. 4.Bxd8 wins the queen."
+	},
+	{
+		"id": "checklist",
+		"type": "choice",
+		"moves": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nxe4",
+		"prompt": "Your opponent just made a move you don't recognise. What should you check first?",
+		"options": [
+			{
+				"text": "What their move attacks, and what it left undefended.",
+				"correct": true,
+				"why": "Yes. Threats first, then targets. That's how you spot both danger and free material."
+			},
+			{
+				"text": "Whether it's in an opening book.",
+				"correct": false,
+				"why": "Books don't help over the board. Look at the position."
+			},
+			{
+				"text": "Whether you can castle right away.",
+				"correct": false,
+				"why": "Castling is good, but first make sure you aren't missing a threat or a free piece."
+			}
+		],
+		"explanation": "The punishing checklist: 1) What does their move attack? 2) What did it leave undefended? 3) Can I develop with a threat?"
+	}
+]

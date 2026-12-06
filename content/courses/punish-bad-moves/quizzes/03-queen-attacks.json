@@ -1,0 +1,45 @@
+[
+	{
+		"id": "block-qh5",
+		"type": "find-move",
+		"moves": "1. e4 e5 2. Bc4 Nc6 3. Qh5",
+		"prompt": "Mate on f7 is threatened! Block it with tempo.",
+		"solution": "g6",
+		"accept": [
+			"Qe7",
+			"Qf6"
+		],
+		"wrong": {
+			"Nf6": "That's the famous mistake: 4.Qxf7#. Never block with the knight here."
+		},
+		"marks": "[%cal Rh5f7]",
+		"explanation": "3...g6 blocks the queen's path to f7 and attacks the queen. ...Qe7 also defends."
+	},
+	{
+		"id": "block-qf3",
+		"type": "find-move",
+		"moves": "1. e4 e5 2. Bc4 Nc6 3. Qh5 g6 4. Qf3",
+		"prompt": "The queen is back on f3. Defend f7 with a developing move.",
+		"solution": "Nf6",
+		"marks": "[%cal Rf3f7]",
+		"explanation": "4...Nf6 blocks the queen and develops. f7 is safe."
+	},
+	{
+		"id": "nd4-fork",
+		"type": "find-move",
+		"moves": "1. e4 e5 2. Qh5 Nc6 3. Bc4 g6 4. Qf3 Nf6 5. g4",
+		"prompt": "White pushed g4. Hit the queen and c2 at once!",
+		"solution": "Nd4",
+		"marks": "[%cal Gd4f3,Gd4c2]",
+		"explanation": "5...Nd4 attacks the queen and threatens ...Nxc2+. White's queen has to retreat."
+	},
+	{
+		"id": "take-ng5",
+		"type": "find-move",
+		"moves": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. Ng5",
+		"prompt": "White attacks f7 twice. But is the knight safe?",
+		"solution": "Qxg5",
+		"marks": "[%cal Gd8g5]",
+		"explanation": "The queen on d8 sees g5. 4...Qxg5 wins a piece."
+	}
+]

@@ -25,7 +25,7 @@
 	}
 	let { course, chapter, variation, mode, queueLabel, onnext, nextLabel = 'Next line', header }: Props = $props();
 
-	const side = $derived(course.side);
+	const side = $derived(chapter.side ?? course.side);
 	const moves = $derived(variation.moves);
 	const lineRef = $derived({ course: course.slug, variation: variation.id });
 
@@ -54,7 +54,15 @@
 		for (let i = ply - 1; i >= 0; i--) if (moves[i].opening) return moves[i].opening;
 		return null;
 	});
-	const userMovesDone = $derived(moves.slice(0, ply).filter((m) => m.color === side).length);
+	/** "Maia: about 1 in 4 players at 1100 play this" from the most frequent rating band. */
+	function humanLabel(freq?: Record<string, number>): string | null {
+		if (!freq) return null;
+		const [band, p] = Object.entries(freq).sort((a, b) => b[1] - a[1])[0] ?? [];
+		if (!band || !p || p < 0.02) return null;
+		const ratio = p >= 0.5 ? 'about half of' : p >= 0.08 ? `about 1 in ${Math.round(1 / p)}` : `${Math.round(p * 100)}% of`;
+		return `Maia: ${ratio} players at ${band} play this`;
+	}
+	const userMovesDone =$derived(moves.slice(0, ply).filter((m) => m.color === side).length);
 	const pct = $derived(finished ? 1 : userMovesDone / Math.max(1, variation.userMoves));
 
 	/** Explanation shown in the lesson panel: the last played move's comment, or the intro. */
@@ -62,7 +70,7 @@
 		if (mode === 'drill' && !finished) return null;
 		if (ply === 0) return variation.intro?.text ? { move: null, text: variation.intro.text } : null;
 		const m = moves[ply - 1];
-		return { move: `${moveNumber(variation.startFen, ply - 1)} ${m.san}${m.mistake ? '?' : ''}`, text: m.comment ?? '', mistake: !!m.mistake && m.color !== side };
+		return { move: `${moveNumber(variation.startFen, ply - 1)} ${m.san}${m.mistake ? '?' : ''}`, text: m.comment ?? '', mistake: !!m.mistake && m.color !== side, human: humanLabel(m.humanFreq) };
 	});
 
 	const arrows: Arrow[] = $derived.by(() => {
@@ -400,6 +408,7 @@
 								<div class="bubble" class:blunder={explanation.mistake}>
 									{#if explanation.move}<span class="move-tag">{explanation.move}</span>{/if}
 									{#if explanation.mistake}<span class="blunder-tag">Opponent mistake: punish it!</span>{/if}
+									{#if explanation.human}<span class="human-tag" title="Maia is a neural network trained to predict what players of a given rating play">{explanation.human}</span>{/if}
 									<p>{explanation.text || 'Keep going: play the next move.'}</p>
 								</div>
 							{/key}
@@ -580,6 +589,16 @@
 	}
 	.bubble.blunder {
 		box-shadow: inset 4px 0 0 var(--danger);
+	}
+	.human-tag {
+		display: inline-block;
+		margin-left: 8px;
+		padding: 1px 8px;
+		border-radius: 99px;
+		background: color-mix(in srgb, var(--info) 16%, transparent);
+		color: var(--info);
+		font-size: 0.75rem;
+		font-weight: 800;
 	}
 	.blunder-tag {
 		display: inline-block;

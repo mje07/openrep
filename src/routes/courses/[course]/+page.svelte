@@ -42,9 +42,9 @@
 	<header class="hero card">
 		<div class="hero-main">
 			<div class="chips">
-				<span class="chip side-{course.side}">Play as {course.side === 'white' ? 'White' : 'Black'}</span>
+				<span class="chip side-{course.mixed ? 'both' : course.side}">{course.mixed ? 'Play both colours' : `Play as ${course.side === 'white' ? 'White' : 'Black'}`}</span>
 				<span class="chip">Elo {course.elo[0]}–{course.elo[1]}</span>
-				<span class="chip">ECO {course.eco}</span>
+				{#if !course.mixed}<span class="chip">ECO {course.eco}</span>{/if}
 			</div>
 			<h1>{course.title}</h1>
 			<p class="tagline">{course.tagline}</p>
@@ -209,6 +209,12 @@
 		background: #fff;
 		color: #222;
 		border: 1px solid var(--border);
+	}
+	.side-both {
+		background: var(--surface-2);
+		color: var(--text);
+		border: 1px solid var(--border);
+		font-weight: 800;
 	}
 	.side-black {
 		background: #222;

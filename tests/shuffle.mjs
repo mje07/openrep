@@ -6,7 +6,8 @@ const slug = process.argv[3] ?? 'italian';
 const rounds = Number(process.argv[4] ?? 5);
 const course = JSON.parse(fs.readFileSync(`src/lib/generated/courses/${slug}.json`, 'utf8'));
 const flat = course.chapters.flatMap((c) => c.variations);
-const side = course.side;
+let side = course.side;
+const sideOf = (v) => course.chapters.find((c) => c.variations.includes(v))?.side ?? course.side;
 const b = await chromium.launch({ channel: 'msedge' });
 const page = await b.newPage({ viewport: { width: 1280, height: 860 } });
 const problems = [];
@@ -35,6 +36,7 @@ try {
 		step = `round ${n + 1}: ${title}`;
 		const v = flat.find((x) => x.title === title);
 		if (!v) throw new Error('unknown line ' + title);
+		side = sideOf(v);
 		for (let i = 0; i < v.moves.length; i++) {
 			if (v.moves[i].color !== side) continue;
 			await page.waitForFunction((k) => document.querySelectorAll('.moves .san:not(.future):not(.ghost)').length >= k, i, { timeout: 6000 });

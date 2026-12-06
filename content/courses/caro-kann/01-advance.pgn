@@ -23,3 +23,11 @@
 [Kind "alternative"]
 
 1. e4 c6 2. d4 d5 3. e5 Bf5 {Our bishop gets out before ...e6 locks it in.} 4. Nc3 e6 {Solid. Now our bishop has the e6-pawn behind it.} 5. g4 {White grabs space and chases the bishop. Scary, but it weakens White's kingside too.} Bg6 {The bishop retreats but keeps its diagonal.} 6. Nge2 c5 {Strike at the base of White's pawn chain. This is always our counterplay in the Advance. [%cal Gc5d4]} 7. Be3 Nc6 {Pile up on d4. White's centre is starting to wobble. [%cal Gc6d4]} 8. dxc5 Nxe5 {We win back the pawn and our knight lands on a great central square. Black is very comfortable. [%csl Ge5]}
+
+[Title "Off-book: 6.f4? weakening e1–h4"]
+[Id "off-advance-f4"]
+[Summary "After g4, White adds f4 and opens the king's diagonal. Check on h4 and take g4."]
+[Kind "trap"]
+[Maia "1100=0.133,1500=0.203,1900=0.094"]
+
+1. e4 c6 2. d4 d5 3. e5 Bf5 4. Nc3 e6 5. g4 Bg6 6. f4? {White wants f5, but now the e1–h4 diagonal is wide open. [%cal Gd8h4]} Qh4+ {Check!} 7. Ke2 {White's king has to walk.} Qxg4+ {Win the pawn with another check.} 8. Nf3 Be7 {Develop calmly. We are a pawn up and White's king will never be safe.}

@@ -1,0 +1,38 @@
+[
+	{
+		"id": "bxa3",
+		"type": "find-move",
+		"moves": "1. a4 e5 2. Ra3",
+		"prompt": "White's rook came out early. Punish it.",
+		"solution": "Bxa3",
+		"marks": "[%cal Gf8a3]",
+		"explanation": "Our f8-bishop sees all the way to a3. 2...Bxa3 wins the exchange."
+	},
+	{
+		"id": "bxh3",
+		"type": "find-move",
+		"moves": "1. h4 d5 2. Rh3",
+		"prompt": "Same idea on the other side!",
+		"solution": "Bxh3",
+		"marks": "[%cal Gc8h3]",
+		"explanation": "The c8-bishop sees h3 after ...d5. 2...Bxh3 wins the exchange."
+	},
+	{
+		"id": "fools-mate",
+		"type": "find-move",
+		"moves": "1. f3 e5 2. g4",
+		"prompt": "White opened the king's diagonal. Mate in one!",
+		"solution": "Qh4#",
+		"marks": "[%cal Gd8h4]",
+		"explanation": "2...Qh4# is Fool's Mate, the fastest checkmate in chess."
+	},
+	{
+		"id": "grob-pawn",
+		"type": "find-move",
+		"moves": "1. g4 d5 2. Bg2",
+		"prompt": "White's g-pawn is hanging. Take it with a developing move.",
+		"solution": "Bxg4",
+		"marks": "[%cal Gc8g4]",
+		"explanation": "2...Bxg4 wins a pawn and develops our bishop. The Grob gives away a pawn for very little."
+	}
+]

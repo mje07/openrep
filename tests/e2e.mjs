@@ -8,7 +8,7 @@ const slug = process.argv[3] ?? 'italian';
 const varId = process.argv[4] ?? 'pianissimo-main';
 const course = JSON.parse(fs.readFileSync(`src/lib/generated/courses/${slug}.json`, 'utf8'));
 const variation = course.chapters.flatMap((c) => c.variations).find((v) => v.id === varId);
-const side = course.side;
+const side = (course.chapters.find((c) => c.variations.some((v) => v.id === varId))?.side) ?? course.side;
 
 const browser = await chromium.launch({ channel: 'msedge' });
 const ctx = await browser.newContext({ viewport: { width: Number(process.env.W ?? 1280), height: Number(process.env.H ?? 860) } });

@@ -1,0 +1,46 @@
+[Title "Petrov: the copycat knight grab"]
+[Id "petrov-nc6"]
+[Summary "Black copies our Nxe5 with ...Nxe4. Pin the knight with Qe2, and if it retreats, a discovered attack wins the queen."]
+[Kind "trap"]
+[Maia "1100=0.142,1500=0.142,1900=0.115"]
+
+1. e4 {Take the centre.} e5 2. Nf3 {Develop and attack e5.} Nf6 {The Petrov: Black counter-attacks our e4-pawn instead of defending e5.} 3. Nxe5 {Take the pawn. The knight on e5 also eyes f7.} Nxe4?! {Copying us is the most natural move in this opening: Maia says almost half of 1100 players try it. It isn't losing yet, but the knight on e4 is now on the same file as Black's king. [%csl Re4,Re8]} 4. Qe2 {Pin! The queen attacks the e4-knight, and the knight can't move without exposing the king on the e-file. [%cal Ge2e4,Ge4e8]} Nf6?? {Black saves the knight, but opens the e-file. About 1 in 7 club players fall for this.} 5. Nc6+ {Discovered check! The queen checks the king and the knight attacks Black's queen on d8. Black loses the queen. [%cal Ge2e8,Gc6d8]}
+
+[Title "Philidor: the early pin that backfires"]
+[Id "philidor-bg4"]
+[Summary "Black pins our knight before developing. Open the centre and pick up b7."]
+[Kind "trap"]
+
+1. e4 {Take the centre.} e5 2. Nf3 {Develop and attack e5.} d6 {The Philidor: solid but passive.} 3. d4 {Challenge the centre right away. [%cal Gd2d4]} Bg4?! {A popular pin, but it lets us open the position with tempo.} 4. dxe5 {Attack: now if Black takes back on e5, Qxd8+ and Nxe5 wins a pawn.} Bxf3 {Black gives up the bishop to avoid losing e5.} 5. Qxf3 {Recapture with the queen. Notice it now aims at b7 and f7.} dxe5 6. Bc4 {Point the bishop at f7 too: mate on f7 is threatened! [%cal Gc4f7,Gf3f7] [%csl Rf7]} Nf6 {Black blocks the queen's attack on f7.} 7. Qb3 {Double attack: f7 and b7 at the same time. Black can only defend one. [%cal Gb3b7,Gb3f7]} Qe7 8. Qxb7 {We win a pawn and Black's queenside is falling apart. That's the price of pinning before developing.}
+
+[Title "The undefended bishop on f5"]
+[Id "bf5-hang"]
+[Summary "Black develops the bishop to f5, then forgets it has no defender. Just take it."]
+[Kind "trap"]
+[Maia "1100=0.059,1500=0.018,1900=0.016"]
+
+1. d4 {Take the centre.} d5 2. e3 {A quiet setup.} Bf5 {Black develops the light-squared bishop actively.} 3. Bd3 {Offer a trade, and attack the bishop. [%cal Gd3f5]} Nf6? {Black develops, but forgets that f5 is attacked. Nothing protects the bishop: there's no pawn on e6 or g6. [%csl Rf5]} 4. Bxf5 {A free piece. Always ask "what did their last move leave undefended?"}
+
+[Title "Trompowsky: the knight that grabs e4"]
+[Id "tromp-nxe4"]
+[Summary "Black's f6-knight takes e4, forgetting it was guarding the queen from our g5-bishop."]
+[Kind "trap"]
+[Maia "1100=0.054,1500=0.009,1900=0.002"]
+
+1. d4 {Take the centre.} Nf6 2. Bg5 {Pin the knight to the queen.} e6 3. e4 {Gain the centre. e4 looks loose, but it's poisoned.} Nxe4?? {Black grabs the pawn. But the knight was the only thing standing between our bishop and Black's queen! [%csl Rd8]} 4. Bxd8 {Take the queen.} Kxd8 5. Bd3 {Develop and hit the knight. We are a queen for a bishop up.}
+
+[Title "Petrov: the bishop that blocks"]
+[Id "petrov-bd6"]
+[Summary "Black attacks our e5-knight with ...Bd6 but blocks the d-pawn. Build a big centre and keep the extra pawn."]
+[Kind "trap"]
+[Maia "1100=0.063,1500=0.051,1900=0.022"]
+
+1. e4 {Take the centre.} e5 2. Nf3 {Develop and attack e5.} Nf6 3. Nxe5 {Take e5.} Bd6? {Black attacks our knight, but the bishop blocks the d-pawn, so Black can't easily win back the pawn.} 4. d4 {Support the knight with a pawn and grab the centre. [%cal Gd4e5]} Qe7 {Black piles up on e5 and pins our e4-pawn.} 5. Bd3 {Protect e4 and develop.} Bxe5 {Black takes the knight.} 6. dxe5 {Recapture: the pawn on e5 now attacks the f6-knight.} Qxe5 {Black wins back a pawn, but the queen is out early.} 7. O-O {Castle. We are a pawn up with a lead in development, and Rf1–e1 next will harass Black's queen on the e-file.}
+
+[Title "The early ...Qf6"]
+[Id "qf6-early"]
+[Summary "Black brings the queen out to f6. Hit it with a knight and threaten c7."]
+[Kind "trap"]
+[Maia "1100=0.012,1500=0.006,1900=0.002"]
+
+1. e4 {Take the centre.} e5 2. Nf3 {Develop and attack e5.} Nc6 3. Bc4 {Aim at f7.} Qf6? {An early queen move. It guards f7, but it blocks the f6-square for the knight and becomes a target.} 4. Nc3 {Develop, and get ready for Nd5 or Nb5 with gain of time. [%cal Gc3d5,Gc3b5]} Nge7 {The knight has to go to e7, an awkward square.} 5. Nb5 {Threatening Nxc7+, forking king and rook. [%cal Gb5c7] [%csl Ra8]} Kd8 {Black defends c7 by moving the king, giving up castling.} 6. d4 {Open the centre while Black's king is stuck in the middle. White is clearly better.}

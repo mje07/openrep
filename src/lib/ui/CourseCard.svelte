@@ -12,9 +12,9 @@
 	</div>
 	<div class="body">
 		<div class="meta">
-			<span class="chip side-{course.side}">{course.side === 'white' ? 'White' : 'Black'}</span>
+			<span class="chip side-{course.mixed ? 'both' : course.side}">{course.mixed ? 'White & Black' : course.side === 'white' ? 'White' : 'Black'}</span>
 			<span class="chip">Elo {course.elo[0]}–{course.elo[1]}</span>
-			<span class="chip">{course.eco}</span>
+			{#if !course.mixed}<span class="chip">{course.eco}</span>{/if}
 		</div>
 		<h3>{course.title}</h3>
 		<p class="muted tagline">{course.tagline}</p>
@@ -56,6 +56,12 @@
 		background: #fff;
 		color: #222;
 		box-shadow: inset 0 0 0 1px var(--border);
+	}
+	.side-both {
+		background: var(--surface-2);
+		color: var(--text);
+		border: 1px solid var(--border);
+		font-weight: 800;
 	}
 	.side-black {
 		background: #26231f;

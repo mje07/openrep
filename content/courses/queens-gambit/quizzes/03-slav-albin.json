@@ -31,5 +31,14 @@
 		],
 		"marks": "[%cal Gd1a4]",
 		"explanation": "4.Qa4+ forces ...c6 or ...Qd7 first, then 5.Rxb1. We keep the bishop pair and the initiative."
+	},
+	{
+		"id": "off-baltic-nc3",
+		"type": "find-move",
+		"moves": "1. d4 d5 2. c4 Bf5 3. cxd5 Qxd5",
+		"prompt": "Black took back with the queen. Develop with tempo!",
+		"solution": "Nc3",
+		"marks": "[%cal Gc3d5]",
+		"explanation": "4.Nc3 hits the queen, and e4 comes next with another tempo. More than half of club players recapture with the queen here."
 	}
 ]

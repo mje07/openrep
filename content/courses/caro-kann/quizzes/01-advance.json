@@ -50,5 +50,14 @@
 		"solution": "Bg6",
 		"marks": "[%cal Gf5g6]",
 		"explanation": "5...Bg6 keeps the bishop on its good diagonal. Next we hit the centre with ...c5."
+	},
+	{
+		"id": "off-qh4",
+		"type": "find-move",
+		"moves": "1. e4 c6 2. d4 d5 3. e5 Bf5 4. Nc3 e6 5. g4 Bg6 6. f4",
+		"prompt": "White pushed f4 after g4. Look at the king's diagonal!",
+		"solution": "Qh4+",
+		"marks": "[%cal Gd8h4]",
+		"explanation": "6...Qh4+ forces Ke2, and ...Qxg4+ wins a pawn with check. White's king is stuck in the open."
 	}
 ]

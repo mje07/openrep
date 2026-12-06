@@ -1,0 +1,4 @@
+[Title "Kings in the open"]
+
+{Every pawn in front of the king is a shield. When an opponent pushes the f-pawn or g-pawn early, diagonals open up toward the king, and your queen can use them.}
+1. e4 e5 2. Nf3 f6 {Black defends e5 with the f-pawn. It looks solid, but the e8–h5 diagonal is now wide open. [%cal Rh5e8] [%pause "Find the sacrifice that exploits the weakened king."]} 3. Nxe5 {Give up the knight!} fxe5 {Black accepts.} 4. Qh5+ {Check down the open diagonal.} g6 5. Qxe5+ {Check again, and the h8-rook is attacked. [%cal Ge5h8]} Qe7 6. Qxh8 {We've won a rook. Black's king will never feel safe again.}

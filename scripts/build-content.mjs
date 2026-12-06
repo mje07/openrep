@@ -68,6 +68,7 @@ export function compileVariation(raw, side, ecoMap, where) {
 				if (c.circles.length) m.circles = [...(m.circles ?? []), ...c.circles];
 				if (c.mistake) m.mistake = true;
 				if (c.theory) m.theory = true;
+				if (c.maia) m.maiaTarget = true;
 				if (c.pause) m.pause = c.pause;
 			}
 			continue;
@@ -94,6 +95,13 @@ export function compileVariation(raw, side, ecoMap, where) {
 		moves.push(entry);
 	}
 	if (moves.length < 2) throw new Error(`${where} "${title}": too short`);
+	if (headers.Maia) {
+		// [Maia "1100=0.24,1500=0.15,1900=0.06"]: how often club players play the line's first opponent mistake
+		const freq = Object.fromEntries(headers.Maia.split(",").map((kv) => { const [e, p] = kv.split("=").map((s) => s.trim()); if (!/^[0-9]{4}$/.test(e) || isNaN(Number(p))) throw new Error(`${where}: bad [Maia] value "${headers.Maia}"`); return [e, Number(p)]; }));
+		const target = moves.find((m) => m.maiaTarget) ?? moves.find((m) => m.color !== side && m.mistake);
+		if (!target) throw new Error(`${where} "${title}": [Maia] needs an opponent move tagged ? or [%mistake]`);
+		target.humanFreq = freq;
+	}
 	const userMoves = moves.filter((m) => m.color === side).length;
 	const uncommented = moves.filter((m) => m.color === side && !m.comment).length;
 	return {
@@ -217,9 +225,11 @@ export function build() {
 		const quizIds = new Set();
 		const known = new Map(); // "position|san" -> comment, so repeated moves reuse their explanation
 		const chapters = meta.chapters.map((ch, ci) => {
+			const side = ch.side ?? meta.side;
+			if (side !== "white" && side !== "black") throw new Error(`${slug}/course.json: chapter "${ch.title}" has an invalid side`);
 			const text = fs.readFileSync(path.join(dir, ch.file), 'utf8');
 			const variations = splitGames(text).map((g, gi) =>
-				compileVariation(g, meta.side, ecoMap, `${slug}/${ch.file}#${gi + 1}`)
+				compileVariation(g, side, ecoMap, `${slug}/${ch.file}#${gi + 1}`)
 			);
 			for (const v of variations) {
 				let prev = v.startFen;
@@ -229,7 +239,7 @@ export function build() {
 						if (!known.has(key)) known.set(key, m.comment);
 					} else if (known.has(key)) {
 						m.comment = known.get(key);
-						if (m.color === meta.side) v.uncommented--;
+						if (m.color === side) v.uncommented--;
 					}
 					prev = m.fen;
 				}
@@ -237,18 +247,19 @@ export function build() {
 				ids.add(v.id);
 				if (v.uncommented > 0) {
 					warnings++;
-					const missing = v.moves.map((m, i) => (m.color === meta.side && !m.comment ? `${Math.floor(i / 2) + 1}${m.color === 'white' ? '.' : '...'}${m.san}` : null)).filter(Boolean);
+					const missing = v.moves.map((m, i) => (m.color === side && !m.comment ? `${Math.floor(i / 2) + 1}${m.color === 'white' ? '.' : '...'}${m.san}` : null)).filter(Boolean);
 					console.warn(`  ! ${slug}/${v.id}: no explanation for ${missing.join(', ')}`);
 				}
 				delete v.uncommented;
 			}
 			const id = ch.id ?? slugify(ch.title);
-			const study = ch.study ? compileStudy(fs.readFileSync(path.join(dir, ch.study), 'utf8'), meta.side, ecoMap, `${slug}/${ch.study}`, ch.studyTitle ?? ch.title) : null;
-			const quizzes = ch.quizzes ? compileQuizzes(JSON.parse(fs.readFileSync(path.join(dir, ch.quizzes), 'utf8')), meta.side, `${slug}/${ch.quizzes}`, quizIds) : [];
-			return { id, index: ci + 1, title: ch.title, summary: ch.summary ?? '', variations, study, quizzes };
+			const study = ch.study ? compileStudy(fs.readFileSync(path.join(dir, ch.study), 'utf8'), side, ecoMap, `${slug}/${ch.study}`, ch.studyTitle ?? ch.title) : null;
+			const quizzes = ch.quizzes ? compileQuizzes(JSON.parse(fs.readFileSync(path.join(dir, ch.quizzes), 'utf8')), side, `${slug}/${ch.quizzes}`, quizIds) : [];
+			return { id, index: ci + 1, title: ch.title, summary: ch.summary ?? "", side, variations, study, quizzes };
 		});
 		const { chapters: _c, ...rest } = meta;
 		if (!Array.isArray(rest.elo) || rest.elo.length !== 2) throw new Error(`${slug}/course.json: "elo" must be [min, max]`);
+		rest.mixed = new Set(chapters.map((c) => c.side)).size > 1;
 		const course = { ...rest, slug, chapters };
 		fs.writeFileSync(path.join(OUT, 'courses', `${slug}.json`), JSON.stringify(course));
 		const variationCount = chapters.reduce((n, c) => n + c.variations.length, 0);

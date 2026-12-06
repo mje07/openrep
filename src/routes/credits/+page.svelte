@@ -39,6 +39,7 @@
 			<li><a href="https://github.com/lichess-org/chessground" target="_blank" rel="noopener">Chessground</a>: the board UI from Lichess (GPL-3.0)</li>
 			<li><a href="https://github.com/jhlywa/chess.js" target="_blank" rel="noopener">chess.js</a>: move generation and validation (BSD-2-Clause)</li>
 			<li><a href="https://github.com/nmrugg/stockfish.js" target="_blank" rel="noopener">Stockfish.js</a> / <a href="https://stockfishchess.org" target="_blank" rel="noopener">Stockfish</a>: chess engine (GPL-3.0)</li>
+			<li><a href="https://www.maiachess.com" target="_blank" rel="noopener">Maia Chess</a> (CSSLab, University of Toronto; models GPL-3.0) run with <a href="https://lczero.org" target="_blank" rel="noopener">Lc0</a>: used while writing courses to find the moves club players actually play. Percentages shown in lessons are Maia estimates, not counted games. Neither is shipped with the site.</li>
 			<li><a href="https://github.com/open-spaced-repetition/ts-fsrs" target="_blank" rel="noopener">ts-fsrs</a>: the FSRS spaced-repetition scheduler (MIT)</li>
 			<li><a href="https://svelte.dev" target="_blank" rel="noopener">Svelte & SvelteKit</a> (MIT)</li>
 			<li>Piece set "cburnett" by Colin M.L. Burnett (GPL-2.0+ / CC BY-SA 3.0), via Chessground</li>

@@ -30,3 +30,11 @@
 [Kind "alternative"]
 
 1. e4 e5 2. Nc3 Bb4 {An early pin, hoping to trade on c3.} 3. Nf3 {Develop and attack e5.} d6 {Black defends e5.} 4. d4 {Open the centre while Black's bishop is far from home.} exd4 5. Qxd4 {Recapture with the queen. It's safe here, because Black has no knight on c6 to kick it. [%csl Gd4]} Bxc3+ 6. Qxc3 {Recapture. We have the bishop pair and a powerful queen on the long diagonal. [%cal Gc3g7]} Nf6 7. b3 {Prepare Bb2 to aim at Black's king.} Qe7 8. Bd3 {Protect e4 and develop.} Nc6 9. Bb2 {Both bishops point at Black's kingside. White is much better.}
+
+[Title "Off-book: Copycat 5...Nd4?"]
+[Id "off-copycat-nd4"]
+[Summary "Black's knight jumps to d4 hoping for ...Nxc2+, but e5 and h8 hang. Grab them."]
+[Kind "trap"]
+[Maia "1100=0.21,1500=0.132,1900=0.092"]
+
+1. e4 e5 2. Nc3 Nc6 3. Bc4 Bc5 4. Qg4 g6 5. Qg3 Nd4? {Black threatens ...Nxc2+, but leaves e5 undefended.} 6. Qxe5+ {Check, and the h8-rook is attacked. [%cal Ge5h8]} Qe7 7. Qxh8 {Take the rook.} Kf8 8. Kd1 {Step away from ...Nxc2+ forks. We are a rook up.}

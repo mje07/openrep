@@ -68,13 +68,12 @@ let checked = 0;
 for (const summary of index) {
 	if (only.length && !only.includes(summary.slug)) continue;
 	const course = JSON.parse(fs.readFileSync(path.join(GEN, 'courses', `${summary.slug}.json`), 'utf8'));
-	const side = course.side;
 	const items = [];
 	for (const ch of course.chapters) {
-		for (const v of ch.variations) items.push({ where: `${course.slug}/${v.id}`, startFen: v.startFen, moves: v.moves, limit: LOSS_CP });
+		for (const v of ch.variations) items.push({ where: `${course.slug}/${v.id}`, startFen: v.startFen, moves: v.moves, limit: LOSS_CP, side: ch.side ?? course.side });
 		for (const [i, seg] of (ch.study?.segments ?? []).entries())
 			if (seg.kind !== 'model') // historical games are narrated as played, not recommended
-				items.push({ where: `${course.slug}/study:${ch.id}#${i + 1}`, startFen: seg.startFen, moves: seg.moves, limit: LOSS_CP, study: true });
+				items.push({ where: `${course.slug}/study:${ch.id}#${i + 1}`, startFen: seg.startFen, moves: seg.moves, limit: LOSS_CP, study: true, side: ch.side ?? course.side });
 	}
 	for (const q of course.chapters.flatMap((c) => c.quizzes ?? [])) {
 		if (q.type === 'choice') continue;
@@ -90,7 +89,7 @@ for (const summary of index) {
 			const k = `${epd(before)}|${m.uci}`;
 			if (seen.has(k)) continue;
 			seen.add(k);
-			const learner = it.quiz ? m.color === it.moves[0].color : m.color === side;
+			const learner = it.quiz ? m.color === it.moves[0].color : m.color === it.side;
 			if (it.study && !learner && !m.mistake) continue; // model-game opponents may play anything
 			const r = await evalMove(before, m.uci);
 			if (!r) {

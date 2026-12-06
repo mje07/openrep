@@ -26,9 +26,11 @@
 	}
 
 	const alternatives = (role: string) =>
-		['italian', 'vienna', 'london', 'queens-gambit', 'caro-kann', 'scandinavian', 'sicilian-dragon', 'kings-indian'].filter((s) => {
+		['italian', 'vienna', 'london', 'queens-gambit', 'caro-kann', 'scandinavian', 'sicilian-dragon', 'kings-indian', 'punish-bad-moves'].filter((s) => {
 			const c = courseSummary(s);
 			if (!c) return false;
+			if (role === 'skills') return !!c.mixed;
+			if (c.mixed) return false;
 			if (role === 'white') return c.side === 'white';
 			return c.side === 'black' && c.against === (role === 'vs-e4' ? 'e4' : 'd4');
 		});
